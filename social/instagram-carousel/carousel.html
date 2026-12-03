@@ -51,6 +51,7 @@ body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(-
 .date{position:absolute;left:50%;top:992px;transform:translateX(-50%);display:flex;align-items:center;gap:22px;padding:20px 46px 18px;border-radius:999px;background:linear-gradient(180deg,#2c0a14,var(--vel3));box-shadow:0 0 0 2px var(--gold) inset,0 0 0 7px var(--vel2),0 0 0 9px rgba(201,154,59,.55),0 20px 40px -16px #000;white-space:nowrap}
 .date b{font:400 46px/1 Rakkas;color:var(--gold3)}
 .date span{width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.s1 .info b{color:var(--gold3);font-weight:600}
 .s1 .info{position:absolute;left:0;right:0;top:1112px;text-align:center;font:500 27px/1.3 "Reem Kufi";color:var(--cream);letter-spacing:.04em}
 
 /* ---- slide 2: details ---- */
@@ -66,24 +67,27 @@ body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(-
 .fact .k{margin-top:8px;font:600 15px/1 "Reem Kufi";letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
 .fact .v{margin-top:10px;font:400 34px/1 Rakkas;color:var(--gold3)}
 .fact .sm{margin-top:6px;font:500 17px/1.3 "Reem Kufi";color:var(--cream)}
-.s2 .cta{position:absolute;left:0;right:0;top:1106px;text-align:center;font:500 25px/1.3 "Reem Kufi";color:var(--cream)}
-.s2 .cta b{color:var(--gold3);font-weight:600}
+.s2 .cta{position:absolute;left:50%;top:1098px;transform:translateX(-50%);white-space:nowrap;padding:16px 38px;border-radius:999px;font:600 28px/1 "Reem Kufi";color:var(--vel3);background:linear-gradient(180deg,#FFF3CC,#F1CF7E 45%,#C99A3B);box-shadow:0 0 0 2px var(--vel2),0 0 0 4px rgba(241,207,126,.6),0 10px 30px -8px rgba(255,190,90,.5)}
+.fact .v.sm2{font-size:27px;line-height:1.02}
+.s2 .cta b{color:var(--vel);font-weight:700}
 
 /* ---- slide 3: sponsorship ---- */
 .s3 .head,.s4 .head{position:absolute;left:0;right:0;top:150px;text-align:center}
-.s3 h2,.s4 h2{margin-top:14px;font:400 96px/.92 Rakkas}
-.s3 .sub{margin-top:18px;font:500 26px/1.3 "Reem Kufi";color:var(--cream)}
-.tiers{position:absolute;left:90px;right:90px;top:478px}
-.tier{display:flex;align-items:center;gap:22px;height:86px;padding:0 28px;margin-bottom:12px;border-radius:20px;background:linear-gradient(90deg,rgba(94,20,39,.9),rgba(34,6,13,.9));box-shadow:0 0 0 1.5px rgba(201,154,59,.75) inset}
-.tier svg{width:48px;height:48px;flex-shrink:0;stroke:var(--gold2);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.tier .n{font:600 34px/1 "Reem Kufi";color:var(--cream)}
+.s4 h2{margin-top:14px;font:400 96px/.92 Rakkas}
+.s3 h2{margin-top:12px;font:400 70px/1 Rakkas}
+.s3 .sub{margin-top:12px;font:500 26px/1.3 "Reem Kufi";color:var(--cream)}
+.tiers{position:absolute;left:90px;right:90px;top:362px}
+.tier{display:flex;align-items:center;gap:22px;height:66px;padding:0 26px;margin-bottom:8px;border-radius:20px;background:linear-gradient(90deg,rgba(94,20,39,.9),rgba(34,6,13,.9));box-shadow:0 0 0 1.5px rgba(201,154,59,.75) inset}
+.tier svg{width:40px;height:40px;flex-shrink:0;stroke:var(--gold2);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tier .n{font:600 28px/1 "Reem Kufi";color:var(--cream);white-space:nowrap}
 .tier .f{font:500 16px/1 "Reem Kufi";color:var(--gold3);padding:6px 14px;border-radius:999px;box-shadow:0 0 0 1.5px var(--gold) inset}
 .tier .dots{flex:1;height:0;border-bottom:3px dotted rgba(201,154,59,.55);transform:translateY(8px)}
-.tier .p{font:400 48px/1 Rakkas}
-.sold{position:absolute;left:90px;right:90px;top:996px;text-align:center;padding:20px 30px;border-radius:18px;background:rgba(34,6,13,.55);box-shadow:0 0 0 1px rgba(201,154,59,.4) inset}
-.sold .k{font-size:16px}
-.sold p{margin-top:10px;font:500 20px/1.45 "Reem Kufi";color:rgba(241,230,208,.8)}
-.sold p i{font-style:normal;white-space:nowrap}.sold p span{color:var(--gold2);margin:0 8px}
+.tier .p{font:400 40px/1 Rakkas}
+.tier.sold{background:rgba(34,6,13,.55);box-shadow:0 0 0 1px rgba(201,154,59,.35) inset}
+.tier.sold svg{stroke:#9c7f6a}.tier.sold .n{color:#b8968a}
+.tier.sold .dots{border-bottom-color:rgba(201,154,59,.22)}
+.tier.sold .p{background:none;-webkit-text-fill-color:#9c7f6a;color:#9c7f6a;text-decoration:line-through;text-decoration-thickness:3px}
+.tier .st{font:700 17px/1 "Reem Kufi";letter-spacing:.08em;text-transform:uppercase;color:#FFF3D6;background:var(--henna);box-shadow:0 0 0 1.5px var(--gold2) inset;border-radius:5px;padding:7px 12px 6px;transform:rotate(-6deg)}
 
 /* ---- slide 4: become a sponsor + thanks ---- */
 .contact{position:absolute;left:150px;right:150px;top:440px;padding:40px 40px 36px;border-radius:28px;text-align:center;background:linear-gradient(180deg,#2c0a14,var(--vel3));box-shadow:0 0 0 2px var(--gold) inset,0 0 0 8px var(--vel2),0 0 0 10px rgba(201,154,59,.55),0 30px 50px -20px #000}
@@ -110,7 +114,7 @@ body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(-
     <div class="at"><p class="pre">9th Annual Hebraica</p><h1 class="gold">Challah<br>Bake</h1><p class="theme orn"><i></i>Golden Threads<i></i></p><p class="he" lang="he" dir="rtl">חוטי זהב</p></div>
   </div>
   <div class="date"><b>Thursday</b><span></span><b>Feb 18, 2027</b><span></span><b>6:00 pm</b></div>
-  <p class="info">Scheck Family Plaza · The biggest Challah Bake in South Florida</p>
+  <p class="info">MARJCC Scheck Family Plaza · <b>Tickets on sale soon!</b></p>
   <p class="swipe">Swipe <svg viewBox="0 0 34 20"><path d="M2 10h28M22 2l8 8-8 8"/></svg></p>
 </section>
 
@@ -121,10 +125,10 @@ body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(-
   <div class="cal"><p class="m">February</p><p class="d gold">18</p><p class="y">Thursday · 2027</p></div>
   <div class="facts">
     <div class="fact"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><p class="k">Time</p><p class="v">6:00 pm</p><p class="sm">Bring your apron!</p></div>
-    <div class="fact"><svg viewBox="0 0 48 48"><path d="M24 42s-13-13-13-23a13 13 0 0 1 26 0c0 10-13 23-13 23z"/><circle cx="24" cy="19" r="5"/></svg><p class="k">Where</p><p class="v">Scheck Plaza</p><p class="sm">18900 NE 25th Ave, Miami</p></div>
+    <div class="fact"><svg viewBox="0 0 48 48"><path d="M24 42s-13-13-13-23a13 13 0 0 1 26 0c0 10-13 23-13 23z"/><circle cx="24" cy="19" r="5"/></svg><p class="k">Where</p><p class="v sm2">MARJCC Scheck<br>Family Plaza</p><p class="sm">18900 NE 25th Ave, Miami</p></div>
     <div class="fact"><svg viewBox="0 0 48 48"><path d="M6 14h36v7a4 4 0 0 0 0 8v7H6v-7a4 4 0 0 0 0-8z"/><path d="M30 14v22" stroke-dasharray="3 4"/></svg><p class="k">Tickets</p><p class="v">$45</p><p class="sm">$320 · table of 8</p></div>
   </div>
-  <p class="cta">Registration opens soon · <b>link in bio</b></p>
+  <p class="cta"><span>🎟&#xFE0E;</span> Tickets on sale soon · <b>link in bio</b></p>
   <p class="pg">02 / 04</p>
   <p class="swipe">Swipe <svg viewBox="0 0 34 20"><path d="M2 10h28M22 2l8 8-8 8"/></svg></p>
 </section>
@@ -132,15 +136,19 @@ body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(-
 <!-- 3 · SPONSORSHIP -->
 <section class="s s3">
   <div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
-  <div class="head"><p class="kick">Challah Bake 2027</p><h2 class="gold">Sponsorship<br>Opportunities</h2><p class="sub">Help us braid the biggest Challah Bake in South Florida</p></div>
+  <div class="head"><p class="kick">Challah Bake 2027</p><h2 class="gold">Sponsorship Opportunities</h2><p class="sub">Help us braid the biggest Challah Bake in South Florida</p></div>
   <div class="tiers">
     <div class="tier"><svg viewBox="0 0 48 48"><path d="M18 6h12M18 6v8l-8 4v24h28V18l-8-4V6M18 14c2 3 10 3 12 0M10 22H6M38 22h4M18 30h12v8H18z"/></svg><span class="n">Aprons</span><span class="dots"></span><span class="p gold">$3,600</span></div>
+    <div class="tier sold"><svg viewBox="0 0 48 48"><path d="M10 16h28l-2 26H12zM18 16v-4a6 6 0 0 1 12 0v4"/></svg><span class="n">Bags</span><span class="st">Sold</span><span class="dots"></span><span class="p gold">$3,600</span></div>
+    <div class="tier sold"><svg viewBox="0 0 48 48"><path d="M8 8h32v26H8zM8 34v6M14 34v6M20 34v6M26 34v6M32 34v6M40 34v6M24 13l6 10H18zM24 29l-6-10h12z"/></svg><span class="n">Challah Covers</span><span class="st">Sold</span><span class="dots"></span><span class="p gold">$1,800</span></div>
+    <div class="tier sold"><svg viewBox="0 0 48 48"><path d="M10 8h28v34H10zM10 16h28M16 22h4M24 22h4M16 28h4M24 28h4M16 34h4M24 34h4M33 38v-8M33 30c-2-2-1-4 0-6 1 2 2 4 0 6M16 4v6M32 4v6"/></svg><span class="n">Shabbat Candle Times Magnet</span><span class="st">Sold</span><span class="dots"></span><span class="p gold">$1,800</span></div>
+    <div class="tier sold"><svg viewBox="0 0 48 48"><path d="M16 8h16l-3 5c6 4 11 12 11 20 0 7-5 9-16 9S8 40 8 33c0-8 5-16 11-20zM19 13h10M24 21v14M24 25l-4-3M24 25l4-3M24 30l-4-3M24 30l4-3"/></svg><span class="n">Ingredient Bags</span><span class="st">Sold</span><span class="dots"></span><span class="p gold">$1,500</span></div>
+    <div class="tier sold"><svg viewBox="0 0 48 48"><path d="M11 6h26v29H11zM15 10h18v21H15zM19 16h10M18 21h12M20 26h8M14 35l-5 7h30l-5-7M24 2v4"/></svg><span class="n">Acrylic Beracha</span><span class="st">Sold</span><span class="dots"></span><span class="p gold">$1,200</span></div>
     <div class="tier"><svg viewBox="0 0 48 48"><path d="M20 4h8v6l4 6v28H16V16l4-6zM16 24h16M16 34h16"/></svg><span class="n">Water</span><span class="dots"></span><span class="p gold">$1,000</span></div>
     <div class="tier"><svg viewBox="0 0 48 48"><path d="M4 12h40v24H4zM12 18v12M10 18v4c0 2 4 2 4 0v-4M36 18v12M36 18c-3 2-3 6 0 7M20 24a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/></svg><span class="n">Placemats</span><span class="dots"></span><span class="p gold">$1,000</span></div>
     <div class="tier"><svg viewBox="0 0 48 48"><path d="M17 20h6v22h-6zM31 20h6v22h-6zM14 44h12M28 44h12M20 18c-2-3 0-6 0-8 2 2 3 5 0 8zM34 18c-2-3 0-6 0-8 2 2 3 5 0 8z"/></svg><span class="n">Candles</span><span class="dots"></span><span class="p gold">$750</span></div>
     <div class="tier"><svg viewBox="0 0 48 48"><path d="M24 22c-4-6-12-2-8 4l8 7 8-7c4-6-4-10-8-4zM6 30l8 6h10M42 30l-8 6H24M6 30v8M42 30v8"/></svg><span class="n">Mitzvah</span><span class="f">Unlimited</span><span class="dots"></span><span class="p gold">$500</span></div>
   </div>
-  <div class="sold"><p class="kick">Already sold · thank you!</p><p><i>Bags</i> <span>◆</span> <i>Challah Covers</i> <span>◆</span> <i>Shabbat Candle Times Magnet</i> <span>◆</span> <i>Ingredient Bags</i> <span>◆</span> <i>Acrylic Beracha</i></p></div>
   <p class="pg">03 / 04</p>
   <p class="swipe">Swipe <svg viewBox="0 0 34 20"><path d="M2 10h28M22 2l8 8-8 8"/></svg></p>
 </section>
