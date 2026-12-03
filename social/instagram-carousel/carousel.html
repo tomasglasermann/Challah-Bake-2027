@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Instagram Carousel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=block" rel="stylesheet">
+<style>
+/* 4 slides of 1080 x 1350 (Instagram 4:5) laid side by side so the golden thread runs across them */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--hi:#FBEBB5;--sand:#F1E6D0;--cream:#F8E7BD;--henna:#B4532A;
+  --goldText:linear-gradient(180deg,#FFF3CC 8%,#F1CF7E 42%,#C99A3B 76%,#9A6B22)}
+html,body{width:4320px;height:1350px;background:var(--vel3)}
+body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(--sand)}
+.s{position:absolute;top:0;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(ellipse 85% 60% at 50% 34%,#7a1b33 0,var(--vel) 42%,var(--vel2) 76%,#2a0812 100%)}
+.s::before{content:"";position:absolute;inset:0;background:url(assets/zellige.svg) center/70px auto;opacity:.2;-webkit-mask:radial-gradient(ellipse 58% 50% at 50% 46%,transparent 40%,#000 100%);mask:radial-gradient(ellipse 58% 50% at 50% 46%,transparent 40%,#000 100%)}
+.s1{left:0}.s2{left:1080px}.s3{left:2160px}.s4{left:3240px}
+#thread,#dust{position:absolute;left:0;top:0;width:4320px;height:1350px;pointer-events:none}
+
+.brand{position:absolute;left:0;right:0;top:56px;display:flex;justify-content:center;align-items:center;gap:14px;color:#fff}
+.brand img{height:44px;display:block}
+.brand span{font:700 24px/1 Roboto;border-left:2px solid currentColor;padding-left:14px}
+.kick{font:600 22px/1 "Reem Kufi";letter-spacing:.32em;text-transform:uppercase;color:var(--gold2)}
+.gold{background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #22060d) drop-shadow(0 0 22px rgba(255,190,90,.3))}
+.orn{display:flex;align-items:center;justify-content:center;gap:16px}
+.orn i{width:80px;height:2px;background:var(--gold);position:relative}
+.orn i::after{content:"";position:absolute;top:50%;width:11px;height:11px;background:var(--gold);transform:translateY(-50%) rotate(45deg)}
+.orn i:first-child::after{right:-3px}.orn i:last-child::after{left:-3px}
+.lant{position:absolute;top:0}
+.lant::before{content:"";position:absolute;left:50%;top:0;border-left:2px dashed var(--gold);transform:translateX(-50%)}
+.lant img{position:relative;display:block;width:100%;filter:drop-shadow(0 0 24px rgba(241,207,126,.75))}
+.swipe{position:absolute;right:54px;bottom:54px;display:flex;align-items:center;gap:10px;font:600 20px/1 "Reem Kufi";letter-spacing:.18em;text-transform:uppercase;color:var(--gold2)}
+.swipe svg{width:34px;height:20px;stroke:var(--gold2);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pg{position:absolute;left:54px;bottom:54px;font:500 18px/1 "Reem Kufi";letter-spacing:.2em;color:rgba(241,230,208,.6)}
+
+/* ---- slide 1: save the date cover ---- */
+.s1 .kick{position:absolute;left:0;right:0;top:150px;text-align:center;font-size:30px;letter-spacing:.42em;color:var(--gold3)}
+.arch{position:absolute;left:50%;top:200px;width:700px;margin-left:-350px;aspect-ratio:710/768;container-type:inline-size}
+.arch::before{content:"";position:absolute;inset:-12% -18%;background:radial-gradient(closest-side,rgba(255,190,90,.3),transparent);z-index:-1}
+.arch>img{position:absolute;inset:0;width:100%;height:100%}
+.at{position:absolute;left:9%;right:9%;top:27%;display:flex;flex-direction:column;align-items:center;text-align:center}
+.at .pre{white-space:nowrap;font:500 2.9cqw/1.2 "Reem Kufi";letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.at h1{margin-top:1.6cqw;font:400 21cqw/.85 Rakkas}
+.at .theme{margin-top:3cqw;font:600 4.8cqw/1 "Reem Kufi";color:var(--cream);gap:2.2cqw}
+.at .theme i{width:7cqw}
+.at .he{margin-top:1cqw;font:500 4.2cqw/1.2 "Frank Ruhl Libre";color:var(--gold2)}
+.l1{left:70px;width:96px}.l1::before{height:150px}.l1 img{margin-top:140px}
+.l2{left:200px;width:62px}.l2::before{height:60px}.l2 img{margin-top:52px}
+.l3{right:70px;width:96px}.l3::before{height:150px}.l3 img{margin-top:140px}
+.l4{right:200px;width:62px}.l4::before{height:60px}.l4 img{margin-top:52px}
+.date{position:absolute;left:50%;top:992px;transform:translateX(-50%);display:flex;align-items:center;gap:22px;padding:20px 46px 18px;border-radius:999px;background:linear-gradient(180deg,#2c0a14,var(--vel3));box-shadow:0 0 0 2px var(--gold) inset,0 0 0 7px var(--vel2),0 0 0 9px rgba(201,154,59,.55),0 20px 40px -16px #000;white-space:nowrap}
+.date b{font:400 46px/1 Rakkas;color:var(--gold3)}
+.date span{width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.s1 .info{position:absolute;left:0;right:0;top:1112px;text-align:center;font:500 27px/1.3 "Reem Kufi";color:var(--cream);letter-spacing:.04em}
+
+/* ---- slide 2: details ---- */
+.s2 .head{position:absolute;left:0;right:0;top:160px;text-align:center}
+.s2 h2{margin-top:14px;font:400 120px/.9 Rakkas}
+.cal{position:absolute;left:50%;top:420px;width:330px;margin-left:-165px;border-radius:26px;overflow:hidden;text-align:center;background:linear-gradient(180deg,#2c0a14,var(--vel3));box-shadow:0 0 0 2px var(--gold) inset,0 0 0 8px var(--vel2),0 0 0 10px rgba(201,154,59,.6),0 0 60px rgba(255,190,90,.25),0 30px 50px -20px #000}
+.cal .m{padding:16px 0 12px;font:700 30px/1 "Reem Kufi";letter-spacing:.3em;color:var(--vel3);background:var(--goldText)}
+.cal .d{padding:12px 0 0;font:400 170px/1 Rakkas}
+.cal .y{padding:0 0 22px;font:600 26px/1 "Reem Kufi";letter-spacing:.3em;color:var(--gold2)}
+.facts{position:absolute;left:110px;right:110px;top:830px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.fact{padding:26px 16px 22px;border-radius:20px;background:rgba(34,6,13,.6);box-shadow:0 0 0 1.5px rgba(201,154,59,.7) inset}
+.fact svg{width:44px;height:44px;stroke:var(--gold2);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.fact .k{margin-top:8px;font:600 15px/1 "Reem Kufi";letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.fact .v{margin-top:10px;font:400 34px/1 Rakkas;color:var(--gold3)}
+.fact .sm{margin-top:6px;font:500 17px/1.3 "Reem Kufi";color:var(--cream)}
+.s2 .cta{position:absolute;left:0;right:0;top:1106px;text-align:center;font:500 25px/1.3 "Reem Kufi";color:var(--cream)}
+.s2 .cta b{color:var(--gold3);font-weight:600}
+
+/* ---- slide 3: sponsorship ---- */
+.s3 .head,.s4 .head{position:absolute;left:0;right:0;top:150px;text-align:center}
+.s3 h2,.s4 h2{margin-top:14px;font:400 96px/.92 Rakkas}
+.s3 .sub{margin-top:18px;font:500 26px/1.3 "Reem Kufi";color:var(--cream)}
+.tiers{position:absolute;left:90px;right:90px;top:478px}
+.tier{display:flex;align-items:center;gap:22px;height:86px;padding:0 28px;margin-bottom:12px;border-radius:20px;background:linear-gradient(90deg,rgba(94,20,39,.9),rgba(34,6,13,.9));box-shadow:0 0 0 1.5px rgba(201,154,59,.75) inset}
+.tier svg{width:48px;height:48px;flex-shrink:0;stroke:var(--gold2);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tier .n{font:600 34px/1 "Reem Kufi";color:var(--cream)}
+.tier .f{font:500 16px/1 "Reem Kufi";color:var(--gold3);padding:6px 14px;border-radius:999px;box-shadow:0 0 0 1.5px var(--gold) inset}
+.tier .dots{flex:1;height:0;border-bottom:3px dotted rgba(201,154,59,.55);transform:translateY(8px)}
+.tier .p{font:400 48px/1 Rakkas}
+.sold{position:absolute;left:90px;right:90px;top:996px;text-align:center;padding:20px 30px;border-radius:18px;background:rgba(34,6,13,.55);box-shadow:0 0 0 1px rgba(201,154,59,.4) inset}
+.sold .k{font-size:16px}
+.sold p{margin-top:10px;font:500 20px/1.45 "Reem Kufi";color:rgba(241,230,208,.8)}
+.sold p i{font-style:normal;white-space:nowrap}.sold p span{color:var(--gold2);margin:0 8px}
+
+/* ---- slide 4: become a sponsor + thanks ---- */
+.contact{position:absolute;left:150px;right:150px;top:440px;padding:40px 40px 36px;border-radius:28px;text-align:center;background:linear-gradient(180deg,#2c0a14,var(--vel3));box-shadow:0 0 0 2px var(--gold) inset,0 0 0 8px var(--vel2),0 0 0 10px rgba(201,154,59,.55),0 30px 50px -20px #000}
+.contact .nm{margin-top:14px;font:400 66px/1 Rakkas}
+.contact .ln{margin-top:18px;font:500 30px/1.5 Roboto;color:var(--cream)}
+.contact .ln b{color:var(--gold3);font-weight:500}
+.thanks{position:absolute;left:0;right:0;top:830px;text-align:center}
+.thanks .t{margin-top:16px;display:flex;justify-content:center}
+.thanks img{height:190px;display:block;filter:drop-shadow(0 0 30px rgba(255,190,90,.25))}
+.s4 .end{position:absolute;left:0;right:0;top:1110px;text-align:center;font:400 40px/1 Rakkas;color:var(--gold3)}
+.s4 .end span{font:500 30px/1 "Frank Ruhl Libre";color:var(--gold2)}
+</style>
+</head>
+<body>
+<canvas id="dust" width="4320" height="1350"></canvas>
+
+<!-- 1 · SAVE THE DATE -->
+<section class="s s1">
+  <div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+  <div class="lant l1"><img src="assets/lantern.svg" alt=""></div><div class="lant l2"><img src="assets/lantern.svg" alt=""></div>
+  <div class="lant l3"><img src="assets/lantern.svg" alt=""></div><div class="lant l4"><img src="assets/lantern.svg" alt=""></div>
+  <p class="kick">Save the Date</p>
+  <div class="arch"><img src="assets/arch.svg" alt="">
+    <div class="at"><p class="pre">9th Annual Hebraica</p><h1 class="gold">Challah<br>Bake</h1><p class="theme orn"><i></i>Golden Threads<i></i></p><p class="he" lang="he" dir="rtl">חוטי זהב</p></div>
+  </div>
+  <div class="date"><b>Thursday</b><span></span><b>Feb 18, 2027</b><span></span><b>6:00 pm</b></div>
+  <p class="info">Scheck Family Plaza · The biggest Challah Bake in South Florida</p>
+  <p class="swipe">Swipe <svg viewBox="0 0 34 20"><path d="M2 10h28M22 2l8 8-8 8"/></svg></p>
+</section>
+
+<!-- 2 · DETAILS -->
+<section class="s s2">
+  <div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+  <div class="head"><p class="kick">Mark your calendar</p><h2 class="gold">Save the Date</h2></div>
+  <div class="cal"><p class="m">February</p><p class="d gold">18</p><p class="y">Thursday · 2027</p></div>
+  <div class="facts">
+    <div class="fact"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><p class="k">Time</p><p class="v">6:00 pm</p><p class="sm">Bring your apron!</p></div>
+    <div class="fact"><svg viewBox="0 0 48 48"><path d="M24 42s-13-13-13-23a13 13 0 0 1 26 0c0 10-13 23-13 23z"/><circle cx="24" cy="19" r="5"/></svg><p class="k">Where</p><p class="v">Scheck Plaza</p><p class="sm">18900 NE 25th Ave, Miami</p></div>
+    <div class="fact"><svg viewBox="0 0 48 48"><path d="M6 14h36v7a4 4 0 0 0 0 8v7H6v-7a4 4 0 0 0 0-8z"/><path d="M30 14v22" stroke-dasharray="3 4"/></svg><p class="k">Tickets</p><p class="v">$45</p><p class="sm">$320 · table of 8</p></div>
+  </div>
+  <p class="cta">Registration opens soon · <b>link in bio</b></p>
+  <p class="pg">02 / 04</p>
+  <p class="swipe">Swipe <svg viewBox="0 0 34 20"><path d="M2 10h28M22 2l8 8-8 8"/></svg></p>
+</section>
+
+<!-- 3 · SPONSORSHIP -->
+<section class="s s3">
+  <div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+  <div class="head"><p class="kick">Challah Bake 2027</p><h2 class="gold">Sponsorship<br>Opportunities</h2><p class="sub">Help us braid the biggest Challah Bake in South Florida</p></div>
+  <div class="tiers">
+    <div class="tier"><svg viewBox="0 0 48 48"><path d="M18 6h12M18 6v8l-8 4v24h28V18l-8-4V6M18 14c2 3 10 3 12 0M10 22H6M38 22h4M18 30h12v8H18z"/></svg><span class="n">Aprons</span><span class="dots"></span><span class="p gold">$3,600</span></div>
+    <div class="tier"><svg viewBox="0 0 48 48"><path d="M20 4h8v6l4 6v28H16V16l4-6zM16 24h16M16 34h16"/></svg><span class="n">Water</span><span class="dots"></span><span class="p gold">$1,000</span></div>
+    <div class="tier"><svg viewBox="0 0 48 48"><path d="M4 12h40v24H4zM12 18v12M10 18v4c0 2 4 2 4 0v-4M36 18v12M36 18c-3 2-3 6 0 7M20 24a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/></svg><span class="n">Placemats</span><span class="dots"></span><span class="p gold">$1,000</span></div>
+    <div class="tier"><svg viewBox="0 0 48 48"><path d="M17 20h6v22h-6zM31 20h6v22h-6zM14 44h12M28 44h12M20 18c-2-3 0-6 0-8 2 2 3 5 0 8zM34 18c-2-3 0-6 0-8 2 2 3 5 0 8z"/></svg><span class="n">Candles</span><span class="dots"></span><span class="p gold">$750</span></div>
+    <div class="tier"><svg viewBox="0 0 48 48"><path d="M24 22c-4-6-12-2-8 4l8 7 8-7c4-6-4-10-8-4zM6 30l8 6h10M42 30l-8 6H24M6 30v8M42 30v8"/></svg><span class="n">Mitzvah</span><span class="f">Unlimited</span><span class="dots"></span><span class="p gold">$500</span></div>
+  </div>
+  <div class="sold"><p class="kick">Already sold · thank you!</p><p><i>Bags</i> <span>◆</span> <i>Challah Covers</i> <span>◆</span> <i>Shabbat Candle Times Magnet</i> <span>◆</span> <i>Ingredient Bags</i> <span>◆</span> <i>Acrylic Beracha</i></p></div>
+  <p class="pg">03 / 04</p>
+  <p class="swipe">Swipe <svg viewBox="0 0 34 20"><path d="M2 10h28M22 2l8 8-8 8"/></svg></p>
+</section>
+
+<!-- 4 · BECOME A SPONSOR + THANKS -->
+<section class="s s4">
+  <div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+  <div class="head"><p class="kick">Join the braid</p><h2 class="gold">Become a<br>Sponsor</h2></div>
+  <div class="contact"><p class="kick">Contact</p><p class="nm gold">Diani Azout</p><p class="ln"><b>DianiA@marjcc.org</b><br>305.932.4200 x119</p></div>
+  <div class="thanks"><p class="kick">Thank you to our sponsors</p><div class="t"><img src="assets/vicenza-miami-gold.png" alt="Vicenza Miami Deluxe"></div></div>
+  <p class="end">Shabbat Shalom · <span lang="he" dir="rtl">שבת שלום</span></p>
+  <p class="pg">04 / 04</p>
+</section>
+
+<svg id="thread" viewBox="0 0 4320 1350" aria-hidden="true"></svg>
+
+<script>
+document.fonts.ready.then(() => {
+  // golden thread across all four slides (a gentle wave near the bottom)
+  const pts = [], A = 9, P = 52;
+  const yAt = (x) => 1252 + 16 * Math.sin(x / 540 * Math.PI);
+  for (let x = -20; x <= 4340; x += 2) {
+    const y = yAt(x), dy = (yAt(x + 1) - y), n = Math.hypot(1, dy);
+    pts.push([x, y, -dy / n, 1 / n]);
+  }
+  const cols = ['#9A6B22', '#D6A846', '#F3D48A'];
+  let out = '';
+  const base = pts.map(([x, y], i) => (i ? 'L' : 'M') + x + ' ' + y.toFixed(1)).join('');
+  out += `<path d="${base}" fill="none" stroke="rgba(255,190,90,.2)" stroke-width="40" filter="blur(8px)"/>`;
+  let len = 0, prev = pts[0];
+  const L = pts.map((p) => (len += Math.hypot(p[0] - prev[0], p[1] - prev[1]), prev = p, len));
+  for (let k = 0; k < 3; k++) {
+    const d = pts.map(([x, y, nx, ny], i) => { const o = A * Math.sin((2 * Math.PI * L[i]) / P + (k * 2 * Math.PI) / 3); return (i ? 'L' : 'M') + (x + nx * o).toFixed(1) + ' ' + (y + ny * o).toFixed(1); }).join('');
+    out += `<path d="${d}" fill="none" stroke="#3a1606" stroke-width="8" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${cols[k]}" stroke-width="5.4" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#FFF3CC" stroke-width="1.4" opacity=".55"/>`;
+  }
+  // a keystone star where each slide meets the next
+  for (const x of [1080, 2160, 3240]) {
+    const y = yAt(x);
+    out += `<g transform="translate(${x} ${y})"><path d="M-26 0 0-26 26 0 0 26Z" fill="#22060d" stroke="#E2BE6E" stroke-width="3"/><path d="M0-12 10.4 6H-10.4Z M0 12-10.4-6H10.4Z" fill="#F1CF7E"/></g>`;
+  }
+  document.getElementById('thread').innerHTML = out;
+
+  // gold dust
+  const cv = document.getElementById('dust'), g = cv.getContext('2d');
+  let seed = 11; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 420; i++) {
+    const x = rnd() * 4320, y = rnd() * 1350, r = rnd() * 2.2 + .4;
+    g.fillStyle = `rgba(241,${207 + rnd() * 30 | 0},${126 + rnd() * 60 | 0},${.2 + rnd() * .55})`;
+    g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+    if (rnd() > .94) { g.strokeStyle = 'rgba(251,235,181,.6)'; g.lineWidth = 1; g.beginPath(); g.moveTo(x - 8, y); g.lineTo(x + 8, y); g.moveTo(x, y - 8); g.lineTo(x, y + 8); g.stroke(); }
+  }
+  document.body.dataset.ready = '1';
+});
+</script>
+</body>
+</html>
