@@ -8,7 +8,10 @@ window.CB_CONFIG = {
   // Redpium registration / tickets. Example: `https://...` or `<iframe src="..."></iframe>`
   redpiumEmbed: ``,
 
-  // GivingFuel sponsorship / donations form. URL or full embed snippet.
+  // GivingFuel donation page. Opens in a new tab from the "Sponsor" and "Donate now" buttons.
+  givingFuelLink: "https://JCCAventura.givingfuel.com/challah-bake",
+
+  // Optional: a GivingFuel embedded form (iframe/script). If set, it shows inside the page instead of the donate card.
   givingFuelEmbed: ``,
 
   // Event start (Miami time). Used by the countdown.

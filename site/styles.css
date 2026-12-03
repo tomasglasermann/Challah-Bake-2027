@@ -236,3 +236,4 @@ p{margin:0}
   html{scroll-behavior:auto}
 }
 @media (max-width:520px){.when span{display:block}.when b{display:none}}
+.soon.donate{border-style:solid;box-shadow:0 0 0 1px rgba(201,154,59,.25),0 20px 50px -20px rgba(201,154,59,.35)}

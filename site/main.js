@@ -81,7 +81,7 @@
       <h3>${esc(t.name)}</h3>
       <p class="price">${money(t.price)}</p>
       ${t.sold ? '<span class="stamp">Sold</span><span class="btn btn-ghost" aria-disabled="true">Sold out</span>'
-               : `<a class="btn btn-ghost" href="#give" aria-label="Sponsor ${esc(t.name)}, ${money(t.price)}">Sponsor</a>`}
+               : `<a class="btn btn-ghost" href="${esc(cfg.givingFuelLink || '#give')}"${cfg.givingFuelLink ? ' target="_blank" rel="noopener"' : ''} aria-label="Sponsor ${esc(t.name)}, ${money(t.price)}">Sponsor</a>`}
     </article>`).join('');
   watch($('#tiers'));
 
@@ -109,6 +109,17 @@
     slot.appendChild(tpl.content);
   };
   $$('[data-embed]').forEach((slot) => mountEmbed(slot, cfg[slot.dataset.embed]));
+
+  /* GivingFuel donation link: turn the "coming soon" card into a donate card */
+  const gSlot = $('#givingSlot');
+  if (gSlot && cfg.givingFuelLink && !(cfg.givingFuelEmbed || '').trim()) {
+    gSlot.innerHTML = `<div class="soon donate">
+      <span class="soon-ico" aria-hidden="true"></span>
+      <h3>Sponsor or donate online</h3>
+      <p>Choose your sponsorship or make a gift in a few taps. Secure checkout by GivingFuel.</p>
+      <a class="btn btn-gold" href="${esc(cfg.givingFuelLink)}" target="_blank" rel="noopener">Donate now</a>
+    </div>`;
+  }
 
   /* ---------- gallery ---------- */
   const grid = $('#galleryGrid');
