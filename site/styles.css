@@ -188,6 +188,8 @@ p{margin:0}
 .tier.sold .price{text-decoration:line-through;text-decoration-color:var(--gold)}
 .stamp{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%) rotate(-12deg);font:400 30px/1 Rakkas,serif;color:#FFE4D2;background:var(--henna);padding:6px 18px;border-radius:6px;box-shadow:0 0 0 2px var(--gold2),0 6px 16px rgba(0,0,0,.4);z-index:2}
 @media(min-width:900px){.tiers{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+.tier.wide{grid-column:1/-1}
+@media(min-width:600px){.tier.wide{flex-direction:row;justify-content:center;gap:22px;padding:18px 24px}.tier.wide svg,.tier.wide .price{margin:0}.tier.wide .flag{position:static;order:5}}
 .give-wrap{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:34px;scroll-margin-top:80px}
 .contact{padding:22px;border-radius:16px;background:rgba(94,20,39,.5);box-shadow:0 0 0 1px rgba(201,154,59,.4) inset;display:flex;flex-direction:column;gap:4px}
 .c-name{font:400 34px/1.1 Rakkas,serif;color:var(--gold3)}

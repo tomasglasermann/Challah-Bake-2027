@@ -61,6 +61,7 @@
     water: 'M20 4h8v6l4 6v28H16V16l4-6zM16 24h16M16 34h16',
     mat: 'M4 12h40v24H4zM12 18v12M10 18v4c0 2 4 2 4 0v-4M36 18v12M36 18c-3 2-3 6 0 7M20 24a4 4 0 1 0 8 0 4 4 0 1 0-8 0',
     candles: 'M17 20h6v22h-6zM31 20h6v22h-6zM14 44h12M28 44h12M20 18c-2-3 0-6 0-8 2 2 3 5 0 8zM34 18c-2-3 0-6 0-8 2 2 3 5 0 8z',
+    plaque: 'M11 6h26v29H11zM15 10h18v21H15zM19 16h10M18 21h12M20 26h8M14 35l-5 7h30l-5-7M24 2v4',
     heart: 'M24 22c-4-6-12-2-8 4l8 7 8-7c4-6-4-10-8-4zM6 30l8 6h10M42 30l-8 6H24M6 30v8M42 30v8',
   };
   const TIERS = [
@@ -68,14 +69,15 @@
     { name: 'Bags', price: 3600, icon: 'bag', sold: true },
     { name: 'Challah Covers', price: 1800, icon: 'cover' },
     { name: 'Ingredient Bags', price: 1500, icon: 'sack' },
+    { name: 'Acrylic Beracha', price: 1200, icon: 'plaque' },
     { name: 'Water', price: 1000, icon: 'water' },
     { name: 'Placemats', price: 1000, icon: 'mat' },
     { name: 'Candles', price: 750, icon: 'candles' },
-    { name: 'Mitzvah', price: 500, icon: 'heart', flag: 'Unlimited' },
+    { name: 'Mitzvah', price: 500, icon: 'heart', flag: 'Unlimited', wide: true },
   ];
   const money = (n) => '$' + n.toLocaleString('en-US');
   $('#tiers').innerHTML = TIERS.map((t, i) => `
-    <article class="tier reveal${t.sold ? ' sold' : ''}" style="--rd:${(i % 4) * 0.08}s">
+    <article class="tier reveal${t.sold ? ' sold' : ''}${t.wide ? ' wide' : ''}" style="--rd:${(i % 4) * 0.08}s">
       ${t.flag ? `<span class="flag">${esc(t.flag)}</span>` : ''}
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="${ICONS[t.icon]}"/></svg>
       <h3>${esc(t.name)}</h3>
