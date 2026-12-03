@@ -6,91 +6,79 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=block" rel="stylesheet">
 <style>
-/* Letter 8.5 x 11 in + 0.125 in bleed = 8.75 x 11.25 in (840 x 1080 px @96) */
+/* Letter 8.5 x 11 in + 0.125 in bleed = 8.75 x 11.25 in (840 x 1080 px @96). Safe area starts 36px in. */
 @page{size:8.75in 11.25in;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--hi:#FBEBB5;--sand:#F1E6D0;--paper:#FBF5E8;--ink:#2B1216;--henna:#B4532A;--muted:#6b4a3e;
+:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--hi:#FBEBB5;--sand:#F1E6D0;--cream:#F8E7BD;--henna:#B4532A;
   --goldText:linear-gradient(180deg,#FFF3CC 8%,#F1CF7E 42%,#C99A3B 76%,#9A6B22)}
-html,body{width:840px;height:1080px;background:var(--paper)}
-body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
-/* paper texture: faint zellige */
-body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.svg) center/58px auto;opacity:.05;filter:sepia(1)}
+html,body{width:840px;height:1080px}
+body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(--sand);background:radial-gradient(ellipse 80% 55% at 30% 20%,#7a1b33 0,var(--vel) 40%,var(--vel2) 75%,#2a0812 100%);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.svg) center/54px auto;opacity:.16;-webkit-mask:linear-gradient(180deg,#000,rgba(0,0,0,.35) 45%,rgba(0,0,0,.6));mask:linear-gradient(180deg,#000,rgba(0,0,0,.35) 45%,rgba(0,0,0,.6))}
+#dust{position:absolute;inset:0;pointer-events:none}
 
-/* ---------- header ---------- */
-.head{position:absolute;left:0;right:0;top:0;height:254px;background:radial-gradient(ellipse 60% 90% at 50% 0,#7a1b33 0,var(--vel) 45%,var(--vel2) 100%);overflow:hidden}
-.head::before{content:"";position:absolute;inset:0;background:url(assets/zellige.svg) center/52px auto;opacity:.26;-webkit-mask:radial-gradient(ellipse 36% 62% at 50% 38%,transparent 55%,#000 100%);mask:radial-gradient(ellipse 36% 62% at 50% 38%,transparent 55%,#000 100%)}
-.head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,#8e6220,var(--gold3) 30%,var(--hi) 50%,var(--gold3) 70%,#8e6220)}
-.scal{position:absolute;left:0;right:0;top:254px;height:11px;background:radial-gradient(circle at 50% 0,var(--vel2) 6px,transparent 6.6px) 0 0/16px 11px repeat-x}
+/* ---------- hero: arch with the wordmark ---------- */
+.arch{position:absolute;left:38px;top:22px;width:372px;aspect-ratio:710/768;container-type:inline-size}
+.arch::before{content:"";position:absolute;inset:-10% -14%;background:radial-gradient(closest-side,rgba(255,190,90,.28),transparent);z-index:-1}
+.arch>img{position:absolute;inset:0;width:100%;height:100%}
+.arch-text{position:absolute;left:9%;right:9%;top:27%;display:flex;flex-direction:column;align-items:center;text-align:center}
+.pre{white-space:nowrap;font:500 2.9cqw/1.2 "Reem Kufi";letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.title{margin-top:1.6cqw;font:400 21cqw/.85 Rakkas;background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .7cqw 0 #22060d) drop-shadow(0 0 3cqw rgba(255,190,90,.35))}
+.theme{margin-top:3cqw;display:flex;align-items:center;gap:2.2cqw;font:600 4.8cqw/1 "Reem Kufi";color:var(--cream)}
+.theme i{width:7cqw;height:1.5px;background:var(--gold);position:relative}
+.theme i::after{content:"";position:absolute;top:50%;width:1.6cqw;height:1.6cqw;background:var(--gold);transform:translateY(-50%) rotate(45deg)}
+.theme i:first-child::after{right:-.6cqw}.theme i:last-child::after{left:-.6cqw}
+.hebrew{margin-top:1cqw;font:500 4.2cqw/1.2 "Frank Ruhl Libre";color:var(--gold2)}
 .lant{position:absolute;top:0}
 .lant::before{content:"";position:absolute;left:50%;top:0;border-left:1.2px dashed var(--gold);transform:translateX(-50%)}
-.lant img{position:relative;display:block;width:100%;filter:drop-shadow(0 0 14px rgba(241,207,126,.65))}
-.la{left:62px;width:50px}.la::before{height:46px}.la img{margin-top:40px}
-.lb{left:142px;width:34px}.lb::before{height:20px}.lb img{margin-top:16px}
-.lc{right:62px;width:50px}.lc::before{height:46px}.lc img{margin-top:40px}
-.ld{right:142px;width:34px}.ld::before{height:20px}.ld img{margin-top:16px}
-.htxt{position:absolute;left:0;right:0;top:24px;text-align:center;display:flex;flex-direction:column;align-items:center}
-.pre{font:600 12px/1 "Reem Kufi";letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
-.title{font:400 84px/.9 Rakkas;margin-top:8px;background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #22060d) drop-shadow(0 0 18px rgba(255,190,90,.25))}
-.theme{display:flex;align-items:center;gap:12px;margin-top:8px;font:600 21px/1 "Reem Kufi";color:#F8E7BD}
-.theme i{width:46px;height:1.5px;background:var(--gold);position:relative}
-.theme i::after{content:"";position:absolute;top:50%;width:7px;height:7px;background:var(--gold);transform:translateY(-50%) rotate(45deg)}
-.theme i:first-child::after{right:-2px}.theme i:last-child::after{left:-2px}
-.he{margin-top:5px;font:500 17px/1 "Frank Ruhl Libre";color:var(--gold2)}
-.ribbon{position:absolute;left:50%;top:196px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:9px 26px 8px;border-radius:999px;background:linear-gradient(180deg,#2c0a14,var(--vel3));box-shadow:0 0 0 1.5px var(--gold) inset,0 0 0 4px var(--vel2),0 0 0 5px rgba(201,154,59,.5);font:600 15px/1 "Reem Kufi";letter-spacing:.2em;text-transform:uppercase;color:var(--gold3);white-space:nowrap}
-.ribbon b{font:500 16px/1 "Frank Ruhl Libre";letter-spacing:0;color:var(--gold2)}
+.lant img{position:relative;display:block;width:100%;filter:drop-shadow(0 0 16px rgba(241,207,126,.7))}
+.l1{right:112px;width:34px}.l1::before{height:22px}.l1 img{margin-top:18px}
+.l2{right:40px;width:52px}.l2::before{height:62px}.l2 img{margin-top:56px}
 
-/* ---------- body ---------- */
-.body{position:absolute;left:44px;right:44px;top:284px;display:grid;grid-template-columns:262px 1fr;gap:28px}
-h2{display:flex;align-items:center;gap:10px;font:400 30px/1 Rakkas;color:var(--vel);margin-bottom:12px}
-h2::after{content:"";flex:1;height:1.5px;background:linear-gradient(90deg,var(--gold),transparent)}
-h2 small{font:600 11px/1 "Reem Kufi";letter-spacing:.18em;text-transform:uppercase;color:var(--henna);align-self:flex-end;margin-bottom:4px}
+/* ---------- recipe title + ingredients ---------- */
+.rtitle{position:absolute;left:446px;right:150px;top:40px}
+.kick{font:600 11px/1 "Reem Kufi";letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+.rtitle h2{margin-top:10px;font:400 56px/.9 Rakkas;background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #22060d)}
+.rtitle .he2{margin-top:6px;font:500 21px/1 "Frank Ruhl Libre";color:var(--gold2)}
+.ing{position:absolute;left:446px;right:40px;top:202px;padding:16px 18px 12px;border-radius:18px;background:linear-gradient(180deg,rgba(34,6,13,.72),rgba(34,6,13,.9));box-shadow:0 0 0 1.5px var(--gold) inset,0 0 0 5px rgba(34,6,13,.6),0 0 0 6.5px rgba(201,154,59,.55),0 20px 40px -18px #000}
+.ing h3{display:flex;align-items:center;gap:10px;font:600 13px/1 "Reem Kufi";letter-spacing:.24em;text-transform:uppercase;color:var(--gold3)}
+.ing h3::before,.ing h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.ing h3::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.ing ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:14px;margin-top:8px}
+.ing li{display:grid;grid-template-columns:34px 1fr;align-items:center;gap:9px;padding:6px 0;border-bottom:1px dotted rgba(201,154,59,.4)}
+.ing li:nth-last-child(-n+2){border-bottom:0}
+.ing svg{width:34px;height:34px;fill:none;stroke:var(--gold2);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.amt{display:block;font:400 19px/1 Rakkas;background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent}
+.what{display:block;margin-top:2px;font:500 12px/1.15 "Reem Kufi";color:var(--cream)}
+.what em{font-style:normal;color:var(--gold2);font-size:10.5px}
 
-/* ingredients card */
-.ing{position:relative;padding:18px 18px 10px;border-radius:18px;background:linear-gradient(180deg,var(--vel),var(--vel3));color:var(--sand);box-shadow:0 0 0 1.5px var(--gold) inset,0 0 0 5px var(--paper),0 0 0 6.5px var(--gold),0 18px 36px -16px rgba(94,20,39,.55)}
-.ing::before{content:"";position:absolute;inset:0;border-radius:18px;background:url(assets/zellige.svg) center/40px auto;opacity:.08}
-.ing h2{color:var(--gold3);margin-bottom:8px;position:relative}
-.ing h2::after{background:linear-gradient(90deg,var(--gold),transparent)}
-.ing ul{list-style:none;position:relative}
-.ing li{display:grid;grid-template-columns:36px 1fr;align-items:center;gap:10px;padding:5px 0;border-bottom:1px dotted rgba(201,154,59,.45)}
-.ing li:last-child{border-bottom:0}
-.ing svg{width:36px;height:36px;fill:none;stroke:var(--gold2);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.amt{display:block;font:400 21px/1 Rakkas;background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent}
-.what{display:block;margin-top:2px;font:500 13.5px/1.15 "Reem Kufi";color:#F8E7BD}
-.what em{font-style:normal;color:var(--gold2);font-size:11.5px}
-.yield{position:relative;margin-top:10px;padding-top:10px;border-top:1px solid rgba(201,154,59,.5);text-align:center;font:500 11.5px/1.35 "Reem Kufi";color:var(--sand)}
-.yield b{color:var(--gold3);font-weight:600}
-
-/* method */
-.steps{position:relative;list-style:none}
-.braid{position:absolute;left:21px;top:0;width:20px;height:10px;overflow:visible}
-.step{position:relative;display:grid;grid-template-columns:62px 1fr 54px;gap:12px;align-items:center;padding:5px 0;min-height:74px}
-.num{position:relative;z-index:1;width:46px;height:46px;margin-left:8px;display:grid;place-items:center}
-.num::before{content:"";position:absolute;inset:6px;transform:rotate(45deg);background:linear-gradient(180deg,var(--vel),var(--vel3));box-shadow:0 0 0 1.8px var(--gold) inset,0 0 0 3px var(--paper),0 0 0 4.2px var(--gold);border-radius:4px}
-.num span{position:relative;font:400 20px/1 Rakkas;color:var(--gold3);margin-top:2px}
-.step h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:600 18px/1.1 "Reem Kufi";color:var(--vel)}
-.step p{margin-top:4px;font:400 13px/1.4 Roboto;color:var(--ink)}
-.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px 3px 8px;border-radius:999px;background:#F3E3C0;color:var(--henna);font:600 11.5px/1.2 "Reem Kufi";box-shadow:0 0 0 1px rgba(180,83,42,.35) inset}
+/* ---------- method: snaking golden braid ---------- */
+.mhead{position:absolute;left:40px;right:40px;top:456px;display:flex;align-items:center;gap:14px;font:400 30px/1 Rakkas;color:var(--gold3)}
+.mhead::before,.mhead::after{content:"";flex:1;height:1.5px;background:linear-gradient(90deg,transparent,var(--gold))}
+.mhead::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.mhead span{font:600 11px/1 "Reem Kufi";letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+#rope{position:absolute;left:0;top:0;width:840px;height:1080px;overflow:visible}
+.step{position:absolute;width:212px;margin-left:-106px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.med{position:relative;width:82px;height:82px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#6d1a30,var(--vel3) 75%);box-shadow:0 0 0 2px var(--gold) inset,0 0 0 5px var(--vel3),0 0 0 6.5px var(--gold2),0 0 26px rgba(255,190,90,.35)}
+.med svg{width:44px;height:44px;fill:none;stroke:var(--gold3);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.med svg .w{stroke:var(--hi);opacity:.85}
+.num{position:absolute;left:-12px;top:-8px;width:34px;height:34px;display:grid;place-items:center}
+.num::before{content:"";position:absolute;inset:5px;transform:rotate(45deg);background:var(--goldText);border-radius:3px;box-shadow:0 0 0 2px var(--vel3),0 4px 8px rgba(0,0,0,.4)}
+.num b{position:relative;font:400 16px/1 Rakkas;color:var(--vel3);margin-top:2px}
+.step h4{margin-top:12px;font:600 17px/1.1 "Reem Kufi";color:var(--cream)}
+.step p{margin-top:4px;font:400 12.5px/1.4 Roboto;color:var(--sand);opacity:.92}
+.chip{display:inline-flex;align-items:center;gap:5px;margin-top:7px;padding:4px 11px 4px 9px;border-radius:999px;background:rgba(201,154,59,.16);box-shadow:0 0 0 1px rgba(226,190,110,.6) inset;color:var(--gold3);font:600 11.5px/1.1 "Reem Kufi"}
 .chip svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
-.ico{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#fff7e4,#f1e1bd);box-shadow:0 0 0 1.2px var(--gold) inset}
-.ico svg{width:34px;height:34px;fill:none;stroke:var(--vel);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.ico svg .g{stroke:var(--gold)}
 
-/* challah illustration */
-.bake{position:absolute;left:44px;width:262px;top:0;display:flex;flex-direction:column;align-items:center}
-.bake img{width:262px;display:block;filter:drop-shadow(0 10px 12px rgba(60,20,10,.25))}
-.bake p{margin-top:4px;font:400 22px/1 Rakkas;color:var(--vel)}
+/* ---------- blessing ---------- */
+.bless{position:absolute;left:40px;right:40px;top:882px;height:98px;display:grid;grid-template-columns:1.3fr 1px 1fr;gap:20px;align-items:center;padding:0 24px;border-radius:16px;background:linear-gradient(90deg,rgba(34,6,13,.85),rgba(34,6,13,.7));box-shadow:0 0 0 1.5px var(--gold) inset,0 0 0 5px rgba(34,6,13,.5),0 0 0 6.5px rgba(201,154,59,.5)}
+.bless .k{font:600 10px/1 "Reem Kufi";letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+.bless .tr{margin-top:6px;font:500 12px/1.35 "Reem Kufi";font-style:italic;color:var(--cream)}
+.bless .en{margin-top:3px;font:400 10.5px/1.35 Roboto;color:var(--sand);opacity:.85}
+.bless .div{height:70%;background:linear-gradient(180deg,transparent,var(--gold),transparent)}
+.bless .hb{font:500 17.5px/1.45 "Frank Ruhl Libre";color:var(--hi);text-align:center}
 
-/* blessing */
-.bless{position:absolute;left:334px;right:44px;top:0;padding:16px 26px 15px;border-radius:18px;background:linear-gradient(180deg,var(--vel),var(--vel3));color:var(--sand);text-align:center;box-shadow:0 0 0 1.5px var(--gold) inset,0 0 0 5px var(--paper),0 0 0 6.5px var(--gold),0 18px 36px -16px rgba(94,20,39,.55);overflow:hidden}
-.bless::before{content:"";position:absolute;inset:0;background:url(assets/zellige.svg) center/40px auto;opacity:.08}
-.bless *{position:relative}
-.bless .k{font:600 10.5px/1 "Reem Kufi";letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
-.bless .hb{margin-top:8px;font:500 18px/1.4 "Frank Ruhl Libre";color:var(--hi)}
-.bless .tr{margin-top:5px;font:500 12.5px/1.35 "Reem Kufi";color:#F8E7BD;font-style:italic}
-.bless .en{margin-top:3px;font:400 11.5px/1.35 Roboto;color:var(--sand);opacity:.9}
-
-/* footer */
-.foot{position:absolute;left:0;right:0;bottom:0;height:94px;background:linear-gradient(180deg,var(--vel),var(--vel3));display:flex;align-items:center;justify-content:space-between;padding:4px 54px 22px}
+/* ---------- footer ---------- */
+.foot{position:absolute;left:0;right:0;bottom:0;height:94px;background:linear-gradient(180deg,var(--vel3),#14040a);display:flex;align-items:center;justify-content:space-between;padding:4px 54px 22px}
 .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#8e6220,var(--gold3) 30%,var(--hi) 50%,var(--gold3) 70%,#8e6220)}
 .brand{display:flex;align-items:center;gap:9px;color:#fff}
 .brand img{height:30px;display:block}
@@ -102,72 +90,83 @@ h2 small{font:600 11px/1 "Reem Kufi";letter-spacing:.18em;text-transform:upperca
 </style>
 </head>
 <body>
+<canvas id="dust" width="1680" height="2160"></canvas>
 
-<header class="head">
-  <div class="lant la"><img src="assets/lantern.svg" alt=""></div>
-  <div class="lant lb"><img src="assets/lantern.svg" alt=""></div>
-  <div class="lant lc"><img src="assets/lantern.svg" alt=""></div>
-  <div class="lant ld"><img src="assets/lantern.svg" alt=""></div>
-  <div class="htxt">
+<!-- hero arch -->
+<div class="arch">
+  <img src="assets/arch.svg" alt="">
+  <div class="arch-text">
     <p class="pre">9th Annual Hebraica</p>
-    <h1 class="title">Challah Bake</h1>
+    <h1 class="title">Challah<br>Bake</h1>
     <p class="theme"><i></i>Golden Threads<i></i></p>
-    <p class="he" lang="he" dir="rtl">חוטי זהב</p>
+    <p class="hebrew" lang="he" dir="rtl">חוטי זהב</p>
   </div>
-  <p class="ribbon">Challah Recipe <b lang="he" dir="rtl">מתכון חלה</b></p>
-</header>
-<div class="scal"></div>
+</div>
+<div class="lant l1"><img src="assets/lantern.svg" alt=""></div>
+<div class="lant l2"><img src="assets/lantern.svg" alt=""></div>
 
-<main class="body">
-  <!-- Ingredients -->
-  <section class="ing">
-    <h2>Ingredients</h2>
-    <ul>
-      <li><svg viewBox="0 0 48 48"><path d="M13 12h20l-2 5c3 2 5 6 5 11v13H10V28c0-5 2-9 5-11zM33 20c5 0 7 3 7 7s-2 7-7 7M10 30h26"/><path d="M15 7c1 2 1 3 0 5M23 6c1 2 1 4 0 6"/></svg><div><span class="amt">2 cups</span><span class="what">warm water</span></div></li>
-      <li><svg viewBox="0 0 48 48"><path d="M10 10h28v28H10zM10 16h28M15 10l2-4h14l2 4"/><circle cx="20" cy="25" r="1.6"/><circle cx="27" cy="23" r="1.6"/><circle cx="24" cy="30" r="1.6"/><circle cx="31" cy="30" r="1.6"/><circle cx="17" cy="32" r="1.6"/></svg><div><span class="amt">4 tsp</span><span class="what">active dry yeast</span></div></li>
-      <li><svg viewBox="0 0 48 48"><path d="M6 30c0-4 6-7 14-7s14 3 14 7-6 6-14 6S6 34 6 30zM34 29l9-9"/><path d="M13 27c2-2 5-3 7-3s5 1 7 3"/></svg><div><span class="amt">2 tsp</span><span class="what">sugar <em>(for the yeast)</em></span></div></li>
-      <li><svg viewBox="0 0 48 48"><path d="M13 16h22v24a3 3 0 0 1-3 3H16a3 3 0 0 1-3-3zM11 12h26v4H11zM20 12V8h8v4M18 24h12M18 31h12"/></svg><div><span class="amt">½ cup</span><span class="what">sugar</span></div></li>
-      <li><svg viewBox="0 0 48 48"><path d="M21 4h6v7l5 7v24H16V18l5-7zM16 26h16M32 22c4 0 6 2 6 5s-2 5-6 5"/><path d="M24 30c-2 3-2 5 0 6 2-1 2-3 0-6z"/></svg><div><span class="amt">1 cup</span><span class="what">oil</span></div></li>
-      <li><svg viewBox="0 0 48 48"><path d="M19 40c-6 0-10-5-10-12S13 10 19 10s10 11 10 18-4 12-10 12z"/><path d="M33 41c-5 0-8-4-8-9s3-14 8-14 8 9 8 14-3 9-8 9z"/></svg><div><span class="amt">2</span><span class="what">eggs <em>+ 1 for brushing</em></span></div></li>
-      <li><svg viewBox="0 0 48 48"><path d="M17 8h14l-2 5c6 3 10 11 10 19 0 6-5 9-15 9S9 38 9 32c0-8 4-16 10-19zM19 13h10"/><path d="M24 22l3 4-3 4-3-4z"/></svg><div><span class="amt">5 lb</span><span class="what">flour</span></div></li>
-      <li><svg viewBox="0 0 48 48"><path d="M16 18h16v20a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4zM16 18c0-6 3-10 8-10s8 4 8 10"/><circle cx="21" cy="13" r="1"/><circle cx="24" cy="11" r="1"/><circle cx="27" cy="13" r="1"/><path d="M20 28h8"/></svg><div><span class="amt">4 tsp</span><span class="what">salt</span></div></li>
-    </ul>
-  </section>
+<!-- recipe title + ingredients -->
+<div class="rtitle">
+  <p class="kick">Braid it at home</p>
+  <h2>Challah<br>Recipe</h2>
+  <p class="he2" lang="he" dir="rtl">מתכון חלה</p>
+</div>
+<section class="ing">
+  <h3>Ingredients</h3>
+  <ul>
+    <li><svg viewBox="0 0 48 48"><path d="M13 12h20l-2 5c3 2 5 6 5 11v13H10V28c0-5 2-9 5-11zM33 20c5 0 7 3 7 7s-2 7-7 7M10 30h26"/><path d="M15 7c1 2 1 3 0 5M23 6c1 2 1 4 0 6"/></svg><div><span class="amt">2 cups</span><span class="what">warm water</span></div></li>
+    <li><svg viewBox="0 0 48 48"><path d="M17 8h14l-2 5c6 3 10 11 10 19 0 6-5 9-15 9S9 38 9 32c0-8 4-16 10-19zM19 13h10"/><path d="M24 22l3 4-3 4-3-4z"/></svg><div><span class="amt">5 lb</span><span class="what">flour</span></div></li>
+    <li><svg viewBox="0 0 48 48"><path d="M10 10h28v28H10zM10 16h28M15 10l2-4h14l2 4"/><circle cx="20" cy="25" r="1.6"/><circle cx="27" cy="23" r="1.6"/><circle cx="24" cy="30" r="1.6"/><circle cx="31" cy="30" r="1.6"/><circle cx="17" cy="32" r="1.6"/></svg><div><span class="amt">4 tsp</span><span class="what">active dry yeast</span></div></li>
+    <li><svg viewBox="0 0 48 48"><path d="M21 4h6v7l5 7v24H16V18l5-7zM16 26h16M32 22c4 0 6 2 6 5s-2 5-6 5"/><path d="M24 30c-2 3-2 5 0 6 2-1 2-3 0-6z"/></svg><div><span class="amt">1 cup</span><span class="what">oil</span></div></li>
+    <li><svg viewBox="0 0 48 48"><path d="M6 30c0-4 6-7 14-7s14 3 14 7-6 6-14 6S6 34 6 30zM34 29l9-9"/><path d="M13 27c2-2 5-3 7-3s5 1 7 3"/></svg><div><span class="amt">2 tsp</span><span class="what">sugar <em>(for the yeast)</em></span></div></li>
+    <li><svg viewBox="0 0 48 48"><path d="M19 40c-6 0-10-5-10-12S13 10 19 10s10 11 10 18-4 12-10 12z"/><path d="M33 41c-5 0-8-4-8-9s3-14 8-14 8 9 8 14-3 9-8 9z"/></svg><div><span class="amt">2</span><span class="what">eggs <em>+ 1 for brushing</em></span></div></li>
+    <li><svg viewBox="0 0 48 48"><path d="M13 16h22v24a3 3 0 0 1-3 3H16a3 3 0 0 1-3-3zM11 12h26v4H11zM20 12V8h8v4M18 24h12M18 31h12"/></svg><div><span class="amt">½ cup</span><span class="what">sugar</span></div></li>
+    <li><svg viewBox="0 0 48 48"><path d="M16 18h16v20a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4zM16 18c0-6 3-10 8-10s8 4 8 10"/><circle cx="21" cy="13" r="1"/><circle cx="24" cy="11" r="1"/><circle cx="27" cy="13" r="1"/><path d="M20 28h8"/></svg><div><span class="amt">4 tsp</span><span class="what">salt</span></div></li>
+  </ul>
+</section>
 
-  <!-- Method -->
-  <section>
-    <h2>Method <small>6 steps</small></h2>
-    <ol class="steps">
-      <svg class="braid" id="braid" aria-hidden="true"></svg>
-      <li class="step"><div class="num"><span>1</span></div>
-        <div><h3>Wake up the yeast<span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>Wait 10 min</span></h3><p>In a large bowl, mix the warm water, yeast and 2 tsp of sugar.</p></div>
-        <div class="ico"><svg viewBox="0 0 48 48"><path d="M6 24h36c0 9-8 16-18 16S6 33 6 24z"/><path class="g" d="M14 18c2-3 2-6 0-9M24 18c2-3 2-6 0-9M34 18c2-3 2-6 0-9"/></svg></div></li>
-      <li class="step"><div class="num"><span>2</span></div>
-        <div><h3>Add everything else</h3><p>Add the ½ cup sugar, oil, eggs, flour and salt. Mix well.</p></div>
-        <div class="ico"><svg viewBox="0 0 48 48"><path d="M6 24h36c0 9-8 16-18 16S6 33 6 24z"/><path class="g" d="M30 26 40 6"/><path d="M14 30c3 2 7 2 10 0s7-2 10 0"/></svg></div></li>
-      <li class="step"><div class="num"><span>3</span></div>
-        <div><h3>Knead</h3><p>Knead the dough until it feels smooth and elastic.</p></div>
-        <div class="ico"><svg viewBox="0 0 48 48"><path d="M8 36c0-8 7-14 16-14s16 6 16 14z"/><path class="g" d="M14 18c1-4 4-7 8-8M34 18c-1-4-4-7-8-8M20 30c2-2 6-2 8 0"/></svg></div></li>
-      <li class="step"><div class="num"><span>4</span></div>
-        <div><h3>Rise &amp; separate the challah<span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>Rise 1½ hrs</span></h3><p>Cover and let rise. Separate a small portion of dough and say the blessing below.</p></div>
-        <div class="ico"><svg viewBox="0 0 48 48"><path d="M6 28h36c0 7-8 12-18 12S6 35 6 28z"/><path class="g" d="M4 26c4-12 36-12 40 0M8 26l-1 5M16 22l-1 6M24 21v6M32 22l1 6M40 26l1 5"/></svg></div></li>
-      <li class="step"><div class="num"><span>5</span></div>
-        <div><h3>Braid &amp; brush<span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>Rise 1 hr</span></h3><p>Shape the challah and let it rise again, then brush with beaten egg.</p></div>
-        <div class="ico"><svg viewBox="0 0 48 48"><path d="M6 30c3-6 7-6 10 0s7 6 10 0 7-6 10 0 4 4 6 0"/><path class="g" d="M6 22c3 6 7 6 10 0s7-6 10 0 7 6 10 0 4-4 6 0"/><path d="M8 38h32"/></svg></div></li>
-      <li class="step"><div class="num"><span>6</span></div>
-        <div><h3>Bake<span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>20 min at 350°F</span></h3><p>Bake until golden. Shabbat Shalom!</p></div>
-        <div class="ico"><svg viewBox="0 0 48 48"><path d="M7 8h34v32H7zM7 16h34M13 22h22v12H13z"/><circle class="g" cx="14" cy="12" r="1.5"/><circle class="g" cx="20" cy="12" r="1.5"/><circle class="g" cx="26" cy="12" r="1.5"/><path class="g" d="M17 30c2-3 5-3 7 0s5 3 7 0"/></svg></div></li>
-    </ol>
-  </section>
-</main>
+<!-- method -->
+<p class="mhead">Method <span>6 steps</span></p>
+<svg id="rope" aria-hidden="true"></svg>
 
-<figure class="bake"><img src="assets/challah.svg" alt=""></figure>
+<div class="step" data-x="138" data-y="496">
+  <div class="med"><span class="num"><b>1</b></span><svg viewBox="0 0 48 48"><path d="M6 24h36c0 9-8 16-18 16S6 33 6 24z"/><path class="w" d="M14 18c2-3 2-6 0-9M24 18c2-3 2-6 0-9M34 18c2-3 2-6 0-9"/></svg></div>
+  <h4>Wake up the yeast</h4><p>In a large bowl, mix the warm water, yeast and 2 tsp of sugar.</p>
+  <span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>Wait 10 min</span>
+</div>
+<div class="step" data-x="400" data-y="496">
+  <div class="med"><span class="num"><b>2</b></span><svg viewBox="0 0 48 48"><path d="M6 24h36c0 9-8 16-18 16S6 33 6 24z"/><path class="w" d="M30 26 40 6"/><path d="M14 30c3 2 7 2 10 0s7-2 10 0"/></svg></div>
+  <h4>Add everything else</h4><p>Add the ½ cup sugar, oil, eggs, flour and salt. Mix well.</p>
+</div>
+<div class="step" data-x="662" data-y="496">
+  <div class="med"><span class="num"><b>3</b></span><svg viewBox="0 0 48 48"><path d="M8 36c0-8 7-14 16-14s16 6 16 14z"/><path class="w" d="M14 18c1-4 4-7 8-8M34 18c-1-4-4-7-8-8M20 30c2-2 6-2 8 0"/></svg></div>
+  <h4>Knead</h4><p>Knead the dough until it feels smooth and elastic.</p>
+</div>
+<div class="step" data-x="662" data-y="686">
+  <div class="med"><span class="num"><b>4</b></span><svg viewBox="0 0 48 48"><path d="M6 28h36c0 7-8 12-18 12S6 35 6 28z"/><path class="w" d="M4 26c4-12 36-12 40 0M8 26l-1 5M16 22l-1 6M24 21v6M32 22l1 6M40 26l1 5"/></svg></div>
+  <h4>Rise &amp; separate</h4><p>Let it rise, then separate a small portion and say the blessing.</p>
+  <span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>Rise 1½ hrs</span>
+</div>
+<div class="step" data-x="400" data-y="686">
+  <div class="med"><span class="num"><b>5</b></span><svg viewBox="0 0 48 48"><path d="M6 30c3-6 7-6 10 0s7 6 10 0 7-6 10 0 4 4 6 0"/><path class="w" d="M6 22c3 6 7 6 10 0s7-6 10 0 7 6 10 0 4-4 6 0"/><path d="M8 38h32"/></svg></div>
+  <h4>Braid &amp; brush</h4><p>Shape the challah, let it rise again, then brush with beaten egg.</p>
+  <span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>Rise 1 hr</span>
+</div>
+<div class="step" data-x="138" data-y="686">
+  <div class="med"><span class="num"><b>6</b></span><svg viewBox="0 0 48 48"><path d="M7 8h34v32H7zM7 16h34M13 22h22v12H13z"/><circle class="w" cx="14" cy="12" r="1.5"/><circle class="w" cx="20" cy="12" r="1.5"/><circle class="w" cx="26" cy="12" r="1.5"/><path class="w" d="M17 30c2-3 5-3 7 0s5 3 7 0"/></svg></div>
+  <h4>Bake</h4><p>Bake until golden and enjoy.</p>
+  <span class="chip"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="5"/><path d="M6 3v3l2 1"/></svg>20 min at 350°F</span>
+</div>
 
+<!-- blessing -->
 <section class="bless">
-  <p class="k">The blessing · Hafrashat Challah</p>
+  <div>
+    <p class="k">The blessing · Hafrashat Challah</p>
+    <p class="tr">Baruch Atah Ado-nai Elo-heinu Melech Ha’olam, asher kidshanu b’mitzvotav v’tzivanu l’hafrish challah.</p>
+    <p class="en">Blessed are You, Lord our God, King of the universe, who has sanctified us with His commandments and commanded us to separate challah.</p>
+  </div>
+  <span class="div"></span>
   <p class="hb" lang="he" dir="rtl">בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַפְרִישׁ חַלָּה</p>
-  <p class="tr">Baruch Atah Ado-nai Elo-heinu Melech Ha’olam, asher kidshanu b’mitzvotav v’tzivanu l’hafrish challah.</p>
-  <p class="en">Blessed are You, Lord our God, King of the universe, who has sanctified us with His commandments and commanded us to separate challah.</p>
 </section>
 
 <footer class="foot">
@@ -177,27 +176,42 @@ h2 small{font:600 11px/1 "Reem Kufi";letter-spacing:.18em;text-transform:upperca
 
 <script>
 document.fonts.ready.then(() => {
-  // place illustration + blessing under the columns
-  const bottom = Math.max(document.querySelector('.ing').getBoundingClientRect().bottom, document.querySelector('.steps').getBoundingClientRect().bottom);
-  const bless = document.querySelector('.bless'), bake = document.querySelector('.bake');
-  bless.style.top = (bottom + 22) + 'px';
-  bake.style.top = (bottom + 22 + (bless.offsetHeight - bake.offsetHeight) / 2) + 'px';
-  // golden thread: three-strand braid linking the steps
-  const svg = document.getElementById('braid');
-  const steps = document.querySelectorAll('.step .num');
-  const ol = document.querySelector('.steps').getBoundingClientRect();
-  const y0 = steps[0].getBoundingClientRect().top + 23 - ol.top, y1 = steps[steps.length - 1].getBoundingClientRect().top + 23 - ol.top;
-  const h = y1 - y0, w = 20, A = 6, P = 30, cx = w / 2;
-  svg.style.top = y0 + 'px'; svg.style.height = h + 'px'; svg.style.bottom = 'auto';
-  svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
-  const cols = ['#8e6220', '#C99A3B', '#F1CF7E'];
-  let out = '';
+  // position the steps
+  document.querySelectorAll('.step').forEach((s) => { s.style.left = s.dataset.x + 'px'; s.style.top = s.dataset.y + 'px'; });
+  const C = [...document.querySelectorAll('.step')].map((s) => [+s.dataset.x, +s.dataset.y + 41]); // medallion centres
+  // snaking path: in from the left, row 1 left→right, loop down on the right, row 2 right→left, out to the left
+  const [a, b, c, d, e, f] = C;
+  const R = 44, X = 792; const path = `M24 ${a[1]} L${X - R} ${c[1]} Q${X} ${c[1]} ${X} ${c[1] + R} L${X} ${d[1] - R} Q${X} ${d[1]} ${X - R} ${d[1]} L24 ${f[1]}`;
+  const svg = document.getElementById('rope');
+  svg.setAttribute('viewBox', '0 0 840 1080');
+  const ns = 'http://www.w3.org/2000/svg';
+  const guide = document.createElementNS(ns, 'path'); guide.setAttribute('d', path); svg.appendChild(guide);
+  const L = guide.getTotalLength(), A = 7, P = 40;
+  const pts = [];
+  for (let l = 0; l <= L; l += 1.5) {
+    const p = guide.getPointAtLength(l), q = guide.getPointAtLength(Math.min(L, l + 1));
+    const dx = q.x - p.x, dy = q.y - p.y, n = Math.hypot(dx, dy) || 1;
+    pts.push([p.x, p.y, -dy / n, dx / n, l]);
+  }
+  guide.remove();
+  const cols = ['#9A6B22', '#D6A846', '#F3D48A'];
+  let out = `<path d="${path}" fill="none" stroke="rgba(255,190,90,.18)" stroke-width="30" stroke-linecap="round" filter="blur(6px)"/>`;
   for (let k = 0; k < 3; k++) {
-    let d = '';
-    for (let y = 0; y <= h; y += 1.5) d += (y ? 'L' : 'M') + (cx + A * Math.sin((2 * Math.PI * y) / P + (k * 2 * Math.PI) / 3)).toFixed(2) + ' ' + y.toFixed(1);
-    out += `<path d="${d}" fill="none" stroke="#5a3c12" stroke-width="4" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${cols[k]}" stroke-width="2.4" stroke-linecap="round"/>`;
+    const d = pts.map(([x, y, nx, ny, l], i) => { const o = A * Math.sin((2 * Math.PI * l) / P + (k * 2 * Math.PI) / 3); return (i ? 'L' : 'M') + (x + nx * o).toFixed(1) + ' ' + (y + ny * o).toFixed(1); }).join('');
+    out += `<path d="${d}" fill="none" stroke="#3a1606" stroke-width="6" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${cols[k]}" stroke-width="4" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#FFF3CC" stroke-width="1" stroke-linecap="round" opacity=".55"/>`;
   }
   svg.innerHTML = out;
+
+  // gold dust
+  const cv = document.getElementById('dust'), g = cv.getContext('2d');
+  cv.style.width = '840px'; cv.style.height = '1080px'; g.scale(2, 2);
+  let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 140; i++) {
+    const x = rnd() * 840, y = rnd() * 980, r = rnd() * 1.6 + .3;
+    g.fillStyle = `rgba(241,${207 + rnd() * 30 | 0},${126 + rnd() * 60 | 0},${.25 + rnd() * .55})`;
+    g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+    if (rnd() > .95) { g.strokeStyle = 'rgba(251,235,181,.55)'; g.lineWidth = .6; g.beginPath(); g.moveTo(x - 5, y); g.lineTo(x + 5, y); g.moveTo(x, y - 5); g.lineTo(x, y + 5); g.stroke(); }
+  }
   document.body.dataset.ready = '1';
 });
 </script>
