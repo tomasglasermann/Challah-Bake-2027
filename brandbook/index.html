@@ -1,0 +1,425 @@
+<title>Golden Threads Brand Book</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a festive, hospitable Sephardic-Moroccan evening, kept elegant
+   IDEA a printed brand book bound in burgundy velvet with gold-thread embroidery (the berberisca keswa)
+   PICTURE the event mark: a horseshoe arch braided from three gold threads, over a zellige field
+   COLOUR velvet burgundy ground, sand paper, gold thread, zellige teal (= MARJCC teal), henna accent
+   TYPE Reem Kufi (Kufic-geometric Latin) + Roboto (MARJCC body face) + Frank Ruhl Libre for Hebrew
+   LAYOUT cover band with mark large; then alternating sand / velvet chapters, each full width */
+:root{color-scheme:light;--vel:#5E1427;--vel2:#47101E;--gold:#C99A3B;--gold2:#E2BE6E;--zel:#26677E;--hen:#B4532A;--sand:#F1E6D0;--sand2:#E7D7B8;--date:#2B1216;--ink:#2B1216}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi",Roboto,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:14px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:66ch}
+.he{font-family:"Frank Ruhl Libre",serif;direction:rtl;unicode-bidi:isolate}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.dark{background:var(--vel);color:var(--sand)}
+.dark h2,.dark h3{color:var(--gold2)}
+.num{font:500 15px "Reem Kufi",sans-serif;color:var(--hen);margin-bottom:6px}
+.dark .num{color:var(--gold)}
+.lead{font-size:18px;font-weight:300}
+.g2{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+.g3{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:720px){.g2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff8ea;border:1px solid var(--sand2);border-radius:6px;padding:20px}
+.dark .card{background:var(--vel2);border-color:#7a2a3d}
+.small{font-size:14px;opacity:.85}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--vel2);border-bottom:1px solid var(--gold);overflow-x:auto;white-space:nowrap;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav a{display:inline-block;color:var(--sand);text-decoration:none;font:500 14px "Reem Kufi",sans-serif;padding:12px 10px}
+nav a:hover{color:var(--gold2)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--vel2);z-index:6}
+/* cover */
+.cover{background:var(--vel);color:var(--sand);position:relative;overflow:hidden;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+.cover .in{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:860px){.cover .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(82svh,760px)}}
+.cover h1{font-size:clamp(52px,8vw,104px);color:var(--gold2);line-height:.98}
+.cover .sub{font:500 clamp(18px,2vw,22px) "Reem Kufi",sans-serif;margin:18px 0 6px}
+.cover .heb{font-size:30px;color:var(--gold);text-align:left}
+.cover .meta{margin-top:26px;font-size:15px;opacity:.85}
+.coverart{position:relative;aspect-ratio:4/5;max-height:72svh;width:100%;justify-self:center}
+.coverart svg{position:absolute;inset:0;width:100%;height:100%}
+.lockup-top{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.lockup-top img{height:44px;width:auto}
+.lockup-top span{font:700 26px/1 Roboto,sans-serif;letter-spacing:.01em;border-left:1.5px solid currentColor;padding-left:14px}
+/* marks */
+.mk{display:block}
+.stage{display:flex;align-items:center;justify-content:center;border-radius:6px;padding:28px;min-height:280px}
+.st-vel{background:var(--vel);--mbg:var(--vel);--mfield:var(--vel2);color:var(--gold2)}
+.st-sand{background:var(--sand);border:1px solid var(--sand2);--mbg:var(--sand);--mfield:var(--sand2);color:var(--vel)}
+.st-zel{background:var(--zel);--mbg:var(--zel);--mfield:#1d5263;color:var(--gold2)}
+.st-date{background:var(--date);--mbg:var(--date);--mfield:#3a1b20;color:var(--gold2)}
+.wm{font:600 clamp(26px,3.4vw,40px)/1 "Reem Kufi",sans-serif;letter-spacing:-.01em}
+.wm small{display:block;font:500 .42em "Reem Kufi",sans-serif;opacity:.9;margin-top:8px;letter-spacing:.02em}
+.v{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.h{display:flex;align-items:center;gap:16px}
+.cap{font-size:14px;margin-top:10px}
+.dont{position:relative}
+.dont::after{content:"";position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:#c12b35 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M8 8l10 10M18 8L8 18' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E")}
+/* colour */
+.sw{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.chip{border-radius:6px;overflow:hidden;border:1px solid var(--sand2);background:#fff8ea}
+.chip i{display:block;height:110px}
+.chip div{padding:12px 14px;font-size:13px;line-height:1.5}
+.chip b{display:block;font:600 17px "Reem Kufi",sans-serif;margin-bottom:2px}
+.chip code{font:13px ui-monospace,Menlo,monospace}
+.prop{display:flex;height:64px;border-radius:6px;overflow:hidden;margin-top:26px}
+.prop span{display:flex;align-items:flex-end;padding:8px;font-size:13px;white-space:nowrap}
+.pairs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:22px}
+.pair{border-radius:6px;padding:18px;font:600 22px "Reem Kufi",sans-serif}
+.pair span{display:block;font:400 13px Roboto,sans-serif;margin-top:6px}
+/* type */
+.spec{border-top:1px solid var(--sand2);padding-block:22px;display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:720px){.spec{grid-template-columns:200px minmax(0,1fr)}}
+.spec .lbl{font-size:14px}
+.spec .lbl b{display:block;font:600 18px "Reem Kufi",sans-serif}
+.scale div{border-bottom:1px dashed var(--sand2);padding:6px 0;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.scale em{font:normal 13px Roboto,sans-serif;opacity:.7;white-space:nowrap;width:110px}
+/* pattern */
+.pat{border-radius:6px;overflow:hidden;position:relative;aspect-ratio:3/2}
+.pat svg{position:absolute;inset:0;width:100%;height:100%}
+.icons{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.icons div{background:var(--vel2);border-radius:6px;padding:18px 8px 12px;text-align:center;font-size:13px;color:var(--sand)}
+.icons svg{width:56px;height:56px;display:block;margin:0 auto 8px;color:var(--gold2)}
+/* voice */
+.do li,.no li{margin-bottom:6px}
+.quote{font:500 clamp(22px,2.6vw,30px)/1.25 "Reem Kufi",sans-serif;color:var(--vel);border-left:3px solid var(--gold);padding-left:16px;margin:0 0 18px}
+/* applications */
+.apps{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:720px){.apps{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,.62fr)}}
+.art{container-type:inline-size;position:relative;background:var(--vel);color:var(--sand);border-radius:4px;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.08);--mbg:var(--vel);--mfield:var(--vel2)}
+.art .z{position:absolute;inset:0;width:100%;height:100%}
+.fly{aspect-ratio:8.5/11}
+.post{aspect-ratio:4/5}
+.story{aspect-ratio:9/16}
+.art .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:6cqw}
+.art .lk{display:flex;align-items:center;gap:2.4cqw;font:700 4.6cqw/1 Roboto,sans-serif}
+.art .lk img{height:7.4cqw;width:auto}
+.art .lk span{border-left:.35cqw solid var(--sand);padding-left:2.4cqw}
+.art .t1{font:500 3.7cqw/1.3 "Reem Kufi",sans-serif;margin-top:4cqw}
+.art .t2{font:600 11cqw/1 "Reem Kufi",sans-serif;color:var(--gold2);margin-top:1cqw}
+.art .t3{font:400 4.4cqw/1.3 Roboto,sans-serif;margin-top:2cqw}
+.art .strip{background:var(--sand);color:var(--vel);width:calc(100% + 12cqw);margin-top:auto;padding:3cqw 6cqw;font:400 3.5cqw/1.45 Roboto,sans-serif}
+.art .strip b{font-weight:700}
+.art .foot{font:500 3.4cqw/1.3 "Reem Kufi",sans-serif;margin-top:3cqw;color:var(--gold2)}
+.tbc{background:#fff8ea;border:1px solid var(--sand2);border-radius:6px;overflow-x:auto}
+.tbc table{width:100%;border-collapse:collapse;font-size:15px}
+.tbc th,.tbc td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--sand2);vertical-align:top}
+.tbc th{font:600 15px "Reem Kufi",sans-serif}
+.pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.ok{background:#dfe9d6;color:#2e5326}.pend{background:#f6dcc9;color:#7a3311}
+footer{background:var(--date);color:var(--sand);font-size:14px}
+@media(max-width:600px){.tbc table{font-size:13px}.tbc th,.tbc td{padding:8px 8px}.stage{padding:18px;min-height:180px}}
+</style>
+
+<!-- shared SVG defs: mark symbol is filled by script -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mark" viewBox="0 0 200 250"><g id="markg"></g></symbol>
+    <symbol id="star6" viewBox="-20 -20 40 40"><path d="M0-17 14.7 8.5H-14.7Z M0 17-14.7-8.5H14.7Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+    <g id="patslot"></g>
+    <pattern id="arches" width="40" height="34" patternUnits="userSpaceOnUse">
+      <path d="M6 34V20A14 14 0 1 1 34 20V34Z" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+</svg>
+
+<header class="cover band">
+  <div class="in">
+    <div>
+      <div class="lockup-top"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+      <h1>Golden Threads</h1>
+      <div class="heb he">חוטי זהב</div>
+      <p class="sub">Brand book · 9th Annual Hebraica Challah Bake 2027</p>
+      <p class="lead" style="opacity:.9">Una noche inspirada en la berberisca y la hospitalidad judeo‑marroquí: terciopelo, hilo de oro, azulejos y una sola masa que nos une.</p>
+      <p class="meta">Versión 1.0 · diciembre 2026 · Propuesta para aprobación del equipo de Marketing</p>
+    </div>
+    <div class="coverart" aria-label="Golden Threads event mark over a zellige arch">
+      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" style="color:var(--gold2)">
+        <defs><clipPath id="cv"><path d="M60 500V230A140 140 0 1 1 340 230V500Z"/></clipPath></defs>
+        <g clip-path="url(#cv)"><rect width="400" height="500" fill="url(#zelv)"/></g>
+        <path d="M60 500V230A140 140 0 1 1 340 230V500" fill="none" stroke="var(--gold)" stroke-width="2"/>
+        <path d="M44 500V230A156 156 0 1 1 356 230V500" fill="none" stroke="var(--gold)" stroke-width="1" opacity=".6"/>
+        <g style="--mbg:#4a0f1f;--mfield:var(--vel)"><use href="#mark" x="95" y="150" width="210" height="262"/></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Secciones">
+  <a href="#concepto">Concepto</a><a href="#logo">Logo</a><a href="#cobrand">Co‑branding</a><a href="#color">Color</a><a href="#tipo">Tipografía</a><a href="#ornamento">Ornamentos</a><a href="#iconos">Íconos</a><a href="#foto">Fotografía</a><a href="#voz">Voz</a><a href="#aplicaciones">Aplicaciones</a><a href="#pendientes">Pendientes</a>
+</nav>
+
+<section class="band" id="concepto">
+  <div class="in g2">
+    <div>
+      <div class="num">01 · Concepto</div>
+      <h2>Hilos de oro que se trenzan</h2>
+      <p class="lead">En la <b>berberisca</b>, la novia judeo‑marroquí se viste con la <i>keswa el kbira</i>: terciopelo bordado a mano con hilo de oro, pieza por pieza, por las mujeres de la familia. La jalá se trenza igual: hebras separadas que, juntas, hacen una sola pieza.</p>
+      <p>"Golden Threads" toma esa imagen. El año pasado fue <i>Braided Together</i>; este año la trenza se vuelve hilo de oro, y la mesa de Hebraica se viste de fiesta marroquí: faroles, té de menta, azulejos, bandejas de bronce y mucha gente alrededor.</p>
+      <p class="small">Encuadre cultural: hablamos de herencia <b>sefaradí y judeo‑marroquí</b>, no de un "estilo árabe" genérico. Eso orienta cada decisión visual y de texto.</p>
+    </div>
+    <div class="g3" style="grid-template-columns:minmax(0,1fr);align-content:start">
+      <div class="card"><h3>Pilares</h3><p style="margin:0"><b>Herencia</b>: la berberisca, el bordado, las recetas de las abuelas.<br><b>Hospitalidad</b>: la mesa marroquí, siempre hay lugar para uno más.<br><b>Unión</b>: cientos de manos, una sola masa.<br><b>Propósito</b>: cada jalá apoya a una causa de la comunidad.</p></div>
+      <div class="card"><h3>Nombre y alternativas</h3><p style="margin:0"><b>Golden Threads</b> · <span class="he">חוטי זהב</span> · Hilos de Oro (recomendado)<br>Alternativas: <i>A Thousand and One Braids</i> · <i>Under One Lantern</i> · <i>From Fez to Miami</i></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="logo">
+  <div class="in">
+    <div class="num">02 · Logo del evento</div>
+    <h2>Un arco de herradura trenzado con tres hilos</h2>
+    <p class="lead">El arco es la puerta de la casa marroquí y el marco de cada ventana en Fez. Sus tres hebras son la trenza de la jalá. Adentro, la estrella de seis puntas conecta con el símbolo de MARJCC.</p>
+    <div class="g3" style="margin-top:28px">
+      <div><div class="stage st-vel"><div class="v"><svg class="mk" width="110" height="138"><use href="#mark"/></svg><div class="wm">Golden Threads<small>Hebraica Challah Bake 2027</small></div></div></div><div class="cap">Principal vertical · uso preferido</div></div>
+      <div><div class="stage st-vel"><div class="h"><svg class="mk" width="72" height="90"><use href="#mark"/></svg><div class="wm" style="text-align:left">Golden<br>Threads</div></div></div><div class="cap">Horizontal · web, banners, firmas</div></div>
+      <div><div class="stage st-vel"><svg class="mk" width="120" height="150"><use href="#mark"/></svg></div><div class="cap">Isotipo solo · avatar, sellos, stickers</div></div>
+    </div>
+    <h3 style="margin-top:40px">Sobre cada fondo</h3>
+    <div class="g3" style="margin-top:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+      <div><div class="stage st-sand"><svg class="mk" width="90" height="112" style="color:var(--vel)"><use href="#mark"/></svg></div><div class="cap">Arena · hilo en terciopelo</div></div>
+      <div><div class="stage st-zel"><svg class="mk" width="90" height="112"><use href="#mark"/></svg></div><div class="cap">Zellige · hilo en oro</div></div>
+      <div><div class="stage st-date"><svg class="mk" width="90" height="112"><use href="#mark"/></svg></div><div class="cap">Dátil · hilo en oro</div></div>
+    </div>
+    <div class="g2" style="margin-top:40px">
+      <div>
+        <h3>Espacio libre y tamaño mínimo</h3>
+        <p>Alrededor del logo deja libre, como mínimo, el ancho de la estrella interior (<b>x</b>). Nada entra en ese margen: ni texto, ni bordes, ni el patrón zellige.</p>
+        <p>Isotipo: mínimo <b>0.5 in</b> impreso / <b>48 px</b> en pantalla. Logo con nombre: mínimo <b>1.25 in</b> / <b>120 px</b> de ancho.</p>
+        <div class="stage st-vel" style="min-height:0;max-width:340px"><svg viewBox="0 0 260 300" width="100%" style="max-width:260px"><rect x="10" y="10" width="240" height="280" fill="none" stroke="var(--gold)" stroke-dasharray="5 5" opacity=".8"/><g style="--mbg:var(--vel);--mfield:var(--vel2);color:var(--gold2)"><use href="#mark" x="50" y="40" width="160" height="200"/></g><text x="30" y="160" fill="var(--sand)" font-size="15" font-family="Reem Kufi" text-anchor="middle">x</text><text x="130" y="276" fill="var(--sand)" font-size="15" font-family="Reem Kufi" text-anchor="middle">x</text></svg></div>
+      </div>
+      <div>
+        <h3>No hacer</h3>
+        <div class="g3" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px">
+          <div><div class="stage st-vel dont" style="min-height:150px"><svg width="60" height="75" style="transform:scale(1.8,.62)"><use href="#mark"/></svg></div><div class="cap">No deformar</div></div>
+          <div><div class="stage st-vel dont" style="min-height:150px;--mbg:var(--vel)"><svg width="60" height="75" style="color:#2fbf71"><use href="#mark"/></svg></div><div class="cap">No cambiar colores</div></div>
+          <div><div class="stage dont" style="min-height:150px;padding:0;overflow:hidden;position:relative"><svg viewBox="0 0 200 150" width="100%" height="150" preserveAspectRatio="xMidYMid slice" style="display:block"><rect width="200" height="150" fill="url(#zellige)"/><g style="--mbg:#1f5a6c;--mfield:#26677E;color:var(--gold2)"><use href="#mark" x="75" y="35" width="50" height="62"/></g></svg></div><div class="cap">No sobre el patrón sin marco</div></div>
+          <div><div class="stage st-vel dont" style="min-height:150px"><svg width="60" height="75" style="transform:rotate(-18deg);filter:drop-shadow(4px 6px 3px #000)"><use href="#mark"/></svg></div><div class="cap">No rotar ni sombrear</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cobrand">
+  <div class="in g2">
+    <div>
+      <div class="num">03 · Co‑branding</div>
+      <h2>MARJCC primero, el evento en el centro</h2>
+      <p>Seguimos el orden del flyer 2026 y las reglas del brandbook de MARJCC:</p>
+      <ol>
+        <li><b>Arriba</b>: firma <b>MARJCC | HEBRAICA</b>. Logo MARJCC a todo color solo sobre blanco o arena; sobre terciopelo, zellige o foto, la versión blanca.</li>
+        <li>Espacio libre del logo MARJCC: la mitad de la altura del isotipo, en los cuatro lados.</li>
+        <li><b>Nunca</b> sobre el patrón zellige ni sobre una foto cargada: siempre sobre un campo liso.</li>
+        <li><b>Centro</b>: Golden Threads, protagonista.</li>
+        <li><b>Abajo</b>: causa beneficiaria y sponsors, en una franja arena o en blanco, todos a la misma altura óptica.</li>
+      </ol>
+      <p class="small">El brandbook de MARJCC no usa patrones ni ilustración. Como sub‑marca de evento, Golden Threads sí los usa, pero siempre separados del logo MARJCC por un campo liso.</p>
+    </div>
+    <div class="g3" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start">
+      <div><div class="stage" style="background:var(--vel);min-height:150px"><div class="lockup-top" style="margin:0;color:var(--sand)"><img src="assets/marjcc-logo-white.png" alt="MARJCC" style="height:34px"><span style="font-size:20px">HEBRAICA</span></div></div><div class="cap">Sobre fondo oscuro: blanco</div></div>
+      <div><div class="stage" style="background:#fff;border:1px solid var(--sand2);min-height:150px"><div class="lockup-top" style="margin:0;color:var(--zel)"><img src="assets/marjcc-logo-color.png" alt="MARJCC" style="height:34px"><span style="font-size:20px;color:#26677E">HEBRAICA</span></div></div><div class="cap">Sobre blanco: a todo color</div></div>
+      <div style="grid-column:1/-1"><div class="stage st-vel" style="flex-direction:column;gap:18px;min-height:0"><div class="lockup-top" style="margin:0"><img src="assets/marjcc-logo-white.png" alt="MARJCC" style="height:30px"><span style="font-size:18px">HEBRAICA</span></div><svg width="70" height="88"><use href="#mark"/></svg><div class="wm" style="font-size:26px">Golden Threads</div><div style="background:var(--sand);color:var(--vel);border-radius:4px;padding:10px 16px;font-size:13px;width:100%;text-align:center">Causa beneficiaria · sponsors</div></div><div class="cap">Jerarquía vertical de cualquier pieza</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="color" style="background:#fff8ea">
+  <div class="in">
+    <div class="num">04 · Color</div>
+    <h2>Terciopelo, oro y azulejo</h2>
+    <p class="lead">Los colores salen del traje de berberisca y de los azulejos de Fez. El zellige es exactamente el teal de MARJCC: el puente entre las dos marcas.</p>
+    <div class="sw" id="swatches" style="margin-top:22px"></div>
+    <div class="prop" id="prop" aria-label="Proporción de uso"></div>
+    <p class="small" style="margin-top:8px">Proporción de uso. CMYK aproximado: confirmar con la imprenta con una prueba de color.</p>
+    <h3 style="margin-top:30px">Combinaciones aprobadas</h3>
+    <div class="pairs">
+      <div class="pair" style="background:var(--vel);color:var(--gold2)">Oro sobre terciopelo<span style="color:var(--sand)">Principal: títulos y logo</span></div>
+      <div class="pair" style="background:var(--vel);color:var(--sand)">Arena sobre terciopelo<span>Texto corrido en piezas oscuras</span></div>
+      <div class="pair" style="background:var(--sand);color:var(--vel);border:1px solid var(--sand2)">Terciopelo sobre arena<span style="color:var(--date)">Franjas de info, web</span></div>
+      <div class="pair" style="background:var(--zel);color:#fff">Blanco sobre zellige<span>Botones secundarios, sponsors</span></div>
+      <div class="pair" style="background:var(--hen);color:#fff">Blanco sobre henna<span>Solo botones de compra (CTA)</span></div>
+    </div>
+    <p class="small" style="margin-top:12px">Evitar: oro sobre arena para texto (poco contraste) y henna junto a terciopelo en superficies grandes.</p>
+  </div>
+</section>
+
+<section class="band" id="tipo">
+  <div class="in">
+    <div class="num">05 · Tipografía</div>
+    <h2>Geometría kúfica, lectura clara</h2>
+    <div class="spec"><div class="lbl"><b>Reem Kufi</b>Títulos · 500 y 600<br>Google Fonts, gratis</div><div style="font:600 clamp(34px,5vw,60px)/1.05 'Reem Kufi',sans-serif;color:var(--vel)">Golden Threads<br><span style="font-weight:500;font-size:.55em;color:var(--hen)">Aa Bb Cc 0123456789 · Hilos de oro</span></div></div>
+    <div class="spec"><div class="lbl"><b>Roboto</b>Texto · 300, 400, 700<br>Tipografía de MARJCC</div><div><p style="font-size:18px;font-weight:300;margin-bottom:6px">Join hundreds of hands on Scheck Family Plaza to braid challah, share mint tea and celebrate the Moroccan‑Jewish tradition of the berberisca.</p><p style="margin:0"><b>Thursday · 6:00 pm</b> · Únete a cientos de manos para trenzar jalá y celebrar la herencia judeo‑marroquí.</p></div></div>
+    <div class="spec"><div class="lbl"><b>Frank Ruhl Libre</b>Hebreo · 500, 700</div><div class="he" style="font-size:clamp(30px,4vw,44px);color:var(--vel);text-align:right">חוטי זהב · חלה · שבת שלום</div></div>
+    <div class="spec"><div class="lbl"><b>Escala</b>Piezas digitales</div><div class="scale">
+      <div><em>Display 64–96</em><span style="font:600 44px/1 'Reem Kufi'">Golden Threads</span></div>
+      <div><em>Título 32–40</em><span style="font:600 30px/1.1 'Reem Kufi'">An evening of gold</span></div>
+      <div><em>Subtítulo 20–22</em><span style="font:500 21px 'Reem Kufi'">9th Annual Hebraica Challah Bake</span></div>
+      <div><em>Texto 16–18</em><span style="font:300 17px Roboto">$45 per person · tables of 8 available</span></div>
+      <div><em>Detalle 13–14</em><span style="font:400 14px Roboto">Scheck Family Plaza · 18900 NE 25th Ave, Miami, FL 33180</span></div>
+    </div></div>
+    <p class="small">El script tipo "Braided Together" de 2026 se retira: este año el carácter lo dan Reem Kufi y los ornamentos.</p>
+  </div>
+</section>
+
+<section class="band dark" id="ornamento">
+  <div class="in">
+    <div class="num">06 · Ornamentos</div>
+    <h2>Zellige, arcos y faroles</h2>
+    <p class="lead">El patrón zellige está construido sobre una retícula de seis direcciones: cada nudo es una estrella de David, como en los azulejos de las sinagogas de Fez y Tetuán.</p>
+    <div class="g3" style="margin-top:24px">
+      <div><div class="pat"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="url(#zellige)"/></svg></div><div class="cap">Zellige azul · fondos web, cartelería grande</div></div>
+      <div><div class="pat"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="url(#zelv)"/></svg></div><div class="cap">Zellige terciopelo · fondo de flyers y posts</div></div>
+      <div><div class="pat" style="background:var(--vel2)"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect y="40" width="300" height="34" fill="url(#arches)"/><path d="M0 120H300" stroke="var(--gold)" stroke-width="1.2"/><g fill="var(--gold)"><circle cx="150" cy="120" r="4"/></g><path d="M0 160 Q15 145 30 160T60 160T90 160T120 160T150 160T180 160T210 160T240 160T270 160T300 160" fill="none" stroke="var(--gold2)" stroke-width="1.4"/></svg></div><div class="cap">Arcada, separador y festón · bordes y divisores</div></div>
+    </div>
+    <div class="g2" style="margin-top:26px">
+      <div><h3>Usar</h3><p>El patrón vive dentro de un arco (como en la portada) o en un borde. Que ocupe como máximo el 40% de la pieza. Detrás de texto, siempre un campo liso de terciopelo o arena.</p></div>
+      <div><h3>No usar</h3><p>Patrón a pantalla completa detrás de texto o del logo MARJCC. Mezclar los dos zellige en una misma pieza. Ornamentos con dorados metálicos digitales o degradados.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="iconos" style="background:var(--vel2)">
+  <div class="in">
+    <div class="num">07 · Íconos</div>
+    <h2>Lo que hay sobre la mesa</h2>
+    <p class="lead">Línea de 2 px, puntas redondeadas, un solo color (oro sobre oscuro, terciopelo sobre claro). Continúan la fila de velas, jalá y copa de 2026.</p>
+    <div class="icons" id="icons" style="margin-top:22px"></div>
+  </div>
+</section>
+
+<section class="band" id="foto">
+  <div class="in g2">
+    <div>
+      <div class="num">08 · Fotografía</div>
+      <h2>Luz de farol, manos en la masa</h2>
+      <p>Luz cálida y baja, como de farol. Primeros planos de manos trenzando, bandejas de bronce, vasos de té, harina en el aire, mesas largas llenas de gente. Texturas de terciopelo y bordado dorado como detalle.</p>
+      <p>Corrección de color cálida: sombras hacia el terciopelo, luces hacia el oro. Para poner texto sobre una foto, una franja lisa de terciopelo o arena, sin degradados (regla MARJCC).</p>
+    </div>
+    <div class="g3" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start">
+      <div class="card"><h3>Sí</h3><ul class="do" style="margin:0;padding-left:18px"><li>Gente real de la comunidad</li><li>Fotos del Challah Bake 2026</li><li>Bordado, faroles, té de menta</li><li>Trajes de berberisca reales, con permiso de las familias</li></ul></div>
+      <div class="card"><h3>No</h3><ul class="no" style="margin:0;padding-left:18px"><li>Camellos, desierto, mezquitas</li><li>Escritura árabe decorativa</li><li>Stock genérico "oriental"</li><li>Disfraces o estereotipos</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="voz" style="background:#fff8ea">
+  <div class="in g2">
+    <div>
+      <div class="num">09 · Voz</div>
+      <h2>Cálida como una mesa marroquí</h2>
+      <p>La voz de MARJCC (cálida, cercana, para la abuela, el adolescente y la mamá del camp) con un toque de fiesta. Bilingüe inglés–español sin traducir todo, con palabras en hebreo cuando suman.</p>
+      <p class="quote">Golden Threads. Braiding our stories into one table.</p>
+      <p class="quote">Hilos de oro: tradiciones que se trenzan.</p>
+      <p class="quote">From Fez to Miami, one dough.</p>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:16px"><h3>Palabras nuestras</h3><p style="margin:0">gold · thread · braid · lantern · mint tea · henna · table · heritage · berberisca · Sephardic · jalá / challah · Shabbat · together</p></div>
+      <div class="card" style="margin-bottom:16px"><h3>Evitar</h3><p style="margin:0">exotic · oriental · "Arabian Nights" · mystic · tribal · cualquier frase que convierta una cultura en disfraz.</p></div>
+      <div class="card"><h3>Hashtags y URL</h3><p style="margin:0">#GoldenThreadsMiami · #HebraicaChallahBake · #LiveMoreMARJCC<br><b>marjcc.org/challahbake</b><br>Recordar el ™ en LiveMore@MARJCC™.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="aplicaciones">
+  <div class="in">
+    <div class="num">10 · Aplicaciones</div>
+    <h2>Cómo se ve todo junto</h2>
+    <p class="lead">Primeras pruebas de flyer, post y story. Fecha y causa beneficiaria pendientes de confirmar.</p>
+    <div class="apps" style="margin-top:24px">
+      <div><div class="art fly" id="flyer"></div><div class="cap">Flyer carta 8.5 × 11 in</div></div>
+      <div><div class="art post" id="post"></div><div class="cap">Post Instagram 4:5</div></div>
+      <div><div class="art story" id="story"></div><div class="cap">Story 9:16</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pendientes" style="background:var(--sand2)">
+  <div class="in">
+    <div class="num">11 · Pendientes</div>
+    <h2>Lo que falta confirmar</h2>
+    <div class="tbc"><table>
+      <thead><tr><th>Dato</th><th>Valor de trabajo</th><th>Estado</th></tr></thead>
+      <tbody id="tbc"></tbody>
+    </table></div>
+    <p class="small" style="margin-top:12px">Siguiente paso: con esto aprobado, landing page, flyer final, posts, stories, cartelería del evento y delantales.</p>
+  </div>
+</section>
+
+<footer class="band"><div class="in">Golden Threads · 9th Annual Hebraica Challah Bake 2027 · Michael‑Ann Russell JCC · Brand book v1.0, propuesta. Los logos de MARJCC se usan según el brandbook oficial.</div></footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+/* ---- zellige patterns (teal + velvet) ---- */
+const pat=(id,f,a,b,c)=>`<pattern id="${id}" width="60" height="103.92" patternUnits="userSpaceOnUse"><rect width="60" height="103.92" fill="${f}"/>`+[[0,0],[60,0],[0,103.92],[60,103.92],[30,51.96]].map(([x,y])=>`<g transform="translate(${x} ${y})"><path d="M0-22 19 11H-19Z M0 22-19-11H19Z" fill="${a}"/><path d="M0-9 7.8-4.5V4.5L0 9-7.8 4.5V-4.5Z" fill="${b}"/></g>`).join('')+`<path d="M30 0 0 51.96 30 103.92 60 51.96Z M0 0 60 103.92M60 0 0 103.92" fill="none" stroke="${c}" stroke-width=".8" opacity=".55"/></pattern>`;
+document.getElementById('patslot').outerHTML=pat('zellige','#1f5a6c','#26677E','#C99A3B','#E2BE6E')+pat('zelv','#4a0f1f','#6e1a2f','#C99A3B','#C99A3B');
+
+/* ---- the braided-arch mark ---- */
+const g=document.getElementById('markg');
+const tmp=document.createElementNS(NS,'path');
+const archD='M34,236 V136 A78,78 0 1 1 166,136 V236';
+tmp.setAttribute('d',archD);
+const hold=document.createElementNS(NS,'svg');hold.setAttribute('width','0');hold.setAttribute('height','0');hold.style.position='absolute';hold.appendChild(tmp);document.body.appendChild(hold);
+const L=tmp.getTotalLength();
+let out='<path d="M46,236 V138 A66,66 0 1 1 154,138 V236Z" fill="var(--mfield,#47101E)"/>';
+out+='<use href="#star6" x="72" y="74" width="56" height="56" style="color:currentColor"/>';
+out+='<path d="M86 236V180A14 14 0 0 1 114 180V236" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>';
+const P=34,A=7.2,step=2,segs=[];
+const pts=[];for(let l=0;l<=L;l+=step){pts.push([l,tmp.getPointAtLength(l)]);}
+for(let s=0;s<3;s++){
+  const ph=s*2*Math.PI/3;let prev=null;
+  for(let i=0;i<pts.length;i++){
+    const [l,p]=pts[i];const q=tmp.getPointAtLength(Math.min(L,l+0.5)),r=tmp.getPointAtLength(Math.max(0,l-0.5));
+    let tx=q.x-r.x,ty=q.y-r.y;const n=Math.hypot(tx,ty)||1;tx/=n;ty/=n;
+    const a=2*Math.PI*l/P+ph,o=A*Math.sin(a);
+    const cur=[p.x-ty*o,p.y+tx*o,Math.cos(a)];
+    if(prev)segs.push([prev[0],prev[1],cur[0],cur[1],(prev[2]+cur[2])/2]);
+    prev=cur;
+  }
+}
+segs.sort((x,y)=>x[4]-y[4]);
+out+=segs.map(s=>{const c=`x1="${s[0].toFixed(1)}" y1="${s[1].toFixed(1)}" x2="${s[2].toFixed(1)}" y2="${s[3].toFixed(1)}"`;return `<line ${c} stroke="var(--mbg,#5E1427)" stroke-width="9.8"/><line ${c} stroke="currentColor" stroke-width="6" stroke-linecap="round"/>`}).join('');
+out+='<path d="M18 238H70M130 238H182" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>';
+g.innerHTML=out;hold.remove();
+
+/* ---- colour swatches ---- */
+const C=[['Terciopelo','#5E1427','Fondo dominante, el traje de berberisca'],['Hilo de Oro','#C99A3B','Logo, títulos, ornamentos'],['Oro Claro','#E2BE6E','Títulos sobre oscuro'],['Zellige','#26677E','Azulejo · teal MARJCC'],['Henna','#B4532A','Solo CTA y acentos'],['Arena','#F1E6D0','Papel, franjas de información'],['Dátil','#2B1216','Texto sobre claro, fondos nocturnos']];
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const cmyk=([r,g2,b])=>{const k=1-Math.max(r,g2,b)/255;if(k>=1)return'0 0 0 100';return[r,g2,b].map(v=>Math.round((1-v/255-k)/(1-k)*100)).join(' ')+' '+Math.round(k*100)};
+document.getElementById('swatches').innerHTML=C.map(([n,h,u])=>{const v=rgb(h);return `<div class="chip"><i style="background:${h}"></i><div><b>${n}</b><code>${h}</code><br>RGB ${v.join(' ')}<br>CMYK ≈ ${cmyk(v)}<br><span style="opacity:.8">${u}</span></div></div>`}).join('');
+const PR=[['Terciopelo',40,'#5E1427','#F1E6D0'],['Arena',28,'#F1E6D0','#5E1427'],['Oro',14,'#C99A3B','#2B1216'],['Zellige',10,'#26677E','#fff'],['Henna',5,'#B4532A','#fff'],['',3,'#2B1216','#fff']];
+document.getElementById('prop').innerHTML=PR.map(([n,w,b,f])=>`<span style="flex:${w};background:${b};color:${f}">${n?n+' '+w+'%':''}</span>`).join('');
+
+/* ---- icons ---- */
+const I=[
+['Velas de Shabbat','<path d="M17 20h6v22h-6zM31 20h6v22h-6zM14 44h12M28 44h12M20 18c-2-3 0-6 0-8 2 2 3 5 0 8zM34 18c-2-3 0-6 0-8 2 2 3 5 0 8z"/>'],
+['Jalá','<path d="M6 32c0-6 6-9 11-7 2-5 9-6 12-2 4-3 11-1 12 4 4 1 6 4 5 7-1 4-6 6-11 5H14c-5 0-8-3-8-7z M17 25c1 5 4 9 9 11M29 23c0 6 3 10 8 13M41 27c-1 4-2 7-5 9"/>'],
+['Copa de kidush','<path d="M15 8h20c0 12-4 18-10 18S15 20 15 8zM25 26v12M17 42h16M16 14h18"/>'],
+['Farol','<path d="M24 4v4M18 8h12l3 6H15zM15 14h18l-2 22H17zM24 14v22M15 25h18M17 36h14l-2 6H19z"/>'],
+['Vaso de té','<path d="M15 14h18l-3 26H18zM16 22h16M20 8c0-2 2-2 2-4M26 9c0-2 2-2 2-4M18 30l2 4 2-4 2 4 2-4 2 4 2-4"/>'],
+['Hamsa','<path d="M14 40c-4-6-4-14-1-20V12a2.5 2.5 0 015 0v8V8a2.5 2.5 0 015 0v12V7a2.5 2.5 0 015 0v13V8a2.5 2.5 0 015 0v12-8a2.5 2.5 0 015 0v8c3 6 3 14-1 20z"/><circle cx="24" cy="31" r="4"/>'],
+['Arco','<path d="M10 44V22a14 14 0 0128 0v22M16 44V23a8 8 0 0116 0v21M6 44h36"/>'],
+['Trenza / hilo','<path d="M10 8c14 8 14 16 0 24s14 16 28 8M38 8c-14 8-14 16 0 24s-14 16-28 8M24 4v40" opacity=".95"/>']];
+document.getElementById('icons').innerHTML=I.map(([n,p])=>`<div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>${n}</div>`).join('');
+
+/* ---- applications ---- */
+const zel='<svg class="z" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><defs><clipPath id="CID"><path d="M14 100V44A36 36 0 1 1 86 44V100Z"/></clipPath></defs><g clip-path="url(#CID)"><rect width="313" height="313" fill="url(#zelv)" transform="scale(.32)"/></g><path d="M14 100V44A36 36 0 1 1 86 44V100" fill="none" stroke="#C99A3B" stroke-width=".4"/><path d="M19 100V44A31 31 0 1 1 81 44V100Z" fill="#5E1427" stroke="#C99A3B" stroke-width=".3"/></svg>';
+const icoRow=I.slice(0,4).map(([n,p])=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:8cqw;height:8cqw">${p}</svg>`).join('');
+const lk='<div class="lk"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>';
+document.getElementById('flyer').innerHTML=zel.replace(/CID/g,'c1')+`<div class="c">${lk}<div class="t1">9th Annual Hebraica Challah Bake<br>The biggest one in South Florida</div><svg style="width:22cqw;height:27.5cqw;margin-top:4cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2">Golden Threads</div><div class="he" style="font-size:5cqw;color:var(--gold)">חוטי זהב</div><div style="display:flex;gap:3cqw;color:var(--sand);margin-top:3cqw">${icoRow}</div><div class="t3">Thursday · February 2027 · 6:00 pm</div><div class="strip"><b>marjcc.org/challahbake</b><br>$45 per person | $320 per table of 8<br><b>Scheck Family Plaza</b> · 18900 NE 25th Ave, Miami, FL 33180</div><div class="foot">This year's Challah Bake proudly supports a community cause</div></div>`;
+document.getElementById('post').innerHTML=zel.replace(/CID/g,'c2')+`<div class="c" style="justify-content:center">${lk}<svg style="width:26cqw;height:32cqw;margin-top:6cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2" style="font-size:13cqw">Golden Threads</div><div class="t1" style="margin-top:2cqw;font-size:4.4cqw">From Fez to Miami, one dough.</div><div style="margin-top:6cqw;background:var(--hen);color:#fff;font:700 4.4cqw Roboto;padding:2.4cqw 6cqw;border-radius:10cqw">Save the date</div></div>`;
+document.getElementById('story').innerHTML=zel.replace(/CID/g,'c3')+`<div class="c" style="padding:8cqw">${lk.replace('class="lk"','class="lk" style="font-size:6cqw"')}<svg style="width:40cqw;height:50cqw;margin-top:22cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2" style="font-size:16cqw">Golden<br>Threads</div><div class="t1" style="font-size:6cqw">Hebraica Challah Bake 2027</div><div style="margin-top:auto;background:var(--sand);color:var(--vel);font:700 6cqw Roboto;padding:4cqw;border-radius:2cqw;width:100%">Get tickets</div></div>`;
+
+/* ---- to confirm ---- */
+const T=[['Nombre del tema','Golden Threads · חוטי זהב · Hilos de Oro',0],['Edición','9th Annual (2026 fue la 8ª)',1],['Fecha','Jueves de febrero 2027, 6:00 pm',0],['Lugar','Scheck Family Plaza, 18900 NE 25th Ave, Miami, FL 33180',0],['Precios','$45 persona · $320 mesa de 8 (precios 2026)',0],['Causa beneficiaria','2026: Hatzalah South Florida',0],["URL","marjcc.org/challahbake",0],['Sponsors y logos','Pendiente de lista',0],['Archivos vectoriales del logo','Se entregan tras aprobar este brand book',0]];
+document.getElementById('tbc').innerHTML=T.map(([a,b,ok])=>`<tr><td>${a}</td><td>${b}</td><td><span class="pill ${ok?'ok':'pend'}">${ok?'Confirmado':'Por confirmar'}</span></td></tr>`).join('');
+}
+</script>
