@@ -61,19 +61,21 @@
     water: 'M20 4h8v6l4 6v28H16V16l4-6zM16 24h16M16 34h16',
     mat: 'M4 12h40v24H4zM12 18v12M10 18v4c0 2 4 2 4 0v-4M36 18v12M36 18c-3 2-3 6 0 7M20 24a4 4 0 1 0 8 0 4 4 0 1 0-8 0',
     candles: 'M17 20h6v22h-6zM31 20h6v22h-6zM14 44h12M28 44h12M20 18c-2-3 0-6 0-8 2 2 3 5 0 8zM34 18c-2-3 0-6 0-8 2 2 3 5 0 8z',
+    magnet: 'M10 8h28v34H10zM10 16h28M16 22h4M24 22h4M32 22h0M16 28h4M24 28h4M16 34h4M24 34h4M33 38v-8M33 30c-2-2-1-4 0-6 1 2 2 4 0 6M16 4v6M32 4v6',
     plaque: 'M11 6h26v29H11zM15 10h18v21H15zM19 16h10M18 21h12M20 26h8M14 35l-5 7h30l-5-7M24 2v4',
     heart: 'M24 22c-4-6-12-2-8 4l8 7 8-7c4-6-4-10-8-4zM6 30l8 6h10M42 30l-8 6H24M6 30v8M42 30v8',
   };
   const TIERS = [
     { name: 'Aprons', price: 3600, icon: 'apron' },
     { name: 'Bags', price: 3600, icon: 'bag', sold: true },
-    { name: 'Challah Covers', price: 1800, icon: 'cover' },
-    { name: 'Ingredient Bags', price: 1500, icon: 'sack' },
-    { name: 'Acrylic Beracha', price: 1200, icon: 'plaque' },
+    { name: 'Challah Covers', price: 1800, icon: 'cover', sold: true },
+    { name: 'Shabbat Candle Times Magnet', price: 1800, icon: 'magnet', sold: true },
+    { name: 'Ingredient Bags', price: 1500, icon: 'sack', sold: true },
+    { name: 'Acrylic Beracha', price: 1200, icon: 'plaque', sold: true },
     { name: 'Water', price: 1000, icon: 'water' },
     { name: 'Placemats', price: 1000, icon: 'mat' },
     { name: 'Candles', price: 750, icon: 'candles' },
-    { name: 'Mitzvah', price: 500, icon: 'heart', flag: 'Unlimited', wide: true },
+    { name: 'Mitzvah', price: 500, icon: 'heart', flag: 'Unlimited' },
   ];
   const money = (n) => '$' + n.toLocaleString('en-US');
   $('#tiers').innerHTML = TIERS.map((t, i) => `
