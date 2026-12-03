@@ -1,0 +1,569 @@
+[
+ {
+  "kind": "shabbat",
+  "date": "Feb 19",
+  "name": "Tetzaveh",
+  "note": "",
+  "candles": "5:58",
+  "havdalah": "6:51",
+  "_iso": "2027-02-19"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Feb 26",
+  "name": "Ki Tisa",
+  "note": "",
+  "candles": "6:02",
+  "havdalah": "6:55",
+  "_iso": "2027-02-26"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Mar 5",
+  "name": "Vayakhel",
+  "note": "",
+  "candles": "6:06",
+  "havdalah": "6:59",
+  "_iso": "2027-03-05"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Mar 12",
+  "name": "Pekudei",
+  "note": "",
+  "candles": "6:09",
+  "havdalah": "7:02",
+  "_iso": "2027-03-12"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Mar 19",
+  "name": "Vayikra",
+  "note": "",
+  "candles": "7:13",
+  "havdalah": "8:06",
+  "_iso": "2027-03-19"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Mar 26",
+  "name": "Tzav",
+  "note": "",
+  "candles": "7:16",
+  "havdalah": "8:09",
+  "_iso": "2027-03-26"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Apr 2",
+  "name": "Shmini",
+  "note": "",
+  "candles": "7:19",
+  "havdalah": "8:13",
+  "_iso": "2027-04-02"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Apr 9",
+  "name": "Tazria",
+  "note": "",
+  "candles": "7:23",
+  "havdalah": "8:16",
+  "_iso": "2027-04-09"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Apr 16",
+  "name": "Metzora",
+  "note": "",
+  "candles": "7:26",
+  "havdalah": "8:20",
+  "_iso": "2027-04-16"
+ },
+ {
+  "kind": "holiday",
+  "date": "Apr 21",
+  "dow": "Wed",
+  "name": "Erev Pesach",
+  "note": "",
+  "candles": "7:28",
+  "havdalah": "\u2014",
+  "_iso": "2027-04-21"
+ },
+ {
+  "kind": "holiday",
+  "date": "Apr 22",
+  "dow": "Thu",
+  "name": "Pesach \u00b7 2nd night",
+  "note": "",
+  "candles": "8:23*",
+  "havdalah": "\u2014",
+  "_iso": "2027-04-22"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Apr 23",
+  "name": "Shabbat Pesach",
+  "note": "",
+  "candles": "7:29*",
+  "havdalah": "8:24",
+  "_iso": "2027-04-23"
+ },
+ {
+  "kind": "holiday",
+  "date": "Apr 27",
+  "dow": "Tue",
+  "name": "Pesach \u00b7 7th day",
+  "note": "",
+  "candles": "7:31",
+  "havdalah": "\u2014",
+  "_iso": "2027-04-27"
+ },
+ {
+  "kind": "holiday",
+  "date": "Apr 28",
+  "dow": "Wed",
+  "name": "Pesach \u00b7 8th day",
+  "note": "",
+  "candles": "8:26*",
+  "havdalah": "8:27",
+  "_iso": "2027-04-28"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Apr 30",
+  "name": "Achrei Mot",
+  "note": "",
+  "candles": "7:33",
+  "havdalah": "8:28",
+  "_iso": "2027-04-30"
+ },
+ {
+  "kind": "shabbat",
+  "date": "May 7",
+  "name": "Kedoshim",
+  "note": "",
+  "candles": "7:37",
+  "havdalah": "8:32",
+  "_iso": "2027-05-07"
+ },
+ {
+  "kind": "shabbat",
+  "date": "May 14",
+  "name": "Emor",
+  "note": "",
+  "candles": "7:40",
+  "havdalah": "8:37",
+  "_iso": "2027-05-14"
+ },
+ {
+  "kind": "shabbat",
+  "date": "May 21",
+  "name": "Behar",
+  "note": "",
+  "candles": "7:44",
+  "havdalah": "8:41",
+  "_iso": "2027-05-21"
+ },
+ {
+  "kind": "shabbat",
+  "date": "May 28",
+  "name": "Bechukotai",
+  "note": "",
+  "candles": "7:48",
+  "havdalah": "8:45",
+  "_iso": "2027-05-28"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jun 4",
+  "name": "Bamidbar",
+  "note": "",
+  "candles": "7:51",
+  "havdalah": "8:49",
+  "_iso": "2027-06-04"
+ },
+ {
+  "kind": "holiday",
+  "date": "Jun 10",
+  "dow": "Thu",
+  "name": "Erev Shavuot",
+  "note": "",
+  "candles": "7:54",
+  "havdalah": "\u2014",
+  "_iso": "2027-06-10"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jun 11",
+  "name": "Shavuot",
+  "note": "",
+  "candles": "7:54*",
+  "havdalah": "8:52",
+  "_iso": "2027-06-11"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jun 18",
+  "name": "Nasso",
+  "note": "",
+  "candles": "7:56",
+  "havdalah": "8:54",
+  "_iso": "2027-06-18"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jun 25",
+  "name": "Beha'alotcha",
+  "note": "",
+  "candles": "7:58",
+  "havdalah": "8:55",
+  "_iso": "2027-06-25"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jul 2",
+  "name": "Sh'lach",
+  "note": "",
+  "candles": "7:58",
+  "havdalah": "8:55",
+  "_iso": "2027-07-02"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jul 9",
+  "name": "Korach",
+  "note": "",
+  "candles": "7:57",
+  "havdalah": "8:54",
+  "_iso": "2027-07-09"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jul 16",
+  "name": "Chukat-Balak",
+  "note": "",
+  "candles": "7:56",
+  "havdalah": "8:52",
+  "_iso": "2027-07-16"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jul 23",
+  "name": "Pinchas",
+  "note": "",
+  "candles": "7:53",
+  "havdalah": "8:49",
+  "_iso": "2027-07-23"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jul 30",
+  "name": "Matot-Masei",
+  "note": "",
+  "candles": "7:50",
+  "havdalah": "8:45",
+  "_iso": "2027-07-30"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Aug 6",
+  "name": "Devarim",
+  "note": "",
+  "candles": "7:45",
+  "havdalah": "8:39",
+  "_iso": "2027-08-06"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Aug 13",
+  "name": "Vaetchanan",
+  "note": "",
+  "candles": "7:40",
+  "havdalah": "8:33",
+  "_iso": "2027-08-13"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Aug 20",
+  "name": "Eikev",
+  "note": "",
+  "candles": "7:33",
+  "havdalah": "8:26",
+  "_iso": "2027-08-20"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Aug 27",
+  "name": "Re'eh",
+  "note": "",
+  "candles": "7:27",
+  "havdalah": "8:19",
+  "_iso": "2027-08-27"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Sep 3",
+  "name": "Shoftim",
+  "note": "",
+  "candles": "7:19",
+  "havdalah": "8:12",
+  "_iso": "2027-09-03"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Sep 10",
+  "name": "Ki Teitzei",
+  "note": "",
+  "candles": "7:12",
+  "havdalah": "8:04",
+  "_iso": "2027-09-10"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Sep 17",
+  "name": "Ki Tavo",
+  "note": "",
+  "candles": "7:04",
+  "havdalah": "7:56",
+  "_iso": "2027-09-17"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Sep 24",
+  "name": "Nitzavim-Vayeilech",
+  "note": "",
+  "candles": "6:56",
+  "havdalah": "7:48",
+  "_iso": "2027-09-24"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Oct 1",
+  "name": "Erev Rosh Hashanah",
+  "note": "",
+  "candles": "6:49",
+  "havdalah": "\u2014",
+  "_iso": "2027-10-01"
+ },
+ {
+  "kind": "holiday",
+  "date": "Oct 2",
+  "dow": "Sat",
+  "name": "Rosh Hashanah II",
+  "note": "",
+  "candles": "7:40*",
+  "havdalah": "7:39",
+  "_iso": "2027-10-02"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Oct 8",
+  "name": "Ha'azinu",
+  "note": "",
+  "candles": "6:41",
+  "havdalah": "7:33",
+  "_iso": "2027-10-08"
+ },
+ {
+  "kind": "holiday",
+  "date": "Oct 10",
+  "dow": "Sun",
+  "name": "Yom Kippur",
+  "note": "",
+  "candles": "6:39",
+  "havdalah": "7:31",
+  "_iso": "2027-10-10"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Oct 15",
+  "name": "Erev Sukkot",
+  "note": "",
+  "candles": "6:34",
+  "havdalah": "\u2014",
+  "_iso": "2027-10-15"
+ },
+ {
+  "kind": "holiday",
+  "date": "Oct 16",
+  "dow": "Sat",
+  "name": "Sukkot II",
+  "note": "",
+  "candles": "7:26*",
+  "havdalah": "7:25",
+  "_iso": "2027-10-16"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Oct 22",
+  "name": "Erev Shemini Atzeret",
+  "note": "",
+  "candles": "6:28",
+  "havdalah": "\u2014",
+  "_iso": "2027-10-22"
+ },
+ {
+  "kind": "holiday",
+  "date": "Oct 23",
+  "dow": "Sat",
+  "name": "Simchat Torah",
+  "note": "",
+  "candles": "7:20*",
+  "havdalah": "7:20",
+  "_iso": "2027-10-23"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Oct 29",
+  "name": "Bereshit",
+  "note": "",
+  "candles": "6:22",
+  "havdalah": "7:15",
+  "_iso": "2027-10-29"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Nov 5",
+  "name": "Noach",
+  "note": "",
+  "candles": "6:18",
+  "havdalah": "7:11",
+  "_iso": "2027-11-05"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Nov 12",
+  "name": "Lech-Lecha",
+  "note": "",
+  "candles": "5:14",
+  "havdalah": "6:08",
+  "_iso": "2027-11-12"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Nov 19",
+  "name": "Vayera",
+  "note": "",
+  "candles": "5:12",
+  "havdalah": "6:06",
+  "_iso": "2027-11-19"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Nov 26",
+  "name": "Chayei Sara",
+  "note": "",
+  "candles": "5:10",
+  "havdalah": "6:05",
+  "_iso": "2027-11-26"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Dec 3",
+  "name": "Toldot",
+  "note": "",
+  "candles": "5:10",
+  "havdalah": "6:06",
+  "_iso": "2027-12-03"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Dec 10",
+  "name": "Vayetzei",
+  "note": "",
+  "candles": "5:11",
+  "havdalah": "6:07",
+  "_iso": "2027-12-10"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Dec 17",
+  "name": "Vayishlach",
+  "note": "",
+  "candles": "5:14",
+  "havdalah": "6:10",
+  "_iso": "2027-12-17"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Dec 24",
+  "name": "Vayeshev",
+  "note": "Chanukah",
+  "candles": "5:17",
+  "havdalah": "6:14",
+  "_iso": "2027-12-24"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Dec 31",
+  "name": "Miketz",
+  "note": "",
+  "candles": "5:21",
+  "havdalah": "6:18",
+  "_iso": "2027-12-31"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jan 7",
+  "name": "Vayigash",
+  "note": "",
+  "candles": "5:26",
+  "havdalah": "6:22",
+  "_iso": "2028-01-07"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jan 14",
+  "name": "Vayechi",
+  "note": "",
+  "candles": "5:31",
+  "havdalah": "6:27",
+  "_iso": "2028-01-14"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jan 21",
+  "name": "Shemot",
+  "note": "",
+  "candles": "5:37",
+  "havdalah": "6:32",
+  "_iso": "2028-01-21"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Jan 28",
+  "name": "Vaera",
+  "note": "",
+  "candles": "5:42",
+  "havdalah": "6:37",
+  "_iso": "2028-01-28"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Feb 4",
+  "name": "Bo",
+  "note": "",
+  "candles": "5:47",
+  "havdalah": "6:42",
+  "_iso": "2028-02-04"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Feb 11",
+  "name": "Beshalach",
+  "note": "",
+  "candles": "5:52",
+  "havdalah": "6:47",
+  "_iso": "2028-02-11"
+ },
+ {
+  "kind": "shabbat",
+  "date": "Feb 18",
+  "name": "Yitro",
+  "note": "",
+  "candles": "5:57",
+  "havdalah": "6:51",
+  "_iso": "2028-02-18"
+ }
+]

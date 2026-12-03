@@ -1,0 +1,1754 @@
+[
+ {
+  "date": "2027-02-19",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:58pm",
+  "time": "17:58",
+  "flags": 2
+ },
+ {
+  "date": "2027-02-20",
+  "dow": 6,
+  "desc": "Parashat Tetzaveh",
+  "render": "Parashat Tetzaveh",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-02-20",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:51pm",
+  "time": "18:51",
+  "flags": 32
+ },
+ {
+  "date": "2027-02-21",
+  "dow": 0,
+  "desc": "Purim Katan",
+  "render": "Purim Katan",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-02-22",
+  "dow": 1,
+  "desc": "Shushan Purim Katan",
+  "render": "Shushan Purim Katan",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-02-26",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:02pm",
+  "time": "18:02",
+  "flags": 2
+ },
+ {
+  "date": "2027-02-27",
+  "dow": 6,
+  "desc": "Parashat Ki Tisa",
+  "render": "Parashat Ki Tisa",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-02-27",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:55pm",
+  "time": "18:55",
+  "flags": 32
+ },
+ {
+  "date": "2027-03-05",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:06pm",
+  "time": "18:06",
+  "flags": 2
+ },
+ {
+  "date": "2027-03-06",
+  "dow": 6,
+  "desc": "Parashat Vayakhel",
+  "render": "Parashat Vayakhel",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-03-06",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:59pm",
+  "time": "18:59",
+  "flags": 32
+ },
+ {
+  "date": "2027-03-12",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:09pm",
+  "time": "18:09",
+  "flags": 2
+ },
+ {
+  "date": "2027-03-13",
+  "dow": 6,
+  "desc": "Parashat Pekudei",
+  "render": "Parashat Pekudei",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-03-13",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:02pm",
+  "time": "19:02",
+  "flags": 32
+ },
+ {
+  "date": "2027-03-19",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:13pm",
+  "time": "19:13",
+  "flags": 2
+ },
+ {
+  "date": "2027-03-20",
+  "dow": 6,
+  "desc": "Parashat Vayikra",
+  "render": "Parashat Vayikra",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-03-20",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:06pm",
+  "time": "20:06",
+  "flags": 32
+ },
+ {
+  "date": "2027-03-22",
+  "dow": 1,
+  "desc": "Erev Purim",
+  "render": "Erev Purim",
+  "time": null,
+  "flags": 1572864
+ },
+ {
+  "date": "2027-03-23",
+  "dow": 2,
+  "desc": "Purim",
+  "render": "Purim",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-03-24",
+  "dow": 3,
+  "desc": "Shushan Purim",
+  "render": "Shushan Purim",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-03-26",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:16pm",
+  "time": "19:16",
+  "flags": 2
+ },
+ {
+  "date": "2027-03-27",
+  "dow": 6,
+  "desc": "Parashat Tzav",
+  "render": "Parashat Tzav",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-03-27",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:09pm",
+  "time": "20:09",
+  "flags": 32
+ },
+ {
+  "date": "2027-04-02",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:19pm",
+  "time": "19:19",
+  "flags": 2
+ },
+ {
+  "date": "2027-04-03",
+  "dow": 6,
+  "desc": "Parashat Shmini",
+  "render": "Parashat Shmini",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-04-03",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:13pm",
+  "time": "20:13",
+  "flags": 32
+ },
+ {
+  "date": "2027-04-09",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:23pm",
+  "time": "19:23",
+  "flags": 2
+ },
+ {
+  "date": "2027-04-10",
+  "dow": 6,
+  "desc": "Parashat Tazria",
+  "render": "Parashat Tazria",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-04-10",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:16pm",
+  "time": "20:16",
+  "flags": 32
+ },
+ {
+  "date": "2027-04-16",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:26pm",
+  "time": "19:26",
+  "flags": 2
+ },
+ {
+  "date": "2027-04-17",
+  "dow": 6,
+  "desc": "Parashat Metzora",
+  "render": "Parashat Metzora",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-04-17",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:20pm",
+  "time": "20:20",
+  "flags": 32
+ },
+ {
+  "date": "2027-04-21",
+  "dow": 3,
+  "desc": "Finish eating chametz",
+  "render": "Finish eating chametz: 11:10am",
+  "time": "11:10",
+  "flags": 0
+ },
+ {
+  "date": "2027-04-21",
+  "dow": 3,
+  "desc": "Biur Chametz",
+  "render": "Biur Chametz: 12:15pm",
+  "time": "12:15",
+  "flags": 0
+ },
+ {
+  "date": "2027-04-21",
+  "dow": 3,
+  "desc": "Erev Pesach",
+  "render": "Erev Pesach",
+  "time": null,
+  "flags": 1048586
+ },
+ {
+  "date": "2027-04-21",
+  "dow": 3,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:28pm",
+  "time": "19:28",
+  "flags": 1048586
+ },
+ {
+  "date": "2027-04-22",
+  "dow": 4,
+  "desc": "Pesach I",
+  "render": "Pesach I",
+  "time": null,
+  "flags": 41
+ },
+ {
+  "date": "2027-04-22",
+  "dow": 4,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 8:23pm",
+  "time": "20:23",
+  "flags": 41
+ },
+ {
+  "date": "2027-04-23",
+  "dow": 5,
+  "desc": "Pesach II",
+  "render": "Pesach II",
+  "time": null,
+  "flags": 13
+ },
+ {
+  "date": "2027-04-23",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:29pm",
+  "time": "19:29",
+  "flags": 15
+ },
+ {
+  "date": "2027-04-24",
+  "dow": 6,
+  "desc": "Pesach III (CH''M)",
+  "render": "Pesach III (CH’’M)",
+  "time": null,
+  "flags": 2097160
+ },
+ {
+  "date": "2027-04-24",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:24pm",
+  "time": "20:24",
+  "flags": 32
+ },
+ {
+  "date": "2027-04-25",
+  "dow": 0,
+  "desc": "Pesach IV (CH''M)",
+  "render": "Pesach IV (CH’’M)",
+  "time": null,
+  "flags": 2097160
+ },
+ {
+  "date": "2027-04-26",
+  "dow": 1,
+  "desc": "Pesach V (CH''M)",
+  "render": "Pesach V (CH’’M)",
+  "time": null,
+  "flags": 2097160
+ },
+ {
+  "date": "2027-04-27",
+  "dow": 2,
+  "desc": "Pesach VI (CH''M)",
+  "render": "Pesach VI (CH’’M)",
+  "time": null,
+  "flags": 2097162
+ },
+ {
+  "date": "2027-04-27",
+  "dow": 2,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:31pm",
+  "time": "19:31",
+  "flags": 2097162
+ },
+ {
+  "date": "2027-04-28",
+  "dow": 3,
+  "desc": "Pesach VII",
+  "render": "Pesach VII",
+  "time": null,
+  "flags": 41
+ },
+ {
+  "date": "2027-04-28",
+  "dow": 3,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 8:26pm",
+  "time": "20:26",
+  "flags": 41
+ },
+ {
+  "date": "2027-04-29",
+  "dow": 4,
+  "desc": "Pesach VIII",
+  "render": "Pesach VIII",
+  "time": null,
+  "flags": 13
+ },
+ {
+  "date": "2027-04-29",
+  "dow": 4,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:27pm",
+  "time": "20:27",
+  "flags": 13
+ },
+ {
+  "date": "2027-04-30",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:33pm",
+  "time": "19:33",
+  "flags": 2
+ },
+ {
+  "date": "2027-05-01",
+  "dow": 6,
+  "desc": "Parashat Achrei Mot",
+  "render": "Parashat Achrei Mot",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-05-01",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:28pm",
+  "time": "20:28",
+  "flags": 32
+ },
+ {
+  "date": "2027-05-07",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:37pm",
+  "time": "19:37",
+  "flags": 2
+ },
+ {
+  "date": "2027-05-08",
+  "dow": 6,
+  "desc": "Parashat Kedoshim",
+  "render": "Parashat Kedoshim",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-05-08",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:32pm",
+  "time": "20:32",
+  "flags": 32
+ },
+ {
+  "date": "2027-05-14",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:40pm",
+  "time": "19:40",
+  "flags": 2
+ },
+ {
+  "date": "2027-05-15",
+  "dow": 6,
+  "desc": "Parashat Emor",
+  "render": "Parashat Emor",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-05-15",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:37pm",
+  "time": "20:37",
+  "flags": 32
+ },
+ {
+  "date": "2027-05-21",
+  "dow": 5,
+  "desc": "Pesach Sheni",
+  "render": "Pesach Sheni",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-05-21",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:44pm",
+  "time": "19:44",
+  "flags": 2
+ },
+ {
+  "date": "2027-05-22",
+  "dow": 6,
+  "desc": "Parashat Behar",
+  "render": "Parashat Behar",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-05-22",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:41pm",
+  "time": "20:41",
+  "flags": 32
+ },
+ {
+  "date": "2027-05-25",
+  "dow": 2,
+  "desc": "Lag BaOmer",
+  "render": "Lag BaOmer",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-05-28",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:48pm",
+  "time": "19:48",
+  "flags": 2
+ },
+ {
+  "date": "2027-05-29",
+  "dow": 6,
+  "desc": "Parashat Bechukotai",
+  "render": "Parashat Bechukotai",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-05-29",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:45pm",
+  "time": "20:45",
+  "flags": 32
+ },
+ {
+  "date": "2027-06-04",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:51pm",
+  "time": "19:51",
+  "flags": 2
+ },
+ {
+  "date": "2027-06-05",
+  "dow": 6,
+  "desc": "Parashat Bamidbar",
+  "render": "Parashat Bamidbar",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-06-05",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:49pm",
+  "time": "20:49",
+  "flags": 32
+ },
+ {
+  "date": "2027-06-10",
+  "dow": 4,
+  "desc": "Erev Shavuot",
+  "render": "Erev Shavuot",
+  "time": null,
+  "flags": 1048578
+ },
+ {
+  "date": "2027-06-10",
+  "dow": 4,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:54pm",
+  "time": "19:54",
+  "flags": 1048578
+ },
+ {
+  "date": "2027-06-11",
+  "dow": 5,
+  "desc": "Shavuot I",
+  "render": "Shavuot I",
+  "time": null,
+  "flags": 41
+ },
+ {
+  "date": "2027-06-11",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:54pm",
+  "time": "19:54",
+  "flags": 11
+ },
+ {
+  "date": "2027-06-12",
+  "dow": 6,
+  "desc": "Shavuot II",
+  "render": "Shavuot II",
+  "time": null,
+  "flags": 13
+ },
+ {
+  "date": "2027-06-12",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:52pm",
+  "time": "20:52",
+  "flags": 13
+ },
+ {
+  "date": "2027-06-18",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:56pm",
+  "time": "19:56",
+  "flags": 2
+ },
+ {
+  "date": "2027-06-19",
+  "dow": 6,
+  "desc": "Parashat Nasso",
+  "render": "Parashat Nasso",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-06-19",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:54pm",
+  "time": "20:54",
+  "flags": 32
+ },
+ {
+  "date": "2027-06-25",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:58pm",
+  "time": "19:58",
+  "flags": 2
+ },
+ {
+  "date": "2027-06-26",
+  "dow": 6,
+  "desc": "Parashat Beha'alotcha",
+  "render": "Parashat Beha’alotcha",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-06-26",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:55pm",
+  "time": "20:55",
+  "flags": 32
+ },
+ {
+  "date": "2027-07-02",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:58pm",
+  "time": "19:58",
+  "flags": 2
+ },
+ {
+  "date": "2027-07-03",
+  "dow": 6,
+  "desc": "Parashat Sh'lach",
+  "render": "Parashat Sh’lach",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-07-03",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:55pm",
+  "time": "20:55",
+  "flags": 32
+ },
+ {
+  "date": "2027-07-09",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:57pm",
+  "time": "19:57",
+  "flags": 2
+ },
+ {
+  "date": "2027-07-10",
+  "dow": 6,
+  "desc": "Parashat Korach",
+  "render": "Parashat Korach",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-07-10",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:54pm",
+  "time": "20:54",
+  "flags": 32
+ },
+ {
+  "date": "2027-07-16",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:56pm",
+  "time": "19:56",
+  "flags": 2
+ },
+ {
+  "date": "2027-07-17",
+  "dow": 6,
+  "desc": "Parashat Chukat-Balak",
+  "render": "Parashat Chukat-Balak",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-07-17",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:52pm",
+  "time": "20:52",
+  "flags": 32
+ },
+ {
+  "date": "2027-07-23",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:53pm",
+  "time": "19:53",
+  "flags": 2
+ },
+ {
+  "date": "2027-07-24",
+  "dow": 6,
+  "desc": "Parashat Pinchas",
+  "render": "Parashat Pinchas",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-07-24",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:49pm",
+  "time": "20:49",
+  "flags": 32
+ },
+ {
+  "date": "2027-07-30",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:50pm",
+  "time": "19:50",
+  "flags": 2
+ },
+ {
+  "date": "2027-07-31",
+  "dow": 6,
+  "desc": "Parashat Matot-Masei",
+  "render": "Parashat Matot-Masei",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-07-31",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:45pm",
+  "time": "20:45",
+  "flags": 32
+ },
+ {
+  "date": "2027-08-06",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:45pm",
+  "time": "19:45",
+  "flags": 2
+ },
+ {
+  "date": "2027-08-07",
+  "dow": 6,
+  "desc": "Parashat Devarim",
+  "render": "Parashat Devarim",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-08-07",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:39pm",
+  "time": "20:39",
+  "flags": 32
+ },
+ {
+  "date": "2027-08-11",
+  "dow": 3,
+  "desc": "Erev Tish'a B'Av",
+  "render": "Erev Tish’a B’Av",
+  "time": null,
+  "flags": 1064960
+ },
+ {
+  "date": "2027-08-11",
+  "dow": 3,
+  "desc": "Fast begins",
+  "render": "Fast begins: 8:00pm",
+  "time": "20:00",
+  "flags": 1064960
+ },
+ {
+  "date": "2027-08-12",
+  "dow": 4,
+  "desc": "Tish'a B'Av",
+  "render": "Tish’a B’Av",
+  "time": null,
+  "flags": 16384
+ },
+ {
+  "date": "2027-08-12",
+  "dow": 4,
+  "desc": "Fast ends",
+  "render": "Fast ends: 8:25pm",
+  "time": "20:25",
+  "flags": 16384
+ },
+ {
+  "date": "2027-08-13",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:40pm",
+  "time": "19:40",
+  "flags": 2
+ },
+ {
+  "date": "2027-08-14",
+  "dow": 6,
+  "desc": "Parashat Vaetchanan",
+  "render": "Parashat Vaetchanan",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-08-14",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:33pm",
+  "time": "20:33",
+  "flags": 32
+ },
+ {
+  "date": "2027-08-18",
+  "dow": 3,
+  "desc": "Tu B'Av",
+  "render": "Tu B’Av",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-08-20",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:33pm",
+  "time": "19:33",
+  "flags": 2
+ },
+ {
+  "date": "2027-08-21",
+  "dow": 6,
+  "desc": "Parashat Eikev",
+  "render": "Parashat Eikev",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-08-21",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:26pm",
+  "time": "20:26",
+  "flags": 32
+ },
+ {
+  "date": "2027-08-27",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:27pm",
+  "time": "19:27",
+  "flags": 2
+ },
+ {
+  "date": "2027-08-28",
+  "dow": 6,
+  "desc": "Parashat Re'eh",
+  "render": "Parashat Re’eh",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-08-28",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:19pm",
+  "time": "20:19",
+  "flags": 32
+ },
+ {
+  "date": "2027-09-03",
+  "dow": 5,
+  "desc": "Rosh Hashana LaBehemot",
+  "render": "Rosh Hashana LaBehemot",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-09-03",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:19pm",
+  "time": "19:19",
+  "flags": 2
+ },
+ {
+  "date": "2027-09-04",
+  "dow": 6,
+  "desc": "Parashat Shoftim",
+  "render": "Parashat Shoftim",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-09-04",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:12pm",
+  "time": "20:12",
+  "flags": 32
+ },
+ {
+  "date": "2027-09-10",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:12pm",
+  "time": "19:12",
+  "flags": 2
+ },
+ {
+  "date": "2027-09-11",
+  "dow": 6,
+  "desc": "Parashat Ki Teitzei",
+  "render": "Parashat Ki Teitzei",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-09-11",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 8:04pm",
+  "time": "20:04",
+  "flags": 32
+ },
+ {
+  "date": "2027-09-17",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:04pm",
+  "time": "19:04",
+  "flags": 2
+ },
+ {
+  "date": "2027-09-18",
+  "dow": 6,
+  "desc": "Parashat Ki Tavo",
+  "render": "Parashat Ki Tavo",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-09-18",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:56pm",
+  "time": "19:56",
+  "flags": 32
+ },
+ {
+  "date": "2027-09-24",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:56pm",
+  "time": "18:56",
+  "flags": 2
+ },
+ {
+  "date": "2027-09-25",
+  "dow": 6,
+  "desc": "Parashat Nitzavim-Vayeilech",
+  "render": "Parashat Nitzavim-Vayeilech",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-09-25",
+  "dow": 6,
+  "desc": "Leil Selichot",
+  "render": "Leil Selichot",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-09-25",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:48pm",
+  "time": "19:48",
+  "flags": 32
+ },
+ {
+  "date": "2027-10-01",
+  "dow": 5,
+  "desc": "Erev Rosh Hashana",
+  "render": "Erev Rosh Hashana",
+  "time": null,
+  "flags": 1048578
+ },
+ {
+  "date": "2027-10-01",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:49pm",
+  "time": "18:49",
+  "flags": 1048578
+ },
+ {
+  "date": "2027-10-02",
+  "dow": 6,
+  "desc": "Rosh Hashana 5788",
+  "render": "Rosh Hashana 5788",
+  "time": null,
+  "flags": 33
+ },
+ {
+  "date": "2027-10-02",
+  "dow": 6,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:40pm",
+  "time": "19:40",
+  "flags": 33
+ },
+ {
+  "date": "2027-10-03",
+  "dow": 0,
+  "desc": "Rosh Hashana II",
+  "render": "Rosh Hashana II",
+  "time": null,
+  "flags": 5
+ },
+ {
+  "date": "2027-10-03",
+  "dow": 0,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:39pm",
+  "time": "19:39",
+  "flags": 5
+ },
+ {
+  "date": "2027-10-08",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:41pm",
+  "time": "18:41",
+  "flags": 2
+ },
+ {
+  "date": "2027-10-09",
+  "dow": 6,
+  "desc": "Parashat Ha'azinu",
+  "render": "Parashat Ha’azinu",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-10-09",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:33pm",
+  "time": "19:33",
+  "flags": 32
+ },
+ {
+  "date": "2027-10-10",
+  "dow": 0,
+  "desc": "Erev Yom Kippur",
+  "render": "Erev Yom Kippur",
+  "time": null,
+  "flags": 1048578
+ },
+ {
+  "date": "2027-10-10",
+  "dow": 0,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:39pm",
+  "time": "18:39",
+  "flags": 1048578
+ },
+ {
+  "date": "2027-10-11",
+  "dow": 1,
+  "desc": "Yom Kippur",
+  "render": "Yom Kippur",
+  "time": null,
+  "flags": 16389
+ },
+ {
+  "date": "2027-10-11",
+  "dow": 1,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:31pm",
+  "time": "19:31",
+  "flags": 16389
+ },
+ {
+  "date": "2027-10-15",
+  "dow": 5,
+  "desc": "Erev Sukkot",
+  "render": "Erev Sukkot",
+  "time": null,
+  "flags": 1048586
+ },
+ {
+  "date": "2027-10-15",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:34pm",
+  "time": "18:34",
+  "flags": 1048586
+ },
+ {
+  "date": "2027-10-16",
+  "dow": 6,
+  "desc": "Sukkot I",
+  "render": "Sukkot I",
+  "time": null,
+  "flags": 41
+ },
+ {
+  "date": "2027-10-16",
+  "dow": 6,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:26pm",
+  "time": "19:26",
+  "flags": 41
+ },
+ {
+  "date": "2027-10-17",
+  "dow": 0,
+  "desc": "Sukkot II",
+  "render": "Sukkot II",
+  "time": null,
+  "flags": 13
+ },
+ {
+  "date": "2027-10-17",
+  "dow": 0,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:25pm",
+  "time": "19:25",
+  "flags": 13
+ },
+ {
+  "date": "2027-10-18",
+  "dow": 1,
+  "desc": "Sukkot III (CH''M)",
+  "render": "Sukkot III (CH’’M)",
+  "time": null,
+  "flags": 2097160
+ },
+ {
+  "date": "2027-10-19",
+  "dow": 2,
+  "desc": "Sukkot IV (CH''M)",
+  "render": "Sukkot IV (CH’’M)",
+  "time": null,
+  "flags": 2097160
+ },
+ {
+  "date": "2027-10-20",
+  "dow": 3,
+  "desc": "Sukkot V (CH''M)",
+  "render": "Sukkot V (CH’’M)",
+  "time": null,
+  "flags": 2097160
+ },
+ {
+  "date": "2027-10-21",
+  "dow": 4,
+  "desc": "Sukkot VI (CH''M)",
+  "render": "Sukkot VI (CH’’M)",
+  "time": null,
+  "flags": 2097160
+ },
+ {
+  "date": "2027-10-22",
+  "dow": 5,
+  "desc": "Sukkot VII (Hoshana Raba)",
+  "render": "Sukkot VII (Hoshana Raba)",
+  "time": null,
+  "flags": 2097154
+ },
+ {
+  "date": "2027-10-22",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:28pm",
+  "time": "18:28",
+  "flags": 2097154
+ },
+ {
+  "date": "2027-10-23",
+  "dow": 6,
+  "desc": "Shmini Atzeret",
+  "render": "Shmini Atzeret",
+  "time": null,
+  "flags": 41
+ },
+ {
+  "date": "2027-10-23",
+  "dow": 6,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 7:20pm",
+  "time": "19:20",
+  "flags": 41
+ },
+ {
+  "date": "2027-10-24",
+  "dow": 0,
+  "desc": "Simchat Torah",
+  "render": "Simchat Torah",
+  "time": null,
+  "flags": 13
+ },
+ {
+  "date": "2027-10-24",
+  "dow": 0,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:20pm",
+  "time": "19:20",
+  "flags": 13
+ },
+ {
+  "date": "2027-10-29",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:22pm",
+  "time": "18:22",
+  "flags": 2
+ },
+ {
+  "date": "2027-10-30",
+  "dow": 6,
+  "desc": "Parashat Bereshit",
+  "render": "Parashat Bereshit",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-10-30",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:15pm",
+  "time": "19:15",
+  "flags": 32
+ },
+ {
+  "date": "2027-11-05",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 6:18pm",
+  "time": "18:18",
+  "flags": 2
+ },
+ {
+  "date": "2027-11-06",
+  "dow": 6,
+  "desc": "Parashat Noach",
+  "render": "Parashat Noach",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-11-06",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 7:11pm",
+  "time": "19:11",
+  "flags": 32
+ },
+ {
+  "date": "2027-11-12",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:14pm",
+  "time": "17:14",
+  "flags": 2
+ },
+ {
+  "date": "2027-11-13",
+  "dow": 6,
+  "desc": "Parashat Lech-Lecha",
+  "render": "Parashat Lech-Lecha",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-11-13",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:08pm",
+  "time": "18:08",
+  "flags": 32
+ },
+ {
+  "date": "2027-11-19",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:12pm",
+  "time": "17:12",
+  "flags": 2
+ },
+ {
+  "date": "2027-11-20",
+  "dow": 6,
+  "desc": "Parashat Vayera",
+  "render": "Parashat Vayera",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-11-20",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:06pm",
+  "time": "18:06",
+  "flags": 32
+ },
+ {
+  "date": "2027-11-26",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:10pm",
+  "time": "17:10",
+  "flags": 2
+ },
+ {
+  "date": "2027-11-27",
+  "dow": 6,
+  "desc": "Parashat Chayei Sara",
+  "render": "Parashat Chayei Sara",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-11-27",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:05pm",
+  "time": "18:05",
+  "flags": 32
+ },
+ {
+  "date": "2027-12-03",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:10pm",
+  "time": "17:10",
+  "flags": 2
+ },
+ {
+  "date": "2027-12-04",
+  "dow": 6,
+  "desc": "Parashat Toldot",
+  "render": "Parashat Toldot",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-12-04",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:06pm",
+  "time": "18:06",
+  "flags": 32
+ },
+ {
+  "date": "2027-12-10",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:11pm",
+  "time": "17:11",
+  "flags": 2
+ },
+ {
+  "date": "2027-12-11",
+  "dow": 6,
+  "desc": "Parashat Vayetzei",
+  "render": "Parashat Vayetzei",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-12-11",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:07pm",
+  "time": "18:07",
+  "flags": 32
+ },
+ {
+  "date": "2027-12-17",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:14pm",
+  "time": "17:14",
+  "flags": 2
+ },
+ {
+  "date": "2027-12-18",
+  "dow": 6,
+  "desc": "Parashat Vayishlach",
+  "render": "Parashat Vayishlach",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-12-18",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:10pm",
+  "time": "18:10",
+  "flags": 32
+ },
+ {
+  "date": "2027-12-24",
+  "dow": 5,
+  "desc": "Chanukah: 1 Candle",
+  "render": "Chanukah: 1 Candle",
+  "time": "17:17",
+  "flags": 1572928
+ },
+ {
+  "date": "2027-12-24",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:17pm",
+  "time": "17:17",
+  "flags": 2
+ },
+ {
+  "date": "2027-12-25",
+  "dow": 6,
+  "desc": "Parashat Vayeshev",
+  "render": "Parashat Vayeshev",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2027-12-25",
+  "dow": 6,
+  "desc": "Chanukah: 2 Candles",
+  "render": "Chanukah: 2 Candles",
+  "time": "18:14",
+  "flags": 524352
+ },
+ {
+  "date": "2027-12-25",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:14pm",
+  "time": "18:14",
+  "flags": 32
+ },
+ {
+  "date": "2027-12-26",
+  "dow": 0,
+  "desc": "Chanukah: 3 Candles",
+  "render": "Chanukah: 3 Candles",
+  "time": "17:54",
+  "flags": 524352
+ },
+ {
+  "date": "2027-12-27",
+  "dow": 1,
+  "desc": "Chanukah: 4 Candles",
+  "render": "Chanukah: 4 Candles",
+  "time": "17:54",
+  "flags": 524352
+ },
+ {
+  "date": "2027-12-28",
+  "dow": 2,
+  "desc": "Chanukah: 5 Candles",
+  "render": "Chanukah: 5 Candles",
+  "time": "17:55",
+  "flags": 524352
+ },
+ {
+  "date": "2027-12-29",
+  "dow": 3,
+  "desc": "Chanukah: 6 Candles",
+  "render": "Chanukah: 6 Candles",
+  "time": "17:56",
+  "flags": 524352
+ },
+ {
+  "date": "2027-12-30",
+  "dow": 4,
+  "desc": "Chag HaBanot",
+  "render": "Chag HaBanot",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2027-12-30",
+  "dow": 4,
+  "desc": "Chanukah: 7 Candles",
+  "render": "Chanukah: 7 Candles",
+  "time": "17:56",
+  "flags": 524352
+ },
+ {
+  "date": "2027-12-31",
+  "dow": 5,
+  "desc": "Chanukah: 8 Candles",
+  "render": "Chanukah: 8 Candles",
+  "time": "17:21",
+  "flags": 524352
+ },
+ {
+  "date": "2027-12-31",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:21pm",
+  "time": "17:21",
+  "flags": 2
+ },
+ {
+  "date": "2028-01-01",
+  "dow": 6,
+  "desc": "Parashat Miketz",
+  "render": "Parashat Miketz",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-01-01",
+  "dow": 6,
+  "desc": "Chanukah: 8th Day",
+  "render": "Chanukah: 8th Day",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2028-01-01",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:18pm",
+  "time": "18:18",
+  "flags": 32
+ },
+ {
+  "date": "2028-01-07",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:26pm",
+  "time": "17:26",
+  "flags": 2
+ },
+ {
+  "date": "2028-01-08",
+  "dow": 6,
+  "desc": "Parashat Vayigash",
+  "render": "Parashat Vayigash",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-01-08",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:22pm",
+  "time": "18:22",
+  "flags": 32
+ },
+ {
+  "date": "2028-01-14",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:31pm",
+  "time": "17:31",
+  "flags": 2
+ },
+ {
+  "date": "2028-01-15",
+  "dow": 6,
+  "desc": "Parashat Vayechi",
+  "render": "Parashat Vayechi",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-01-15",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:27pm",
+  "time": "18:27",
+  "flags": 32
+ },
+ {
+  "date": "2028-01-21",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:37pm",
+  "time": "17:37",
+  "flags": 2
+ },
+ {
+  "date": "2028-01-22",
+  "dow": 6,
+  "desc": "Parashat Shemot",
+  "render": "Parashat Shemot",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-01-22",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:32pm",
+  "time": "18:32",
+  "flags": 32
+ },
+ {
+  "date": "2028-01-28",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:42pm",
+  "time": "17:42",
+  "flags": 2
+ },
+ {
+  "date": "2028-01-29",
+  "dow": 6,
+  "desc": "Parashat Vaera",
+  "render": "Parashat Vaera",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-01-29",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:37pm",
+  "time": "18:37",
+  "flags": 32
+ },
+ {
+  "date": "2028-02-04",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:47pm",
+  "time": "17:47",
+  "flags": 2
+ },
+ {
+  "date": "2028-02-05",
+  "dow": 6,
+  "desc": "Parashat Bo",
+  "render": "Parashat Bo",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-02-05",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:42pm",
+  "time": "18:42",
+  "flags": 32
+ },
+ {
+  "date": "2028-02-11",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:52pm",
+  "time": "17:52",
+  "flags": 2
+ },
+ {
+  "date": "2028-02-12",
+  "dow": 6,
+  "desc": "Parashat Beshalach",
+  "render": "Parashat Beshalach",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-02-12",
+  "dow": 6,
+  "desc": "Tu BiShvat",
+  "render": "Tu BiShvat",
+  "time": null,
+  "flags": 524288
+ },
+ {
+  "date": "2028-02-12",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:47pm",
+  "time": "18:47",
+  "flags": 32
+ },
+ {
+  "date": "2028-02-18",
+  "dow": 5,
+  "desc": "Candle lighting",
+  "render": "Candle lighting: 5:57pm",
+  "time": "17:57",
+  "flags": 2
+ },
+ {
+  "date": "2028-02-19",
+  "dow": 6,
+  "desc": "Parashat Yitro",
+  "render": "Parashat Yitro",
+  "time": null,
+  "flags": 1024
+ },
+ {
+  "date": "2028-02-19",
+  "dow": 6,
+  "desc": "Havdalah",
+  "render": "Havdalah: 6:51pm",
+  "time": "18:51",
+  "flags": 32
+ }
+]
