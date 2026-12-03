@@ -11,7 +11,7 @@ Static site (HTML/CSS/JS, no build step).
 Edit `site/config.js`:
 ```js
 redpiumEmbed: `PASTE REDPIUM LINK OR EMBED CODE HERE`,
-givingFuelLink: "https://JCCAventura.givingfuel.com/challah-bake",  // already set
+givingFuelEmbed: "https://JCCAventura.givingfuel.com/challah-bake",  // already set (shows the form inside the page)
 ```
 A plain URL becomes an iframe. A full embed snippet (`<script>`/`<iframe>`) also works.
 While the value is empty, the page shows a "coming soon" card.

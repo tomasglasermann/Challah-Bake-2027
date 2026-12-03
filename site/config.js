@@ -11,8 +11,8 @@ window.CB_CONFIG = {
   // GivingFuel donation page. Opens in a new tab from the "Sponsor" and "Donate now" buttons.
   givingFuelLink: "https://JCCAventura.givingfuel.com/challah-bake",
 
-  // Optional: a GivingFuel embedded form (iframe/script). If set, it shows inside the page instead of the donate card.
-  givingFuelEmbed: ``,
+  // GivingFuel form shown inside the page (URL or embed snippet). Leave empty to show a "Donate now" button card instead.
+  givingFuelEmbed: "https://JCCAventura.givingfuel.com/challah-bake",
 
   // Event start (Miami time). Used by the countdown.
   eventStart: "2027-02-18T18:00:00-05:00",

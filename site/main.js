@@ -81,7 +81,7 @@
       <h3>${esc(t.name)}</h3>
       <p class="price">${money(t.price)}</p>
       ${t.sold ? '<span class="stamp">Sold</span><span class="btn btn-ghost" aria-disabled="true">Sold out</span>'
-               : `<a class="btn btn-ghost" href="${esc(cfg.givingFuelLink || '#give')}"${cfg.givingFuelLink ? ' target="_blank" rel="noopener"' : ''} aria-label="Sponsor ${esc(t.name)}, ${money(t.price)}">Sponsor</a>`}
+               : `<a class="btn btn-ghost" href="${(cfg.givingFuelEmbed || '').trim() || !cfg.givingFuelLink ? '#give' : esc(cfg.givingFuelLink)}"${!(cfg.givingFuelEmbed || '').trim() && cfg.givingFuelLink ? ' target="_blank" rel="noopener"' : ''} aria-label="Sponsor ${esc(t.name)}, ${money(t.price)}">Sponsor</a>`}
     </article>`).join('');
   watch($('#tiers'));
 
@@ -112,6 +112,12 @@
 
   /* GivingFuel donation link: turn the "coming soon" card into a donate card */
   const gSlot = $('#givingSlot');
+  if (gSlot && cfg.givingFuelLink && (cfg.givingFuelEmbed || '').trim()) {
+    const fb = document.createElement('p');
+    fb.className = 'embed-fallback';
+    fb.innerHTML = `Form not loading? <a href="${esc(cfg.givingFuelLink)}" target="_blank" rel="noopener">Open the secure donation form</a>`;
+    gSlot.after(fb);
+  }
   if (gSlot && cfg.givingFuelLink && !(cfg.givingFuelEmbed || '').trim()) {
     gSlot.innerHTML = `<div class="soon donate">
       <span class="soon-ico" aria-hidden="true"></span>
