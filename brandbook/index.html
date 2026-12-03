@@ -1,7 +1,7 @@
-<title>Golden Threads Brand Book</title>
+<title>Challah Bake 2027 Brand Book</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Marhey:wght@500;700&family=El+Messiri:wght@600&family=Lalezar&family=Reem+Kufi:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a festive, hospitable Sephardic-Moroccan evening, kept elegant
    IDEA a printed brand book bound in burgundy velvet with gold-thread embroidery (the berberisca keswa)
@@ -39,7 +39,9 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .cover{background:var(--vel);color:var(--sand);position:relative;overflow:hidden;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
 .cover .in{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);align-items:center}
 @media(min-width:860px){.cover .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(82svh,760px)}}
-.cover h1{font-size:clamp(52px,8vw,104px);color:var(--gold2);line-height:.98}
+.cover h1{font:400 clamp(64px,10vw,132px)/.9 Rakkas,"Reem Kufi",serif;color:var(--gold2)}
+.cover .pre{font:500 clamp(17px,1.8vw,21px) "Reem Kufi",sans-serif;margin-bottom:8px}
+.cover .theme{font:500 clamp(22px,2.6vw,30px) "Reem Kufi",sans-serif;margin-top:14px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
 .cover .sub{font:500 clamp(18px,2vw,22px) "Reem Kufi",sans-serif;margin:18px 0 6px}
 .cover .heb{font-size:30px;color:var(--gold);text-align:left}
 .cover .meta{margin-top:26px;font-size:15px;opacity:.85}
@@ -55,8 +57,15 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .st-sand{background:var(--sand);border:1px solid var(--sand2);--mbg:var(--sand);--mfield:var(--sand2);color:var(--vel)}
 .st-zel{background:var(--zel);--mbg:var(--zel);--mfield:#1d5263;color:var(--gold2)}
 .st-date{background:var(--date);--mbg:var(--date);--mfield:#3a1b20;color:var(--gold2)}
-.wm{font:600 clamp(26px,3.4vw,40px)/1 "Reem Kufi",sans-serif;letter-spacing:-.01em}
-.wm small{display:block;font:500 .42em "Reem Kufi",sans-serif;opacity:.9;margin-top:8px;letter-spacing:.02em}
+.cb{font-family:Rakkas,"Reem Kufi",serif;font-weight:400;letter-spacing:0}
+.wm{font:400 clamp(34px,4.4vw,52px)/.95 Rakkas,"Reem Kufi",serif}
+.wm .pre{display:block;font:500 .3em/1.2 "Reem Kufi",sans-serif;opacity:.9;margin-bottom:6px}
+.wm small{display:block;font:500 .36em/1.2 "Reem Kufi",sans-serif;color:var(--sand);margin-top:10px}
+.wm small i{font-style:normal;color:var(--gold)}
+.fontcmp{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.fontcmp div{background:var(--vel);color:var(--gold2);border-radius:6px;padding:20px 18px 14px}
+.fontcmp b{display:block;font-size:44px;line-height:1;font-weight:400;margin-bottom:10px}
+.fontcmp span{font:13px Roboto,sans-serif;color:var(--sand)}
 .v{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
 .h{display:flex;align-items:center;gap:16px}
 .cap{font-size:14px;margin-top:10px}
@@ -103,7 +112,9 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .art .lk img{height:7.4cqw;width:auto}
 .art .lk span{border-left:.35cqw solid var(--sand);padding-left:2.4cqw}
 .art .t1{font:500 3.7cqw/1.3 "Reem Kufi",sans-serif;margin-top:4cqw}
-.art .t2{font:600 11cqw/1 "Reem Kufi",sans-serif;color:var(--gold2);margin-top:1cqw}
+.art .t2{font:400 15cqw/.92 Rakkas,"Reem Kufi",serif;color:var(--gold2);margin-top:1cqw}
+.art .th{font:500 4.6cqw/1.2 "Reem Kufi",sans-serif;color:var(--sand);margin-top:2cqw;display:flex;align-items:center;gap:2cqw}
+.art .th::before,.art .th::after{content:"";width:6cqw;height:.3cqw;background:var(--gold)}
 .art .t3{font:400 4.4cqw/1.3 Roboto,sans-serif;margin-top:2cqw}
 .art .strip{background:var(--sand);color:var(--vel);width:calc(100% + 12cqw);margin-top:auto;padding:3cqw 6cqw;font:400 3.5cqw/1.45 Roboto,sans-serif}
 .art .strip b{font-weight:700}
@@ -134,13 +145,14 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
   <div class="in">
     <div>
       <div class="lockup-top"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
-      <h1>Golden Threads</h1>
-      <div class="heb he">חוטי זהב</div>
-      <p class="sub">Brand book · 9th Annual Hebraica Challah Bake 2027</p>
+      <div class="pre">9th Annual Hebraica</div>
+      <h1>Challah Bake</h1>
+      <div class="theme">Golden Threads <span class="he" style="color:var(--gold)">חוטי זהב</span></div>
+      <p class="sub">Brand book 2027 · Thursday, February 18, 2027 · 6:00 pm</p>
       <p class="lead" style="opacity:.9">Una noche inspirada en la berberisca y la hospitalidad judeo‑marroquí: terciopelo, hilo de oro, azulejos y una sola masa que nos une.</p>
-      <p class="meta">Versión 1.0 · diciembre 2026 · Propuesta para aprobación del equipo de Marketing</p>
+      <p class="meta">Versión 1.1 · diciembre 2026 · Propuesta para aprobación del equipo de Marketing</p>
     </div>
-    <div class="coverart" aria-label="Golden Threads event mark over a zellige arch">
+    <div class="coverart" aria-label="Challah Bake event mark over a zellige arch">
       <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" style="color:var(--gold2)">
         <defs><clipPath id="cv"><path d="M60 500V230A140 140 0 1 1 340 230V500Z"/></clipPath></defs>
         <g clip-path="url(#cv)"><rect width="400" height="500" fill="url(#zelv)"/></g>
@@ -167,7 +179,7 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
     </div>
     <div class="g3" style="grid-template-columns:minmax(0,1fr);align-content:start">
       <div class="card"><h3>Pilares</h3><p style="margin:0"><b>Herencia</b>: la berberisca, el bordado, las recetas de las abuelas.<br><b>Hospitalidad</b>: la mesa marroquí, siempre hay lugar para uno más.<br><b>Unión</b>: cientos de manos, una sola masa.<br><b>Propósito</b>: cada jalá apoya a una causa de la comunidad.</p></div>
-      <div class="card"><h3>Nombre y alternativas</h3><p style="margin:0"><b>Golden Threads</b> · <span class="he">חוטי זהב</span> · Hilos de Oro (recomendado)<br>Alternativas: <i>A Thousand and One Braids</i> · <i>Under One Lantern</i> · <i>From Fez to Miami</i></p></div>
+      <div class="card"><h3>Jerarquía del nombre</h3><p style="margin:0">1. <b>Challah Bake</b>: siempre lo principal<br>2. Tema 2027: <b>Golden Threads</b> · <span class="he">חוטי זהב</span> (recomendado), debajo y más chico<br>3. 9th Annual Hebraica: arriba, pequeño<br>Temas alternativos: <i>A Thousand and One Braids</i> · <i>Under One Lantern</i> · <i>From Fez to Miami</i></p></div>
     </div>
   </div>
 </section>
@@ -178,8 +190,8 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
     <h2>Un arco de herradura trenzado con tres hilos</h2>
     <p class="lead">El arco es la puerta de la casa marroquí y el marco de cada ventana en Fez. Sus tres hebras son la trenza de la jalá. Adentro, la estrella de seis puntas conecta con el símbolo de MARJCC.</p>
     <div class="g3" style="margin-top:28px">
-      <div><div class="stage st-vel"><div class="v"><svg class="mk" width="110" height="138"><use href="#mark"/></svg><div class="wm">Golden Threads<small>Hebraica Challah Bake 2027</small></div></div></div><div class="cap">Principal vertical · uso preferido</div></div>
-      <div><div class="stage st-vel"><div class="h"><svg class="mk" width="72" height="90"><use href="#mark"/></svg><div class="wm" style="text-align:left">Golden<br>Threads</div></div></div><div class="cap">Horizontal · web, banners, firmas</div></div>
+      <div><div class="stage st-vel"><div class="v"><svg class="mk" width="110" height="138"><use href="#mark"/></svg><div class="wm"><span class="pre">9th Annual Hebraica</span>Challah Bake<small><i>~</i> Golden Threads <i>~</i></small></div></div></div><div class="cap">Principal vertical · uso preferido</div></div>
+      <div><div class="stage st-vel"><div class="h"><svg class="mk" width="72" height="90"><use href="#mark"/></svg><div class="wm" style="text-align:left">Challah<br>Bake<small>Golden Threads 2027</small></div></div></div><div class="cap">Horizontal · web, banners, firmas</div></div>
       <div><div class="stage st-vel"><svg class="mk" width="120" height="150"><use href="#mark"/></svg></div><div class="cap">Isotipo solo · avatar, sellos, stickers</div></div>
     </div>
     <h3 style="margin-top:40px">Sobre cada fondo</h3>
@@ -218,15 +230,15 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
         <li><b>Arriba</b>: firma <b>MARJCC | HEBRAICA</b>. Logo MARJCC a todo color solo sobre blanco o arena; sobre terciopelo, zellige o foto, la versión blanca.</li>
         <li>Espacio libre del logo MARJCC: la mitad de la altura del isotipo, en los cuatro lados.</li>
         <li><b>Nunca</b> sobre el patrón zellige ni sobre una foto cargada: siempre sobre un campo liso.</li>
-        <li><b>Centro</b>: Golden Threads, protagonista.</li>
+        <li><b>Centro</b>: <b>Challah Bake</b>, protagonista, con el tema Golden Threads debajo.</li>
         <li><b>Abajo</b>: causa beneficiaria y sponsors, en una franja arena o en blanco, todos a la misma altura óptica.</li>
       </ol>
-      <p class="small">El brandbook de MARJCC no usa patrones ni ilustración. Como sub‑marca de evento, Golden Threads sí los usa, pero siempre separados del logo MARJCC por un campo liso.</p>
+      <p class="small">El brandbook de MARJCC no usa patrones ni ilustración. Como sub‑marca de evento, el Challah Bake sí los usa, pero siempre separados del logo MARJCC por un campo liso.</p>
     </div>
     <div class="g3" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start">
       <div><div class="stage" style="background:var(--vel);min-height:150px"><div class="lockup-top" style="margin:0;color:var(--sand)"><img src="assets/marjcc-logo-white.png" alt="MARJCC" style="height:34px"><span style="font-size:20px">HEBRAICA</span></div></div><div class="cap">Sobre fondo oscuro: blanco</div></div>
       <div><div class="stage" style="background:#fff;border:1px solid var(--sand2);min-height:150px"><div class="lockup-top" style="margin:0;color:var(--zel)"><img src="assets/marjcc-logo-color.png" alt="MARJCC" style="height:34px"><span style="font-size:20px;color:#26677E">HEBRAICA</span></div></div><div class="cap">Sobre blanco: a todo color</div></div>
-      <div style="grid-column:1/-1"><div class="stage st-vel" style="flex-direction:column;gap:18px;min-height:0"><div class="lockup-top" style="margin:0"><img src="assets/marjcc-logo-white.png" alt="MARJCC" style="height:30px"><span style="font-size:18px">HEBRAICA</span></div><svg width="70" height="88"><use href="#mark"/></svg><div class="wm" style="font-size:26px">Golden Threads</div><div style="background:var(--sand);color:var(--vel);border-radius:4px;padding:10px 16px;font-size:13px;width:100%;text-align:center">Causa beneficiaria · sponsors</div></div><div class="cap">Jerarquía vertical de cualquier pieza</div></div>
+      <div style="grid-column:1/-1"><div class="stage st-vel" style="flex-direction:column;gap:18px;min-height:0"><div class="lockup-top" style="margin:0"><img src="assets/marjcc-logo-white.png" alt="MARJCC" style="height:30px"><span style="font-size:18px">HEBRAICA</span></div><svg width="70" height="88"><use href="#mark"/></svg><div class="wm" style="font-size:36px">Challah Bake<small>Golden Threads</small></div><div style="background:var(--sand);color:var(--vel);border-radius:4px;padding:10px 16px;font-size:13px;width:100%;text-align:center">Causa beneficiaria · sponsors</div></div><div class="cap">Jerarquía vertical de cualquier pieza</div></div>
     </div>
   </div>
 </section>
@@ -254,18 +266,20 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
 <section class="band" id="tipo">
   <div class="in">
     <div class="num">05 · Tipografía</div>
-    <h2>Geometría kúfica, lectura clara</h2>
-    <div class="spec"><div class="lbl"><b>Reem Kufi</b>Títulos · 500 y 600<br>Google Fonts, gratis</div><div style="font:600 clamp(34px,5vw,60px)/1.05 'Reem Kufi',sans-serif;color:var(--vel)">Golden Threads<br><span style="font-weight:500;font-size:.55em;color:var(--hen)">Aa Bb Cc 0123456789 · Hilos de oro</span></div></div>
+    <h2>Challah Bake con letra de fiesta marroquí</h2>
+    <div class="spec"><div class="lbl"><b>Rakkas</b>Display del evento: solo para "Challah Bake" y números grandes<br>Google Fonts, gratis</div><div class="cb" style="font-size:clamp(52px,8vw,96px);line-height:.95;color:var(--vel)">Challah Bake<br><span style="font-size:.45em;color:var(--hen)">Aa Bb Cc 2027 · February 18</span></div></div>
+    <div class="spec"><div class="lbl"><b>Reem Kufi</b>Tema, títulos y subtítulos · 500 y 600<br>Google Fonts, gratis</div><div style="font:600 clamp(30px,4vw,48px)/1.05 'Reem Kufi',sans-serif;color:var(--vel)">Golden Threads<br><span style="font-weight:500;font-size:.55em;color:var(--hen)">Aa Bb Cc 0123456789 · Hilos de oro</span></div></div>
     <div class="spec"><div class="lbl"><b>Roboto</b>Texto · 300, 400, 700<br>Tipografía de MARJCC</div><div><p style="font-size:18px;font-weight:300;margin-bottom:6px">Join hundreds of hands on Scheck Family Plaza to braid challah, share mint tea and celebrate the Moroccan‑Jewish tradition of the berberisca.</p><p style="margin:0"><b>Thursday · 6:00 pm</b> · Únete a cientos de manos para trenzar jalá y celebrar la herencia judeo‑marroquí.</p></div></div>
     <div class="spec"><div class="lbl"><b>Frank Ruhl Libre</b>Hebreo · 500, 700</div><div class="he" style="font-size:clamp(30px,4vw,44px);color:var(--vel);text-align:right">חוטי זהב · חלה · שבת שלום</div></div>
     <div class="spec"><div class="lbl"><b>Escala</b>Piezas digitales</div><div class="scale">
-      <div><em>Display 64–96</em><span style="font:600 44px/1 'Reem Kufi'">Golden Threads</span></div>
+      <div><em>Display 64–120</em><span class="cb" style="font-size:52px;line-height:1">Challah Bake</span></div>
+      <div><em>Tema 24–32</em><span style="font:500 28px/1.1 'Reem Kufi'">Golden Threads</span></div>
       <div><em>Título 32–40</em><span style="font:600 30px/1.1 'Reem Kufi'">An evening of gold</span></div>
       <div><em>Subtítulo 20–22</em><span style="font:500 21px 'Reem Kufi'">9th Annual Hebraica Challah Bake</span></div>
       <div><em>Texto 16–18</em><span style="font:300 17px Roboto">$45 per person · tables of 8 available</span></div>
       <div><em>Detalle 13–14</em><span style="font:400 14px Roboto">Scheck Family Plaza · 18900 NE 25th Ave, Miami, FL 33180</span></div>
     </div></div>
-    <p class="small">El script tipo "Braided Together" de 2026 se retira: este año el carácter lo dan Reem Kufi y los ornamentos.</p>
+    <h3 style="margin-top:26px">Otras opciones para "Challah Bake"</h3><p class="small">Todas tienen aire de caligrafía marroquí y son gratis. Rakkas es la recomendada: la más festiva y legible de lejos.</p><div class="fontcmp"><div><b style="font-family:Rakkas">Challah Bake</b><span>Rakkas · recomendada</span></div><div><b style="font-family:Marhey;font-weight:700;font-size:38px">Challah Bake</b><span>Marhey · más redonda, juvenil</span></div><div><b style="font-family:'El Messiri';font-weight:600;font-size:40px">Challah Bake</b><span>El Messiri · elegante, más sobria</span></div><div><b style="font-family:Lalezar">Challah Bake</b><span>Lalezar · pesada, para cartelería</span></div></div>
   </div>
 </section>
 
@@ -316,7 +330,7 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
       <div class="num">09 · Voz</div>
       <h2>Cálida como una mesa marroquí</h2>
       <p>La voz de MARJCC (cálida, cercana, para la abuela, el adolescente y la mamá del camp) con un toque de fiesta. Bilingüe inglés–español sin traducir todo, con palabras en hebreo cuando suman.</p>
-      <p class="quote">Golden Threads. Braiding our stories into one table.</p>
+      <p class="quote">Challah Bake 2027: Golden Threads. Braiding our stories into one table.</p>
       <p class="quote">Hilos de oro: tradiciones que se trenzan.</p>
       <p class="quote">From Fez to Miami, one dough.</p>
     </div>
@@ -332,7 +346,7 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
   <div class="in">
     <div class="num">10 · Aplicaciones</div>
     <h2>Cómo se ve todo junto</h2>
-    <p class="lead">Primeras pruebas de flyer, post y story. Fecha y causa beneficiaria pendientes de confirmar.</p>
+    <p class="lead">Primeras pruebas de flyer, post y story. Causa beneficiaria pendiente de confirmar.</p>
     <div class="apps" style="margin-top:24px">
       <div><div class="art fly" id="flyer"></div><div class="cap">Flyer carta 8.5 × 11 in</div></div>
       <div><div class="art post" id="post"></div><div class="cap">Post Instagram 4:5</div></div>
@@ -353,7 +367,7 @@ footer{background:var(--date);color:var(--sand);font-size:14px}
   </div>
 </section>
 
-<footer class="band"><div class="in">Golden Threads · 9th Annual Hebraica Challah Bake 2027 · Michael‑Ann Russell JCC · Brand book v1.0, propuesta. Los logos de MARJCC se usan según el brandbook oficial.</div></footer>
+<footer class="band"><div class="in">9th Annual Hebraica Challah Bake 2027 · Golden Threads · Michael‑Ann Russell JCC · Brand book v1.1, propuesta. Los logos de MARJCC se usan según el brandbook oficial.</div></footer>
 
 <script>
 {
@@ -414,12 +428,12 @@ document.getElementById('icons').innerHTML=I.map(([n,p])=>`<div><svg viewBox="0 
 const zel='<svg class="z" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><defs><clipPath id="CID"><path d="M14 100V44A36 36 0 1 1 86 44V100Z"/></clipPath></defs><g clip-path="url(#CID)"><rect width="313" height="313" fill="url(#zelv)" transform="scale(.32)"/></g><path d="M14 100V44A36 36 0 1 1 86 44V100" fill="none" stroke="#C99A3B" stroke-width=".4"/><path d="M19 100V44A31 31 0 1 1 81 44V100Z" fill="#5E1427" stroke="#C99A3B" stroke-width=".3"/></svg>';
 const icoRow=I.slice(0,4).map(([n,p])=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:8cqw;height:8cqw">${p}</svg>`).join('');
 const lk='<div class="lk"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>';
-document.getElementById('flyer').innerHTML=zel.replace(/CID/g,'c1')+`<div class="c">${lk}<div class="t1">9th Annual Hebraica Challah Bake<br>The biggest one in South Florida</div><svg style="width:22cqw;height:27.5cqw;margin-top:4cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2">Golden Threads</div><div class="he" style="font-size:5cqw;color:var(--gold)">חוטי זהב</div><div style="display:flex;gap:3cqw;color:var(--sand);margin-top:3cqw">${icoRow}</div><div class="t3">Thursday · February 2027 · 6:00 pm</div><div class="strip"><b>marjcc.org/challahbake</b><br>$45 per person | $320 per table of 8<br><b>Scheck Family Plaza</b> · 18900 NE 25th Ave, Miami, FL 33180</div><div class="foot">This year's Challah Bake proudly supports a community cause</div></div>`;
-document.getElementById('post').innerHTML=zel.replace(/CID/g,'c2')+`<div class="c" style="justify-content:center">${lk}<svg style="width:26cqw;height:32cqw;margin-top:6cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2" style="font-size:13cqw">Golden Threads</div><div class="t1" style="margin-top:2cqw;font-size:4.4cqw">From Fez to Miami, one dough.</div><div style="margin-top:6cqw;background:var(--hen);color:#fff;font:700 4.4cqw Roboto;padding:2.4cqw 6cqw;border-radius:10cqw">Save the date</div></div>`;
-document.getElementById('story').innerHTML=zel.replace(/CID/g,'c3')+`<div class="c" style="padding:8cqw">${lk.replace('class="lk"','class="lk" style="font-size:6cqw"')}<svg style="width:40cqw;height:50cqw;margin-top:22cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2" style="font-size:16cqw">Golden<br>Threads</div><div class="t1" style="font-size:6cqw">Hebraica Challah Bake 2027</div><div style="margin-top:auto;background:var(--sand);color:var(--vel);font:700 6cqw Roboto;padding:4cqw;border-radius:2cqw;width:100%">Get tickets</div></div>`;
+document.getElementById('flyer').innerHTML=zel.replace(/CID/g,'c1')+`<div class="c">${lk}<div class="t1">9th Annual Hebraica · The biggest one in South Florida</div><svg style="width:18cqw;height:22.5cqw;margin-top:3cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2">Challah Bake</div><div class="th">Golden Threads <span class="he" style="color:var(--gold)">חוטי זהב</span></div><div style="display:flex;gap:3cqw;color:var(--sand);margin-top:3cqw">${icoRow}</div><div class="t3">Thursday, February 18, 2027 · 6:00 pm</div><div class="strip"><b>marjcc.org/challahbake</b><br>$45 per person | $320 per table of 8<br><b>Scheck Family Plaza</b> · 18900 NE 25th Ave, Miami, FL 33180</div><div class="foot">This year's Challah Bake proudly supports a community cause</div></div>`;
+document.getElementById('post').innerHTML=zel.replace(/CID/g,'c2')+`<div class="c" style="justify-content:center">${lk}<svg style="width:26cqw;height:32cqw;margin-top:6cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2" style="font-size:17cqw">Challah Bake</div><div class="th" style="font-size:5cqw">Golden Threads</div><div class="t1" style="margin-top:3cqw;font-size:4.4cqw">Thursday, February 18, 2027</div><div style="margin-top:6cqw;background:var(--hen);color:#fff;font:700 4.4cqw Roboto;padding:2.4cqw 6cqw;border-radius:10cqw">Save the date</div></div>`;
+document.getElementById('story').innerHTML=zel.replace(/CID/g,'c3')+`<div class="c" style="padding:8cqw">${lk.replace('class="lk"','class="lk" style="font-size:6cqw"')}<svg style="width:40cqw;height:50cqw;margin-top:22cqw;color:var(--gold2)"><use href="#mark"/></svg><div class="t2" style="font-size:21cqw">Challah<br>Bake</div><div class="th" style="font-size:6.4cqw">Golden Threads</div><div class="t1" style="font-size:6cqw">February 18, 2027</div><div style="margin-top:auto;background:var(--sand);color:var(--vel);font:700 6cqw Roboto;padding:4cqw;border-radius:2cqw;width:100%">Get tickets</div></div>`;
 
 /* ---- to confirm ---- */
-const T=[['Nombre del tema','Golden Threads · חוטי זהב · Hilos de Oro',0],['Edición','9th Annual (2026 fue la 8ª)',1],['Fecha','Jueves de febrero 2027, 6:00 pm',0],['Lugar','Scheck Family Plaza, 18900 NE 25th Ave, Miami, FL 33180',0],['Precios','$45 persona · $320 mesa de 8 (precios 2026)',0],['Causa beneficiaria','2026: Hatzalah South Florida',0],["URL","marjcc.org/challahbake",0],['Sponsors y logos','Pendiente de lista',0],['Archivos vectoriales del logo','Se entregan tras aprobar este brand book',0]];
+const T=[['Nombre del evento','Hebraica Challah Bake (principal)',1],['Tema 2027 (subtítulo)','Golden Threads · חוטי זהב · alternativas en Concepto',0],['Edición','9th Annual',1],['Fecha','Jueves 18 de febrero de 2027, 6:00 pm',1],['Lugar','Scheck Family Plaza, 18900 NE 25th Ave, Miami, FL 33180',1],['Precios','$45 persona · $320 mesa de 8',1],['Causa beneficiaria','Por definir · en piezas: "a community cause"',0],["URL","marjcc.org/challahbake",0],['Sponsors y logos','Pendiente de lista',0],['Archivos vectoriales del logo','Se entregan tras aprobar este brand book',0]];
 document.getElementById('tbc').innerHTML=T.map(([a,b,ok])=>`<tr><td>${a}</td><td>${b}</td><td><span class="pill ${ok?'ok':'pend'}">${ok?'Confirmado':'Por confirmar'}</span></td></tr>`).join('');
 }
 </script>
