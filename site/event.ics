@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MARJCC Hebraica//Challah Bake 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:challah-bake-2027@marjcc.org
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/New_York:20270218T180000
+DTEND;TZID=America/New_York:20270218T210000
+SUMMARY:9th Annual Hebraica Challah Bake · Golden Threads
+LOCATION:Scheck Family Plaza\, 18900 NE 25th Ave\, Miami\, FL 33180
+DESCRIPTION:The biggest Challah Bake in South Florida. Tickets and info: https://marjcc.org/challahbake
+URL:https://marjcc.org/challahbake
+END:VEVENT
+END:VCALENDAR

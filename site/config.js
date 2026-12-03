@@ -1,0 +1,16 @@
+/*
+  Challah Bake 2027 · site settings
+  ---------------------------------
+  Paste the embed code (or just the URL) you get from each platform between the backticks.
+  Leave a value empty and the page shows its "coming soon" state.
+*/
+window.CB_CONFIG = {
+  // Redpium registration / tickets. Example: `https://...` or `<iframe src="..."></iframe>`
+  redpiumEmbed: ``,
+
+  // GivingFuel sponsorship / donations form. URL or full embed snippet.
+  givingFuelEmbed: ``,
+
+  // Event start (Miami time). Used by the countdown.
+  eventStart: "2027-02-18T18:00:00-05:00",
+};
