@@ -30,7 +30,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:Robot
 .cols{position:absolute;left:.25in;right:.25in;top:1.47in;display:grid;grid-template-columns:1fr 1fr;gap:.1in}
 table{width:100%;border-collapse:collapse;table-layout:fixed}
 th{font:700 4.1pt/1 "Reem Kufi";letter-spacing:.04em;text-transform:uppercase;color:var(--vel);padding:0 0 2.6pt;border-bottom:.8pt solid var(--gold);text-align:left}
-td{height:8.62pt;font:400 6.15pt/1 "Roboto Condensed";white-space:nowrap;overflow:hidden;padding:0;border-bottom:.3pt solid rgba(201,154,59,.28)}
+td{height:7.8pt;font:400 6.15pt/1 "Roboto Condensed";white-space:nowrap;overflow:hidden;padding:0;border-bottom:.3pt solid rgba(201,154,59,.28)}
 .d{width:19%}.n{width:45%}.c{width:18%;text-align:right}.h{width:18%;text-align:right;padding-right:1pt}
 th.c,th.h{text-align:right;letter-spacing:0;font-size:3.9pt}th.c{padding-right:2.5pt}
 td.d{font-weight:700;color:var(--vel)}
@@ -46,15 +46,15 @@ tr.hol td.d{color:var(--henna)}
 .dow{display:inline-block;font:700 4.4pt/1 "Reem Kufi";letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--henna);border-radius:2pt;padding:1pt 1.6pt .8pt;margin-right:2pt;vertical-align:.4pt}
 .note{display:inline-block;margin-left:2pt;font:700 4.6pt/1 "Reem Kufi";color:var(--zel);vertical-align:.4pt}
 /* notes + footer */
-.notes{position:absolute;left:.25in;right:.25in;bottom:.585in;font:400 4.6pt/1.4 Roboto;color:#6b4a3e;text-align:center}
+.notes{position:absolute;left:.25in;right:.25in;bottom:.94in;font:400 4.6pt/1.4 Roboto;color:#6b4a3e;text-align:center}
 .notes b{color:var(--vel)}
 .notes sup{color:var(--henna);font-weight:700}
-.foot{position:absolute;left:0;right:0;bottom:0;height:.52in;background:linear-gradient(180deg,var(--vel),var(--vel3));display:flex;align-items:center;justify-content:space-between;padding:0 .3in .07in}
+.foot{position:absolute;left:0;right:0;bottom:0;height:.88in;background:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:.09in .32in .25in}
 .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:.035in;background:linear-gradient(90deg,#8e6220,var(--gold3) 30%,var(--hi) 50%,var(--gold3) 70%,#8e6220)}
-.brand{display:flex;align-items:center;gap:5pt;color:var(--sand)}.brand img{height:.19in;display:block}.brand span{font:700 8pt/1 Roboto;border-left:.8pt solid currentColor;padding-left:5pt}
-.foot .r{text-align:right;font:500 5.2pt/1.25 "Reem Kufi";color:var(--sand)}
-.foot .r b{display:block;font:400 9pt/1 Rakkas;color:var(--gold3);font-weight:400}
-.foot .r span{color:var(--gold2)}
+.brand{display:flex;align-items:center;gap:5pt;color:var(--vel);justify-self:start}.brand img{height:.24in;display:block}.brand span{font:700 8pt/1 Roboto;border-left:.8pt solid currentColor;padding-left:5pt}
+.foot .r{text-align:center;font:500 5.4pt/1.3 "Reem Kufi";color:var(--vel)}
+.foot .r b{display:block;font:400 10pt/1 Rakkas;color:var(--vel);font-weight:400;margin-bottom:1pt}
+.foot .r span{color:#8e6220}.spon{justify-self:end;display:flex;flex-direction:column;align-items:center;gap:2pt}.spon small{font:600 4.2pt/1 "Reem Kufi";letter-spacing:.14em;text-transform:uppercase;color:#8e6220}.spon img{height:.43in;display:block}
 .shab{font:500 6pt/1 "Frank Ruhl Libre";color:var(--gold2)}
 </style></head><body>
 <header class="head">
@@ -72,7 +72,8 @@ tr.hol td.d{color:var(--henna)}
 <p class="notes"><b>Candles</b> 18 min before sunset on Friday · <b>Havdalah</b> at nightfall on Saturday · Times for Aventura, FL.<br>
 Highlighted rows are holidays · <sup>*</sup> Light from an existing flame, not before this time · Chanukah: 1st candle before Shabbat candles.</p>
 <footer class="foot">
-  <p class="brand"><img src="../../site/assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></p>
+  <p class="brand"><img src="assets/marjcc-logo-color.png" alt="MARJCC"><span>HEBRAICA</span></p>
   <p class="r"><b>Shabbat Shalom!</b><span>marjcc.org/challahbake</span></p>
+  <div class="spon"><small>Sponsored by</small><img src="assets/vicenza-miami-logo.png" alt="Vicenza Miami Deluxe"></div>
 </footer>
 </body></html>
