@@ -169,6 +169,7 @@ p{margin:0}
 .soon-ico{display:block;width:54px;height:54px;margin:0 auto 10px;background:url(/assets/lantern.svg) center/contain no-repeat;animation:sway 5s ease-in-out infinite;transform-origin:50% 0}
 .soon h3{font:400 30px/1.1 Rakkas,serif;color:var(--vel);margin-bottom:6px}
 .soon p{max-width:44ch;margin:0 auto 16px;color:var(--ink)}
+.register .embed-fallback{color:#6b4a3e}.register .embed-fallback a{color:var(--vel);font-weight:500}
 .sponsor .soon{background:rgba(34,6,13,.6);border-color:rgba(201,154,59,.6)}
 .sponsor .soon h3{color:var(--gold3)}.sponsor .soon p{color:var(--sand)}
 
