@@ -162,6 +162,8 @@ p{margin:0}
 .embed iframe{display:block;width:100%;height:1150px;border:0;background:#FFF8EA}
 .sponsor .embed:has(iframe),.register .embed:has(iframe){box-shadow:0 0 0 1.5px var(--gold),0 0 0 6px var(--vel3),0 0 0 7px rgba(201,154,59,.5),0 24px 60px -20px rgba(201,154,59,.35)}
 @media(min-width:900px){.embed iframe{height:1000px}}
+/* phones: ticket form fills the screen below the header, so it scrolls like a full-page checkout */
+@media(max-width:759px){.register .embed:has(iframe){scroll-margin-top:84px}.register .embed iframe{height:calc(100svh - 96px);min-height:560px}}
 .embed-fallback{grid-column:1/-1;text-align:center;font-size:14px;color:var(--sand);margin:10px 0 0}
 .embed-fallback a{color:var(--gold2)}
 @media(min-width:900px){.embed-fallback{grid-column:1;grid-row:2}}

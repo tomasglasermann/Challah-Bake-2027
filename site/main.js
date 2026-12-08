@@ -11,7 +11,10 @@
   const onScroll = () => {
     const y = scrollY;
     nav.classList.toggle('solid', y > 30);
-    mbar.classList.toggle('show', y > hero.offsetHeight * 0.7);
+    const t = document.getElementById('ticketsSlot');
+    const r = t && t.querySelector('iframe') ? t.getBoundingClientRect() : null;
+    const overTickets = r && r.top < innerHeight - 80 && r.bottom > 80;
+    mbar.classList.toggle('show', y > hero.offsetHeight * 0.7 && !overTickets);
   };
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -112,24 +115,11 @@
     });
     slot.appendChild(tpl.content);
   };
-  // On phones the TicketSpice seat picker is too cramped inside an iframe: show a card that opens it full screen.
-  const phone = window.matchMedia('(max-width: 759px)').matches;
-  const ticketsAsCard = phone && cfg.ticketsLink && (cfg.ticketsEmbed || '').trim();
-  $$('[data-embed]').forEach((slot) => {
-    if (ticketsAsCard && slot.id === 'ticketsSlot') return;
-    mountEmbed(slot, cfg[slot.dataset.embed]);
-  });
+  $$('[data-embed]').forEach((slot) => mountEmbed(slot, cfg[slot.dataset.embed]));
 
   /* TicketSpice: fallback link under the ticket form */
   const tSlot = $('#ticketsSlot');
-  if (tSlot && ticketsAsCard) {
-    tSlot.innerHTML = `<div class="soon donate tix">
-      <span class="soon-ico" aria-hidden="true"></span>
-      <h3>Tickets are on sale</h3>
-      <p>Pick your seats and check out in a few taps. Secure checkout by TicketSpice.</p>
-      <a class="btn btn-gold" href="${esc(cfg.ticketsLink)}" target="_blank" rel="noopener">Get tickets</a>
-    </div>`;
-  } else if (tSlot && cfg.ticketsLink && (cfg.ticketsEmbed || '').trim()) {
+  if (tSlot && cfg.ticketsLink && (cfg.ticketsEmbed || '').trim()) {
     const fb = document.createElement('p');
     fb.className = 'embed-fallback';
     fb.innerHTML = `Form not loading? <a href="${esc(cfg.ticketsLink)}" target="_blank" rel="noopener">Open the secure ticket page</a>`;
