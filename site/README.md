@@ -10,7 +10,7 @@ Static site (HTML/CSS/JS, no build step).
 ## Add the ticket and donation embeds
 Edit `site/config.js`:
 ```js
-redpiumEmbed: `PASTE REDPIUM LINK OR EMBED CODE HERE`,
+ticketsEmbed: "https://JCCAventura.ticketspice.com/9th-annual-challah-bake",  // already set (TicketSpice form inside the page)
 givingFuelEmbed: "https://JCCAventura.givingfuel.com/challah-bake",  // already set (shows the form inside the page)
 ```
 A plain URL becomes an iframe. A full embed snippet (`<script>`/`<iframe>`) also works.

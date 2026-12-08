@@ -5,8 +5,11 @@
   Leave a value empty and the page shows its "coming soon" state.
 */
 window.CB_CONFIG = {
-  // Redpium registration / tickets. Example: `https://...` or `<iframe src="..."></iframe>`
-  redpiumEmbed: ``,
+  // TicketSpice ticket page. Used for the fallback "Get tickets" link under the form.
+  ticketsLink: "https://JCCAventura.ticketspice.com/9th-annual-challah-bake",
+
+  // Ticket form shown inside the page (URL or embed snippet). Leave empty to show the "Registration opens soon" card.
+  ticketsEmbed: "https://JCCAventura.ticketspice.com/9th-annual-challah-bake",
 
   // GivingFuel donation page. Opens in a new tab from the "Sponsor" and "Donate now" buttons.
   givingFuelLink: "https://JCCAventura.givingfuel.com/challah-bake",

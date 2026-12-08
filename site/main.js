@@ -89,14 +89,14 @@
     </article>`).join('');
   watch($('#tiers'));
 
-  /* ---------- embeds (Redpium, GivingFuel) ---------- */
+  /* ---------- embeds (TicketSpice, GivingFuel) ---------- */
   const mountEmbed = (slot, code) => {
     code = (code || '').trim();
     if (!code) return;
     slot.innerHTML = '';
     if (!code.startsWith('<')) {
       const f = document.createElement('iframe');
-      f.src = code; f.loading = 'lazy'; f.title = slot.id === 'redpiumSlot' ? 'Challah Bake registration' : 'Challah Bake sponsorship';
+      f.src = code; f.loading = 'lazy'; f.title = slot.id === 'ticketsSlot' ? 'Challah Bake tickets' : 'Challah Bake sponsorship';
       f.setAttribute('allow', 'payment');
       slot.appendChild(f);
       return;
@@ -113,6 +113,15 @@
     slot.appendChild(tpl.content);
   };
   $$('[data-embed]').forEach((slot) => mountEmbed(slot, cfg[slot.dataset.embed]));
+
+  /* TicketSpice: fallback link under the ticket form */
+  const tSlot = $('#ticketsSlot');
+  if (tSlot && cfg.ticketsLink && (cfg.ticketsEmbed || '').trim()) {
+    const fb = document.createElement('p');
+    fb.className = 'embed-fallback';
+    fb.innerHTML = `Form not loading? <a href="${esc(cfg.ticketsLink)}" target="_blank" rel="noopener">Open the secure ticket page</a>`;
+    tSlot.after(fb);
+  }
 
   /* GivingFuel donation link: turn the "coming soon" card into a donate card */
   const gSlot = $('#givingSlot');
