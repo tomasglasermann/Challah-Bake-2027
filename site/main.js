@@ -69,12 +69,12 @@
     heart: 'M24 22c-4-6-12-2-8 4l8 7 8-7c4-6-4-10-8-4zM6 30l8 6h10M42 30l-8 6H24M6 30v8M42 30v8',
   };
   const TIERS = [
-    { name: 'Aprons', price: 3600, icon: 'apron' },
+    { name: 'Aprons', price: 3600, icon: 'apron', sold: true },
     { name: 'Bags', price: 3600, icon: 'bag', sold: true },
     { name: 'Challah Covers', price: 1800, icon: 'cover', sold: true },
     { name: 'Shabbat Candle Times Magnet', price: 1800, icon: 'magnet', sold: true },
     { name: 'Ingredient Bags', price: 1500, icon: 'sack', sold: true },
-    { name: 'Acrylic Beracha', price: 1200, icon: 'plaque', sold: true },
+    { name: 'Acrylic Beracha', price: 1200, icon: 'plaque' },
     { name: 'Water', price: 1000, icon: 'water' },
     { name: 'Placemats', price: 1000, icon: 'mat' },
     { name: 'Candles', price: 750, icon: 'candles' },
