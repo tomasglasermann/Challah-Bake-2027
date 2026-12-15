@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Challah Bake 2027 · Event 1920x1080</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=block" rel="stylesheet">
+<style>
+/* 1920 x 1080 (16:9) event graphic: screens, Facebook/Eventbrite event cover, email header */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--hi:#FBEBB5;--sand:#F1E6D0;--cream:#F8E7BD;
+  --goldText:linear-gradient(180deg,#FFF3CC 8%,#F1CF7E 42%,#C99A3B 76%,#9A6B22)}
+html,body{width:1920px;height:1080px}
+body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(--sand);background:radial-gradient(ellipse 60% 85% at 28% 45%,#7a1b33 0,var(--vel) 42%,var(--vel2) 76%,#2a0812 100%)}
+body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.svg) center/66px auto;opacity:.18;-webkit-mask:radial-gradient(ellipse 30% 46% at 28% 46%,transparent 40%,#000 100%);mask:radial-gradient(ellipse 30% 46% at 28% 46%,transparent 40%,#000 100%)}
+#dust,#thread{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+.gold{background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #22060d) drop-shadow(0 0 20px rgba(255,190,90,.3))}
+.kick{font:600 18px/1 "Reem Kufi";letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+.orn{display:flex;align-items:center;justify-content:center}
+.orn i{height:2px;background:var(--gold);position:relative}
+.orn i::after{content:"";position:absolute;top:50%;background:var(--gold);transform:translateY(-50%) rotate(45deg)}
+.orn i:first-child::after{right:-.6cqw}.orn i:last-child::after{left:-.6cqw}
+
+/* lanterns (left side, framing the arch) */
+.lant{position:absolute;top:0}
+.lant::before{content:"";position:absolute;left:50%;top:0;border-left:2px dashed var(--gold);transform:translateX(-50%)}
+.lant img{position:relative;display:block;width:100%;filter:drop-shadow(0 0 22px rgba(241,207,126,.75))}
+.l1{left:70px;width:96px}.l1::before{height:200px}.l1 img{margin-top:192px}
+.l2{left:200px;width:58px}.l2::before{height:70px}.l2 img{margin-top:62px}
+.l3{left:930px;width:58px}.l3::before{height:70px}.l3 img{margin-top:62px}
+.l4{left:1030px;width:96px}.l4::before{height:200px}.l4 img{margin-top:192px}
+
+/* hero arch */
+.arch{position:absolute;left:220px;top:110px;width:712px;aspect-ratio:710/768;container-type:inline-size}
+.arch::before{content:"";position:absolute;inset:-12% -18%;background:radial-gradient(closest-side,rgba(255,190,90,.3),transparent);z-index:-1}
+.arch>img{position:absolute;inset:0;width:100%;height:100%}
+.at{position:absolute;left:9%;right:9%;top:27%;display:flex;flex-direction:column;align-items:center;text-align:center}
+.at .pre{white-space:nowrap;font:500 2.9cqw/1.2 "Reem Kufi";letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.at h1{margin-top:1.6cqw;font:400 21cqw/.85 Rakkas;filter:drop-shadow(0 .7cqw 0 #22060d) drop-shadow(0 0 3cqw rgba(255,190,90,.35))}
+.at .theme{margin-top:3cqw;gap:2.2cqw;font:600 4.8cqw/1 "Reem Kufi";color:var(--cream)}
+.at .theme i{width:7cqw}.at .theme i::after{width:1.6cqw;height:1.6cqw}
+.at .he{margin-top:1cqw;font:500 4.2cqw/1.2 "Frank Ruhl Libre";color:var(--gold2)}
+
+/* right column */
+.col{position:absolute;left:1130px;right:70px;top:0;bottom:0}
+.brand{position:absolute;left:0;right:0;top:100px;display:flex;justify-content:center;align-items:center;gap:14px;color:#fff}
+.brand img{height:42px;display:block}
+.brand span{font:700 22px/1 Roboto;border-left:2px solid currentColor;padding-left:14px}
+.head{position:absolute;left:0;right:0;top:196px;text-align:center}
+.head h2{margin-top:16px;font:400 64px/1 Rakkas}
+.head .sub{margin-top:12px;font:500 24px/1.3 "Reem Kufi";color:var(--cream)}
+.head .sub b{color:var(--gold3);font-weight:600}
+.date{position:absolute;left:50%;top:388px;transform:translateX(-50%);display:flex;align-items:center;gap:18px;padding:18px 40px 16px;border-radius:999px;white-space:nowrap;background:linear-gradient(180deg,#2c0a14,var(--vel3));box-shadow:0 0 0 2px var(--gold) inset,0 0 0 6px var(--vel2),0 0 0 8px rgba(201,154,59,.55),0 18px 34px -14px #000}
+.date b{font:400 40px/1 Rakkas;color:var(--gold3)}
+.date span{width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.facts{position:absolute;left:0;right:0;top:510px;display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:center}
+.fact{padding:18px 12px 16px;border-radius:18px;background:rgba(34,6,13,.62);box-shadow:0 0 0 1.5px rgba(201,154,59,.7) inset}
+.fact svg{width:36px;height:36px;stroke:var(--gold2);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.fact .k{margin-top:6px;font:600 14px/1 "Reem Kufi";letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.fact .v{margin-top:8px;font:400 32px/1 Rakkas;color:var(--gold3);white-space:nowrap}
+.fact .sm{margin-top:7px;font:500 17px/1.3 "Reem Kufi";color:var(--cream)}
+.bottom{position:absolute;left:0;right:0;top:736px;display:grid;grid-template-columns:auto 1fr 1px 1fr;gap:26px;align-items:center}
+.qr{width:136px;height:136px;padding:10px;border-radius:12px;background:var(--hi);box-shadow:0 0 0 2px var(--gold),0 0 0 6px var(--vel3),0 0 0 8px rgba(201,154,59,.6)}
+.qr img{display:block;width:100%;height:100%}
+.tix .cta{display:inline-block;margin-top:10px;padding:11px 24px 10px;border-radius:999px;font:600 23px/1 "Reem Kufi";color:var(--vel3);background:linear-gradient(180deg,#FFF3CC,#F1CF7E 45%,#C99A3B);box-shadow:0 0 0 2px var(--vel2),0 0 0 4px rgba(241,207,126,.55)}
+.tix .url{margin-top:11px;font:600 21px/1 "Reem Kufi";color:var(--cream)}
+.bottom .kick{white-space:nowrap;font-size:16px;letter-spacing:.2em}
+.bottom .div{height:120px;background:linear-gradient(180deg,transparent,var(--gold),transparent)}
+.sp .t{margin-top:10px;font:400 30px/1 Rakkas;color:var(--gold3)}
+.sp .ln{margin-top:8px;font:500 18px/1.4 "Reem Kufi";color:var(--cream)}
+.sp .ln b{color:var(--gold3);font-weight:600}
+
+/* footer */
+.foot{position:absolute;left:0;right:0;bottom:0;height:62px;background:linear-gradient(180deg,var(--vel3),#14040a);display:flex;align-items:center;justify-content:center;font:500 17px/1 "Reem Kufi";letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+.foot::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#8e6220,var(--gold3) 30%,var(--hi) 50%,var(--gold3) 70%,#8e6220)}
+.foot .d{margin:0 16px;color:var(--gold)}
+.foot .h{font:500 21px/1 "Frank Ruhl Libre";letter-spacing:0}
+</style>
+</head>
+<body>
+<canvas id="dust" width="1920" height="1080"></canvas>
+<svg id="thread" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+
+<div class="lant l1"><img src="assets/lantern.svg" alt=""></div><div class="lant l2"><img src="assets/lantern.svg" alt=""></div>
+<div class="lant l3"><img src="assets/lantern.svg" alt=""></div><div class="lant l4"><img src="assets/lantern.svg" alt=""></div>
+
+<div class="arch"><img src="assets/arch.svg" alt="">
+  <div class="at"><p class="pre">9th Annual Hebraica</p><h1 class="gold">Challah<br>Bake</h1><p class="theme orn"><i></i>Golden Threads<i></i></p><p class="he" lang="he" dir="rtl">חוטי זהב</p></div>
+</div>
+
+<div class="col">
+  <div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+  <div class="head"><p class="kick">You're invited</p><h2 class="gold">Braid. Bake. Bless.</h2><p class="sub">The biggest <b>Challah Bake</b> in South Florida</p></div>
+  <div class="date"><b>Thursday</b><span></span><b>Feb 18, 2027</b><span></span><b>6:00 pm</b></div>
+  <div class="facts">
+    <div class="fact"><svg viewBox="0 0 48 48"><path d="M24 42s-13-13-13-23a13 13 0 0 1 26 0c0 10-13 23-13 23z"/><circle cx="24" cy="19" r="5"/></svg><p class="k">Where</p><p class="v">Scheck Family Plaza</p><p class="sm">MARJCC · 18900 NE 25th Ave, Miami</p></div>
+    <div class="fact"><svg viewBox="0 0 48 48"><path d="M6 14h36v7a4 4 0 0 0 0 8v7H6v-7a4 4 0 0 0 0-8z"/><path d="M30 14v22" stroke-dasharray="3 4"/></svg><p class="k">Tickets</p><p class="v">$45 per person</p><p class="sm">$320 · table of 8</p></div>
+  </div>
+  <div class="bottom">
+    <div class="qr"><img src="assets/qr.svg" alt="QR code to marjcc.org/challahbake"></div>
+    <div class="tix"><p class="kick">Scan to register</p><p class="cta">Get your tickets</p><p class="url">marjcc.org/challahbake</p></div>
+    <span class="div"></span>
+    <div class="sp"><p class="kick">Become a sponsor</p><p class="t">Diani Azout</p><p class="ln"><b>DianiA@marjcc.org</b><br>305.932.4200 x119</p></div>
+  </div>
+</div>
+
+<footer class="foot">Shabbat Shalom<span class="d">◆</span><span class="h" lang="he" dir="rtl">שבת שלום</span><span class="d">◆</span>Bring your apron!</footer>
+
+<script>
+document.fonts.ready.then(() => {
+  // golden braided thread running under everything, just above the footer
+  const pts = [], A = 8, P = 48;
+  const yAt = (x) => 966 + 12 * Math.sin(x / 480 * Math.PI);
+  for (let x = -20; x <= 1940; x += 2) {
+    const y = yAt(x), dy = yAt(x + 1) - y, n = Math.hypot(1, dy);
+    pts.push([x, y, -dy / n, 1 / n]);
+  }
+  let len = 0, prev = pts[0];
+  const L = pts.map((p) => (len += Math.hypot(p[0] - prev[0], p[1] - prev[1]), prev = p, len));
+  const cols = ['#9A6B22', '#D6A846', '#F3D48A'];
+  const base = pts.map(([x, y], i) => (i ? 'L' : 'M') + x + ' ' + y.toFixed(1)).join('');
+  let out = `<path d="${base}" fill="none" stroke="rgba(255,190,90,.2)" stroke-width="34" filter="blur(7px)"/>`;
+  for (let k = 0; k < 3; k++) {
+    const d = pts.map(([x, y, nx, ny], i) => { const o = A * Math.sin((2 * Math.PI * L[i]) / P + (k * 2 * Math.PI) / 3); return (i ? 'L' : 'M') + (x + nx * o).toFixed(1) + ' ' + (y + ny * o).toFixed(1); }).join('');
+    out += `<path d="${d}" fill="none" stroke="#3a1606" stroke-width="7" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${cols[k]}" stroke-width="4.6" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#FFF3CC" stroke-width="1.2" opacity=".55"/>`;
+  }
+  for (const x of [576, 1530]) {
+    const y = yAt(x);
+    out += `<g transform="translate(${x} ${y})"><path d="M-22 0 0-22 22 0 0 22Z" fill="#22060d" stroke="#E2BE6E" stroke-width="2.8"/><path d="M0-10 8.7 5H-8.7Z M0 10-8.7-5H8.7Z" fill="#F1CF7E"/></g>`;
+  }
+  document.getElementById('thread').innerHTML = out;
+
+  // gold dust
+  const g = document.getElementById('dust').getContext('2d');
+  let seed = 9; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 220; i++) {
+    const x = rnd() * 1920, y = rnd() * 1000, r = rnd() * 2 + .4;
+    g.fillStyle = `rgba(241,${207 + rnd() * 30 | 0},${126 + rnd() * 60 | 0},${.22 + rnd() * .55})`;
+    g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+    if (rnd() > .95) { g.strokeStyle = 'rgba(251,235,181,.6)'; g.lineWidth = .8; g.beginPath(); g.moveTo(x - 7, y); g.lineTo(x + 7, y); g.moveTo(x, y - 7); g.lineTo(x, y + 7); g.stroke(); }
+  }
+  document.body.dataset.ready = '1';
+});
+</script>
+</body>
+</html>
