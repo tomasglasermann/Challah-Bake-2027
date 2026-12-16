@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Challah Bake ticket logo</title>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@500;600&family=Roboto:wght@700&family=Frank+Ruhl+Libre:wght@500&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--hi:#FBEBB5;--cream:#F8E7BD;--sand:#F1E6D0}
+html,body{width:450px;height:350px;background:var(--vel3)}
+.card{position:relative;width:450px;height:350px;overflow:hidden;
+  background:radial-gradient(ellipse 62% 70% at 50% 48%,#7a1b33 0,var(--vel) 48%,var(--vel2) 78%,var(--vel3) 100%)}
+.card::before{content:"";position:absolute;inset:0;background:url(assets/zellige.svg) center/58px auto;opacity:.22;
+  -webkit-mask:radial-gradient(ellipse 40% 44% at 50% 48%,transparent 62%,#000 100%);mask:radial-gradient(ellipse 40% 44% at 50% 48%,transparent 62%,#000 100%)}
+.frame{position:absolute;inset:9px;border:1.5px solid var(--gold);border-radius:14px;box-shadow:0 0 0 4px var(--vel3),0 0 0 5px rgba(201,154,59,.55)}
+.corner{position:absolute;width:9px;height:9px;background:var(--gold3);transform:rotate(45deg)}
+.c1{left:5px;top:5px}.c2{right:5px;top:5px}.c3{left:5px;bottom:5px}.c4{right:5px;bottom:5px}
+.lant{position:absolute;top:0;width:34px}
+.lant::before{content:"";position:absolute;left:50%;top:0;height:34px;border-left:1px dashed var(--gold);transform:translateX(-50%)}
+.lant img{display:block;width:100%;margin-top:30px;filter:drop-shadow(0 0 8px rgba(241,207,126,.7))}
+.l1{left:34px}.l2{right:34px}
+.in{position:absolute;left:0;right:0;top:26px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.brand{display:flex;align-items:center;gap:6px;color:#fff}
+.brand img{height:19px;display:block}
+.brand span{font:700 12.5px/1 Roboto;border-left:1px solid currentColor;padding-left:6px}
+.pre{margin-top:14px;font:500 11px/1 "Reem Kufi";letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+h1{margin-top:6px;font:400 72px/.86 Rakkas;background:linear-gradient(180deg,#FFF3CC 8%,#F1CF7E 42%,#C99A3B 76%,#9A6B22);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2.5px 0 #22060d) drop-shadow(0 0 14px rgba(255,190,90,.3))}
+.theme{margin-top:9px;display:flex;align-items:center;gap:8px;font:600 15px/1 "Reem Kufi";color:var(--cream)}
+.theme i{display:block;width:26px;height:1px;background:var(--gold2);position:relative}
+.theme i::after{content:"";position:absolute;top:-3px;width:6px;height:6px;background:var(--gold2);transform:rotate(45deg)}
+.theme i:first-child::after{right:-2px}.theme i:last-child::after{left:-2px}
+.he{font:500 14px/1 "Frank Ruhl Libre";color:var(--gold2)}
+.challah{position:absolute;left:50%;bottom:54px;width:146px;margin-left:-73px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45))}
+.date{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);white-space:nowrap;padding:5px 13px;border-radius:999px;background:rgba(34,6,13,.75);box-shadow:0 0 0 1px var(--gold) inset;font:600 11px/1 "Reem Kufi";letter-spacing:.03em;color:var(--gold3)}
+.date b{color:var(--gold);margin:0 5px;font-size:9px;font-weight:600}
+</style></head><body>
+<div class="card">
+  <div class="frame"></div>
+  <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+  <div class="lant l1"><img src="assets/lantern.svg" alt=""></div>
+  <div class="lant l2"><img src="assets/lantern.svg" alt=""></div>
+  <div class="in">
+    <p class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></p>
+    <p class="pre">9th Annual</p>
+    <h1>Challah<br>Bake</h1>
+    <p class="theme"><i></i>Golden Threads <span class="he">·</span> <span class="he" dir="rtl">חוטי זהב</span><i></i></p>
+  </div>
+  <img class="challah" src="assets/challah.svg" alt="">
+  <p class="date">Thu, Feb 18, 2027<b>◆</b>6:00 pm<b>◆</b>MARJCC Scheck Family Plaza</p>
+</div>
+</body></html>
