@@ -62,7 +62,7 @@ body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.
 .where .sm{margin-top:7px;font:500 15px/1.3 "Reem Kufi";color:var(--cream)}
 
 /* contact */
-.contact{position:absolute;left:0;right:0;top:952px;text-align:center;font:500 17px/1.3 "Reem Kufi";color:var(--cream)}
+.contact{position:absolute;left:0;right:0;top:978px;text-align:center;font:500 17px/1.3 "Reem Kufi";color:var(--cream)}
 .contact b{color:var(--gold3);font-weight:600}
 
 /* footer */
@@ -75,7 +75,7 @@ body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.
 <canvas id="dust" width="1680" height="2160"></canvas>
 <svg id="thread" viewBox="0 0 840 1080" aria-hidden="true"></svg>
 
-<div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+<div class="brand"><img src="assets/marjcc-logo-white.png" alt="MARJCC"></div>
 <div class="lant l1"><img src="assets/lantern.svg" alt=""></div><div class="lant l2"><img src="assets/lantern.svg" alt=""></div>
 <div class="lant l3"><img src="assets/lantern.svg" alt=""></div><div class="lant l4"><img src="assets/lantern.svg" alt=""></div>
 
@@ -91,13 +91,12 @@ body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.
 
 <p class="contact">For more info, contact <b>DianiA@marjcc.org</b></p>
 
-<footer class="foot">Shabbat Shalom<span>◆</span><span lang="he" dir="rtl" style="margin:0;color:inherit;font-family:'Frank Ruhl Libre';letter-spacing:0;font-size:15px">שבת שלום</span></footer>
 
 <script>
 document.fonts.ready.then(() => {
   // golden thread: a gentle braided wave between the location and the contact line
   const pts = [], A = 6, P = 38;
-  const yAt = (x) => 912 + 8 * Math.sin(x / 420 * Math.PI);
+  const yAt = (x) => 930 + 8 * Math.sin(x / 420 * Math.PI);
   for (let x = -20; x <= 860; x += 1.5) {
     const y = yAt(x), dy = yAt(x + 1) - y, n = Math.hypot(1, dy);
     pts.push([x, y, -dy / n, 1 / n]);
@@ -120,7 +119,7 @@ document.fonts.ready.then(() => {
   g.scale(2, 2);
   let seed = 5; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
   for (let i = 0; i < 150; i++) {
-    const x = rnd() * 840, y = rnd() * 1020, r = rnd() * 1.6 + .3;
+    const x = rnd() * 840, y = rnd() * 1080, r = rnd() * 1.6 + .3;
     g.fillStyle = `rgba(241,${207 + rnd() * 30 | 0},${126 + rnd() * 60 | 0},${.25 + rnd() * .55})`;
     g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
     if (rnd() > .95) { g.strokeStyle = 'rgba(251,235,181,.55)'; g.lineWidth = .6; g.beginPath(); g.moveTo(x - 5, y); g.lineTo(x + 5, y); g.moveTo(x, y - 5); g.lineTo(x, y + 5); g.stroke(); }
