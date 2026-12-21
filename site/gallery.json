@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "src": "/gallery/2026-01.jpg",
+    "alt": "Hands up on the dance floor",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-06.jpg",
+    "alt": "Moms and daughters at sunset",
+    "year": 2026,
+    "tall": true
+  },
+  {
+    "src": "/gallery/2026-03.jpg",
+    "alt": "Three generations braiding at one table",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-04.jpg",
+    "alt": "Friends in their Braided Together aprons",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-05.jpg",
+    "alt": "Hundreds of bakers at their tables",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-07.jpg",
+    "alt": "Mixing the dough together",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-09.jpg",
+    "alt": "LED stilt performers light up the night",
+    "year": 2026,
+    "tall": true
+  },
+  {
+    "src": "/gallery/2026-13.jpg",
+    "alt": "Dancing under the lights",
+    "year": 2026,
+    "tall": true
+  },
+  {
+    "src": "/gallery/2026-02.jpg",
+    "alt": "Smiles on the plaza",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-08.jpg",
+    "alt": "Friends around table 21",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-10.jpg",
+    "alt": "Kids and moms kneading side by side",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-15.jpg",
+    "alt": "Singing with the crowd",
+    "year": 2026,
+    "tall": true
+  },
+  {
+    "src": "/gallery/2026-11.jpg",
+    "alt": "Friends and guests on the plaza",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-12.jpg",
+    "alt": "The whole plaza dancing",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-14.jpg",
+    "alt": "Every table full of bakers",
+    "year": 2026
+  },
+  {
+    "src": "/gallery/2026-16.jpg",
+    "alt": "Our littlest dancer",
+    "year": 2026
+  }
+]
