@@ -8,7 +8,11 @@ window.CB_CONFIG = {
   // TicketSpice ticket page. Used for the fallback "Get tickets" link under the form.
   ticketsLink: "https://JCCAventura.ticketspice.com/9th-annual-challah-bake",
 
-  // Ticket form shown inside the page (URL or embed snippet). Leave empty to show the "Registration opens soon" card.
+  // How tickets open: "popover" = every "Get tickets" button opens TicketSpice in a large window over the page.
+  // Set ticketsPopover to false to show the form inline in the Register section instead (uses ticketsEmbed).
+  ticketsPopover: true,
+
+  // Ticket form shown inline in the Register section when ticketsPopover is false. Leave empty to show "Registration opens soon".
   ticketsEmbed: "https://JCCAventura.ticketspice.com/9th-annual-challah-bake",
 
   // GivingFuel donation page. Opens in a new tab from the "Sponsor" and "Donate now" buttons.

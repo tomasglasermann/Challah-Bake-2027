@@ -115,11 +115,73 @@
     });
     slot.appendChild(tpl.content);
   };
-  $$('[data-embed]').forEach((slot) => mountEmbed(slot, cfg[slot.dataset.embed]));
+  const tixPopover = !!(cfg.ticketsPopover && cfg.ticketsLink);
+  $$('[data-embed]').forEach((slot) => {
+    if (tixPopover && slot.id === 'ticketsSlot') return;
+    mountEmbed(slot, cfg[slot.dataset.embed]);
+  });
 
   /* TicketSpice: fallback link under the ticket form */
   const tSlot = $('#ticketsSlot');
-  if (tSlot && cfg.ticketsLink && (cfg.ticketsEmbed || '').trim()) {
+  if (tixPopover) {
+    /* Pop-over: TicketSpice opens in a large window over the page */
+    if (tSlot) tSlot.innerHTML = `<div class="soon donate">
+      <span class="soon-ico" aria-hidden="true"></span>
+      <h3>Tickets are on sale</h3>
+      <p>Pick your seats and check out without leaving this page. Secure checkout by TicketSpice.</p>
+      <a class="btn btn-gold" href="#ticketsSlot" data-tix>Get tickets</a>
+    </div>`;
+    const modal = document.createElement('div');
+    modal.className = 'tix-modal';
+    modal.hidden = true;
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-label', 'Get tickets');
+    modal.innerHTML = `<div class="tix-panel">
+      <div class="tix-bar">
+        <p class="tix-t">Get tickets <span>· Challah Bake 2027</span></p>
+        <a class="tix-new" href="${esc(cfg.ticketsLink)}" target="_blank" rel="noopener">Open in new tab</a>
+        <button type="button" class="tix-x" aria-label="Close">×</button>
+      </div>
+      <div class="tix-body"><p class="tix-load">Loading tickets…</p></div>
+    </div>`;
+    document.body.appendChild(modal);
+    const body = modal.querySelector('.tix-body');
+    let lastFocus = null, viaHistory = false;
+    const open = () => {
+      if (!modal.hidden) return;
+      if (!body.querySelector('iframe')) {
+        const f = document.createElement('iframe');
+        f.src = cfg.ticketsLink; f.title = 'Challah Bake tickets'; f.setAttribute('allow', 'payment');
+        body.appendChild(f);
+      }
+      lastFocus = document.activeElement;
+      modal.hidden = false;
+      document.documentElement.classList.add('tix-open');
+      modal.querySelector('.tix-x').focus();
+      history.pushState({ tix: 1 }, '', '#tickets'); viaHistory = true;
+    };
+    const close = (fromPop) => {
+      if (modal.hidden) return;
+      modal.hidden = true;
+      document.documentElement.classList.remove('tix-open');
+      if (lastFocus) lastFocus.focus({ preventScroll: true });
+      if (viaHistory && !fromPop) { viaHistory = false; history.back(); }
+      viaHistory = false;
+    };
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('[data-tix], .btn[href="#register"], .btn[href="#ticketsSlot"]');
+      if (!a) return;
+      e.preventDefault();
+      if (typeof setMenu === 'function') setMenu(false);
+      open();
+    });
+    modal.querySelector('.tix-x').addEventListener('click', () => close());
+    modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    addEventListener('popstate', () => close(true));
+    if (location.hash === '#tickets') { history.replaceState(null, '', location.pathname); open(); }
+  } else if (tSlot && cfg.ticketsLink && (cfg.ticketsEmbed || '').trim()) {
     const fb = document.createElement('p');
     fb.className = 'embed-fallback';
     fb.innerHTML = `Form not loading? <a href="${esc(cfg.ticketsLink)}" target="_blank" rel="noopener">Open the secure ticket page</a>`;

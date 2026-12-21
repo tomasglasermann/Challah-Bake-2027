@@ -172,6 +172,20 @@ p{margin:0}
 .soon h3{font:400 30px/1.1 Rakkas,serif;color:var(--vel);margin-bottom:6px}
 .soon p{max-width:44ch;margin:0 auto 16px;color:var(--ink)}
 .register .embed-fallback{color:#6b4a3e}.register .embed-fallback a{color:var(--vel);font-weight:500}
+/* ticket pop-over */
+.tix-modal{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(14,3,8,.82);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.tix-modal[hidden]{display:none}
+html.tix-open{overflow:hidden}html.tix-open .mbar{transform:translateY(110%)}
+.tix-panel{display:flex;flex-direction:column;width:min(960px,100%);height:min(900px,100%);border-radius:18px;overflow:hidden;background:#FFF8EA;box-shadow:0 0 0 1.5px var(--gold),0 0 0 6px var(--vel3),0 0 0 7px rgba(201,154,59,.5),0 30px 80px -10px #000}
+.tix-bar{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 20px;background:linear-gradient(180deg,var(--vel),var(--vel3));border-bottom:2px solid var(--gold)}
+.tix-t{margin:0 auto 0 0;font:400 22px/1 Rakkas,serif;color:var(--gold3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tix-t span{font:500 14px "Reem Kufi",sans-serif;color:var(--sand)}
+.tix-new{font:500 13px "Reem Kufi",sans-serif;color:var(--gold2);white-space:nowrap}
+.tix-x{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,154,59,.6);background:rgba(201,154,59,.15);color:var(--gold3);font-size:28px;line-height:1;cursor:pointer}
+.tix-body{position:relative;flex:1;min-height:0}
+.tix-body iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#FFF8EA}
+.tix-load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;color:var(--vel);font:500 16px "Reem Kufi",sans-serif}
+@media(max-width:759px){.tix-modal{padding:0}.tix-panel{width:100%;height:100%;border-radius:0;box-shadow:none;padding-top:env(safe-area-inset-top,0px)}.tix-t span{display:none}}
 .sponsor .soon{background:rgba(34,6,13,.6);border-color:rgba(201,154,59,.6)}
 .sponsor .soon h3{color:var(--gold3)}.sponsor .soon p{color:var(--sand)}
 
