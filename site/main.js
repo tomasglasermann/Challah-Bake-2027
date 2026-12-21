@@ -74,7 +74,7 @@
     { name: 'Challah Covers', price: 1800, icon: 'cover', sold: true },
     { name: 'Shabbat Candle Times Magnet', price: 1800, icon: 'magnet', sold: true },
     { name: 'Ingredient Bags', price: 1500, icon: 'sack', sold: true },
-    { name: 'Acrylic Beracha', price: 1200, icon: 'plaque' },
+    { name: 'Acrylic Beracha', price: 1200, icon: 'plaque', sold: true },
     { name: 'Water', price: 1000, icon: 'water' },
     { name: 'Placemats', price: 1000, icon: 'mat' },
     { name: 'Candles', price: 750, icon: 'candles' },
