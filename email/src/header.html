@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Email header</title>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@500;600&family=Roboto:wght@700&family=Frank+Ruhl+Libre:wght@500&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--cream:#F8E7BD}
+html,body{width:600px;height:360px;background:var(--vel)}
+.card{position:relative;width:600px;height:360px;overflow:hidden;background:radial-gradient(ellipse 60% 75% at 50% 45%,#7a1b33 0,var(--vel) 50%,var(--vel2) 100%)}
+.card::before{content:"";position:absolute;inset:0;background:url(zellige.svg) center/64px auto;opacity:.22;
+  -webkit-mask:radial-gradient(ellipse 36% 46% at 50% 44%,transparent 62%,#000 100%);mask:radial-gradient(ellipse 36% 46% at 50% 44%,transparent 62%,#000 100%)}
+.lant{position:absolute;top:0;width:40px}
+.lant::before{content:"";position:absolute;left:50%;top:0;height:44px;border-left:1px dashed var(--gold);transform:translateX(-50%)}
+.lant img{display:block;width:100%;margin-top:40px;filter:drop-shadow(0 0 9px rgba(241,207,126,.7))}
+.l1{left:56px}.l2{right:56px}
+.s1{left:118px;width:28px}.s1 img{margin-top:18px}.s1::before{height:22px}
+.s2{right:118px;width:28px}.s2 img{margin-top:18px}.s2::before{height:22px}
+.in{position:absolute;left:0;right:0;top:26px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.brand{display:flex;align-items:center;gap:7px;color:#fff}
+.brand img{height:21px;display:block}
+.brand span{font:700 14px/1 Roboto;border-left:1px solid currentColor;padding-left:7px}
+.pre{margin-top:18px;font:500 12px/1 "Reem Kufi";letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+h1{margin-top:6px;font:400 84px/.86 Rakkas;background:linear-gradient(180deg,#FFF3CC 8%,#F1CF7E 42%,#C99A3B 76%,#9A6B22);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #22060d) drop-shadow(0 0 16px rgba(255,190,90,.3))}
+.theme{margin-top:10px;display:flex;align-items:center;gap:9px;font:600 17px/1 "Reem Kufi";color:var(--cream)}
+.theme i{display:block;width:30px;height:1px;background:var(--gold2);position:relative}
+.theme i::after{content:"";position:absolute;top:-3px;width:6px;height:6px;background:var(--gold2);transform:rotate(45deg)}
+.theme i:first-child::after{right:-2px}.theme i:last-child::after{left:-2px}
+.he{font:500 16px/1 "Frank Ruhl Libre";color:var(--gold2)}
+.challah{position:absolute;left:50%;bottom:22px;width:170px;margin-left:-85px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45))}
+.edge{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#8e6220,var(--gold3) 30%,#FBEBB5 50%,var(--gold3) 70%,#8e6220)}
+</style></head><body>
+<div class="card">
+  <div class="lant l1"><img src="lantern.svg" alt=""></div><div class="lant l2"><img src="lantern.svg" alt=""></div>
+  <div class="lant s1"><img src="lantern.svg" alt=""></div><div class="lant s2"><img src="lantern.svg" alt=""></div>
+  <div class="in">
+    <p class="brand"><img src="marjcc-logo-white.png" alt=""><span>HEBRAICA</span></p>
+    <p class="pre">9th Annual Hebraica</p>
+    <h1>Challah<br>Bake</h1>
+    <p class="theme"><i></i>Golden Threads <span class="he">·</span> <span class="he" dir="rtl">חוטי זהב</span><i></i></p>
+  </div>
+  <img class="challah" src="challah.svg" alt="">
+  <div class="edge"></div>
+</div>
+</body></html>
