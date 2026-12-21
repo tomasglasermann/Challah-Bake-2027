@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Email photos</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:600px;background:#47101E}
+.wrap{padding:0;display:flex;flex-direction:column;gap:30px}
+figure{display:block;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1.5px #C99A3B,0 0 0 4px #22060D,0 0 0 5px rgba(201,154,59,.55);background:#22060D}
+img{display:block;width:100%;height:100%;object-fit:cover}
+#collage{display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:170px 170px;gap:12px;padding:8px;width:600px;background:#47101E}
+#collage .big{grid-row:span 2}
+#strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:8px;width:600px;background:#47101E}
+#strip figure{aspect-ratio:1}
+#divider{width:600px;height:40px;display:flex;align-items:center;justify-content:center;gap:14px;background:#47101E}
+#divider i{display:block;height:1.5px;width:200px;background:linear-gradient(90deg,transparent,#C99A3B)}
+#divider i:last-child{background:linear-gradient(90deg,#C99A3B,transparent)}
+#divider b{width:12px;height:12px;background:#F1CF7E;transform:rotate(45deg);box-shadow:0 0 0 4px #47101E,0 0 0 5.5px #C99A3B}
+#divider s{width:6px;height:6px;background:#C99A3B;transform:rotate(45deg)}
+</style></head><body>
+<div class="wrap">
+  <div id="collage">
+    <figure class="big"><img src="../../site/gallery/2026-01.jpg" alt=""></figure>
+    <figure><img src="../../site/gallery/2026-04.jpg" alt=""></figure>
+    <figure><img src="../../site/gallery/2026-03.jpg" alt="" style="object-position:50% 40%"></figure>
+  </div>
+  <div id="strip">
+    <figure><img src="../../site/gallery/2026-09.jpg" alt="" style="object-position:50% 70%"></figure>
+    <figure><img src="../../site/gallery/2026-10.jpg" alt=""></figure>
+    <figure><img src="../../site/gallery/2026-16.jpg" alt="" style="object-position:50% 30%"></figure>
+  </div>
+  <div id="divider"><i></i><s></s><b></b><s></s><i></i></div>
+</div>
+</body></html>
