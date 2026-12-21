@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Send email/tickets-on-sale.html through Resend.
+// Send email/invitation.html through Resend.
 //
 //   RESEND_API_KEY=re_... node email/send-resend.mjs test --from "Hebraica <hebraica@marjcc.org>" --to you@example.com
 //   RESEND_API_KEY=re_... node email/send-resend.mjs broadcast --from "..." --audience <audience_id>          (creates a draft only)
@@ -20,8 +20,8 @@ for (let i = 0; i < rest.length; i++) {
 }
 
 const key = process.env.RESEND_API_KEY || 're_proxy';
-const subject = opt.subject || 'Tickets are on sale · 9th Annual Challah Bake ✨';
-let html = readFileSync(join(here, 'tickets-on-sale.html'), 'utf8');
+const subject = opt.subject || "You're invited ✨ 9th Annual Challah Bake · Feb 18";
+let html = readFileSync(join(here, 'invitation.html'), 'utf8');
 
 async function api(path, body) {
   const r = await fetch('https://api.resend.com' + path, {
@@ -48,7 +48,7 @@ if (mode === 'test') {
   console.log('test sent:', j.id);
 } else {
   if (!opt.audience) { console.error('--audience is required'); process.exit(1); }
-  const body = { audience_id: opt.audience, from: opt.from, subject, html, name: '9th Challah Bake · Tickets on sale' };
+  const body = { audience_id: opt.audience, from: opt.from, subject, html, name: '9th Challah Bake · Invitation' };
   if (opt['reply-to']) body.reply_to = opt['reply-to'];
   const b = await api('/broadcasts', body);
   console.log('broadcast draft created:', b.id);

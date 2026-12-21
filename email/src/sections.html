@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Email sections v3</title>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@500;600;700&family=Roboto:wght@400;700&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--cream:#F8E7BD;
+  --goldText:linear-gradient(180deg,#FFF3CC 8%,#F1CF7E 42%,#C99A3B 76%,#9A6B22);
+  --foil:linear-gradient(135deg,#8E6220 0%,#E2BE6E 22%,#FFF3CC 40%,#F1CF7E 55%,#C99A3B 75%,#8E6220 100%)}
+html,body{width:600px;background:var(--vel2)}
+section{position:relative;width:600px;background:var(--vel2);overflow:hidden}
+.gold{background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- TICKETS ---------- */
+#tickets{padding:34px 18px 26px;display:flex;gap:16px}
+.tk{position:relative;flex:1;height:300px;border-radius:14px;
+  -webkit-mask:radial-gradient(circle 16px at 0 196px,transparent 15.5px,#000 16px) left/51% 100% no-repeat,radial-gradient(circle 16px at 100% 196px,transparent 15.5px,#000 16px) right/51% 100% no-repeat;
+  mask:radial-gradient(circle 16px at 0 196px,transparent 15.5px,#000 16px) left/51% 100% no-repeat,radial-gradient(circle 16px at 100% 196px,transparent 15.5px,#000 16px) right/51% 100% no-repeat}
+.tk .in{position:absolute;inset:0;border-radius:14px;padding:22px 16px 0;text-align:center}
+.tk.a{background:var(--foil);padding:3px}
+.tk.a .in{inset:3px;border-radius:12px;background:radial-gradient(ellipse at 50% 0,#7a1b33,var(--vel) 55%,var(--vel3));
+  -webkit-mask:inherit;mask:inherit}
+.tk.b{background:var(--foil);box-shadow:0 0 40px rgba(255,200,110,.5)}
+.tk .lab{font:700 17px/1 "Reem Kufi";letter-spacing:.24em;text-transform:uppercase}
+.tk .pr{margin-top:12px;font:400 92px/1 Rakkas}
+.tk .sub{margin-top:6px;font:500 19px/1.2 "Reem Kufi"}
+.tk .perf{position:absolute;left:24px;right:24px;top:195px;border-top:3px dotted}
+.tk .stub{position:absolute;left:0;right:0;top:214px;text-align:center;font:700 15px/1 "Reem Kufi";letter-spacing:.3em;text-transform:uppercase}
+.tk .go{position:absolute;left:50%;top:246px;transform:translateX(-50%);white-space:nowrap;padding:10px 22px;border-radius:999px;font:700 17px/1 Roboto}
+.tk.a .lab{color:var(--gold2)} .tk.a .pr{} .tk.a .sub{color:var(--cream)} .tk.a .perf{border-color:rgba(226,190,110,.55)} .tk.a .stub{color:rgba(241,207,126,.7)}
+.tk.a .go{background:var(--foil);color:var(--vel3)}
+.tk.b .in{padding-top:36px} .tk.b .lab{color:var(--vel)} .tk.b .pr{color:var(--vel3)} .tk.b .sub{color:var(--vel2)} .tk.b .perf{border-color:rgba(71,16,30,.45)} .tk.b .stub{color:rgba(71,16,30,.75)}
+.tk.b .go{background:var(--vel3);color:var(--gold3)}
+.tk .zl{position:absolute;inset:0;background:url(zellige.svg) center/56px auto;opacity:.10}
+.tk.b .zl{opacity:.16;mix-blend-mode:multiply}
+.ribbon{position:absolute;left:50%;top:-16px;transform:translateX(-50%);white-space:nowrap;border:2px solid #F1CF7E;z-index:3;padding:9px 16px 8px;background:#B4532A;color:#FFF3D6;font:700 13px/1 Roboto;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.wrapb{position:relative;flex:1}
+
+/* ---------- TRIO ---------- */
+#trio{padding:10px 10px 20px;display:flex;justify-content:space-around}
+.md{width:180px;text-align:center}
+.md .c{position:relative;width:150px;height:150px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 50% 35%,#7a1b33,var(--vel3) 75%);
+  box-shadow:0 0 0 3px var(--gold),0 0 0 9px var(--vel2),0 0 0 10.5px rgba(201,154,59,.6),0 0 40px rgba(255,190,90,.35);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.md .c::before{content:"";position:absolute;inset:0;background:url(zellige.svg) center/40px auto;opacity:.14}
+.md .c svg,.md .c img{position:relative;width:96px;height:auto;filter:drop-shadow(0 0 10px rgba(255,200,110,.6))}
+.md h3{margin-top:22px;font:400 38px/1 Rakkas}
+.md p{margin-top:8px;font:500 17px/1.3 "Reem Kufi";color:var(--cream)}
+
+/* ---------- POLAROIDS ---------- */
+#pola{height:520px;background:radial-gradient(ellipse at 50% 45%,#6d1830,var(--vel2) 70%)}
+#pola::before{content:"";position:absolute;inset:0;background:url(zellige.svg) center/60px auto;opacity:.12}
+.pp{position:absolute;padding:10px 10px 40px;background:linear-gradient(160deg,#FFF8E6,#F1E6D0);box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 1px rgba(201,154,59,.6)}
+.pp img{display:block;width:100%;height:100%;object-fit:cover}
+.pp span{position:absolute;left:0;right:0;bottom:9px;text-align:center;font:400 20px/1 Rakkas;color:var(--vel)}
+.pp::after{content:"";position:absolute;left:50%;top:-12px;width:80px;height:24px;margin-left:-40px;background:linear-gradient(180deg,rgba(251,235,181,.85),rgba(201,154,59,.75));transform:rotate(-3deg);box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.p1{left:22px;top:46px;width:220px;height:210px;transform:rotate(-7deg)}
+.p2{left:196px;top:26px;width:216px;height:270px;transform:rotate(3deg);z-index:2}
+.p3{right:20px;top:52px;width:210px;height:200px;transform:rotate(8deg)}
+.p4{left:40px;top:282px;width:240px;height:208px;transform:rotate(4deg);z-index:3}
+.p5{right:34px;top:276px;width:250px;height:212px;transform:rotate(-5deg);z-index:3}
+.spark{position:absolute;width:14px;height:14px;background:var(--gold3);transform:rotate(45deg);box-shadow:0 0 14px 4px rgba(255,210,130,.7);z-index:4}
+
+/* ---------- BAND ---------- */
+#band{height:46px;background:linear-gradient(90deg,#8E6220,#E2BE6E 25%,#FFF3CC 50%,#E2BE6E 75%,#8E6220)}
+#band::before{content:"";position:absolute;inset:6px 0;background:var(--vel3) url(zellige.svg) center/34px auto;background-blend-mode:normal}
+#band::after{content:"";position:absolute;inset:6px 0;background:linear-gradient(90deg,var(--vel3),transparent 12%,transparent 88%,var(--vel3))}
+</style></head><body>
+
+<section id="tickets">
+  <div class="tk a"><div class="in"><div class="zl"></div>
+    <p class="lab">Individual</p><p class="pr gold">$45</p><p class="sub">per person</p>
+    <div class="perf"></div><p class="stub">Admit one</p><span class="go">Get tickets &rarr;</span></div></div>
+  <div class="wrapb"><span class="ribbon">Best for groups</span>
+  <div class="tk b" style="height:300px"><div class="in"><div class="zl"></div>
+    <p class="lab">Table of 8</p><p class="pr">$320</p><p class="sub">save $40</p>
+    <div class="perf"></div><p class="stub">Admit eight</p><span class="go">Reserve a table &rarr;</span></div></div></div>
+</section>
+
+<section id="trio">
+  <div class="md"><div class="c"><img src="challah.svg" alt="" style="width:118px"></div><h3 class="gold">Braid</h3><p>Hands-on challah<br>with friends</p></div>
+  <div class="md"><div class="c">
+    <svg viewBox="0 0 100 110"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBEBB5"/><stop offset=".5" stop-color="#E2BE6E"/><stop offset="1" stop-color="#8E6220"/></linearGradient>
+      <radialGradient id="fl" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#FFF8D8"/><stop offset=".5" stop-color="#FFC861"/><stop offset="1" stop-color="#E07A2A" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="30" cy="20" r="18" fill="url(#fl)" opacity=".7"/><circle cx="70" cy="20" r="18" fill="url(#fl)" opacity=".7"/>
+      <path d="M30 8c5 7 6 12 0 18c-6-6-5-11 0-18z" fill="#FFE7A3"/><path d="M70 8c5 7 6 12 0 18c-6-6-5-11 0-18z" fill="#FFE7A3"/>
+      <rect x="25" y="28" width="10" height="42" rx="2" fill="#F8E7BD"/><rect x="65" y="28" width="10" height="42" rx="2" fill="#F8E7BD"/>
+      <path d="M18 70h24l-4 8h-16zM58 70h24l-4 8h-16z" fill="url(#g1)"/><rect x="27" y="78" width="6" height="16" fill="url(#g1)"/><rect x="67" y="78" width="6" height="16" fill="url(#g1)"/>
+      <path d="M16 100q14-8 28 0zM56 100q14-8 28 0z" fill="url(#g1)"/></svg></div><h3 class="gold">Bless</h3><p>Hafrashat challah<br>&amp; Shabbat lights</p></div>
+  <div class="md"><div class="c">
+    <svg viewBox="0 0 100 100"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBEBB5"/><stop offset=".5" stop-color="#E2BE6E"/><stop offset="1" stop-color="#8E6220"/></linearGradient></defs>
+      <path d="M36 22l46-10v52" stroke="url(#g2)" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="M36 22v52" stroke="url(#g2)" stroke-width="7"/><path d="M36 34l46-10" stroke="url(#g2)" stroke-width="7"/>
+      <ellipse cx="25" cy="76" rx="13" ry="10" fill="url(#g2)" transform="rotate(-18 25 76)"/><ellipse cx="71" cy="66" rx="13" ry="10" fill="url(#g2)" transform="rotate(-18 71 66)"/>
+      <path d="M10 18l3 6 6 1-5 4 2 6-6-3-6 3 2-6-5-4 6-1z" fill="#FFE7A3"/><path d="M88 80l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z" fill="#FFE7A3"/></svg></div><h3 class="gold">Dance</h3><p>Live music<br>under the lights</p></div>
+</section>
+
+<section id="pola">
+  <div class="pp p1"><img src="../../site/gallery/2026-03.jpg" alt=""><span>3 generations</span></div>
+  <div class="pp p2"><img src="../../site/gallery/2026-02.jpg" alt="" style="object-position:50% 40%"><span>golden hour</span></div>
+  <div class="pp p3"><img src="../../site/gallery/2026-11.jpg" alt=""><span>best friends</span></div>
+  <div class="pp p4"><img src="../../site/gallery/2026-05.jpg" alt=""><span>every table full</span></div>
+  <div class="pp p5"><img src="../../site/gallery/2026-14.jpg" alt=""><span>kneading together</span></div>
+  <i class="spark" style="left:286px;top:500px"></i><i class="spark" style="left:560px;top:30px;width:9px;height:9px"></i><i class="spark" style="left:14px;top:300px;width:10px;height:10px"></i>
+</section>
+
+<section id="band"></section>
+</body></html>
