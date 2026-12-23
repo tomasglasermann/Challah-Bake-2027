@@ -62,7 +62,7 @@ body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(-
 .cal .d{padding:12px 0 0;font:400 170px/1 Rakkas}
 .cal .y{padding:0 0 22px;font:600 26px/1 "Reem Kufi";letter-spacing:.3em;color:var(--gold2)}
 .facts{position:absolute;left:110px;right:110px;top:830px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
-.fact{padding:26px 16px 22px;border-radius:20px;background:rgba(34,6,13,.6);box-shadow:0 0 0 1.5px rgba(201,154,59,.7) inset}
+.fact{padding:26px 16px 22px;border-radius:20px;background:rgba(34,6,13,.6);box-shadow:0 0 0 1.5px rgba(201,154,59,.7) inset;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .fact svg{width:44px;height:44px;stroke:var(--gold2);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .fact .k{margin-top:8px;font:600 15px/1 "Reem Kufi";letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
 .fact .v{margin-top:10px;font:400 34px/1 Rakkas;color:var(--gold3)}
@@ -124,7 +124,7 @@ body{position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(-
   <div class="head"><p class="kick">Mark your calendar</p><h2 class="gold">Save the Date</h2></div>
   <div class="cal"><p class="m">February</p><p class="d gold">18</p><p class="y">Thursday · 2027</p></div>
   <div class="facts">
-    <div class="fact"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><p class="k">Time</p><p class="v">6:00 pm</p><p class="sm">Bring your apron!</p></div>
+    <div class="fact"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><p class="k">Time</p><p class="v">6:00 pm</p></div>
     <div class="fact"><svg viewBox="0 0 48 48"><path d="M24 42s-13-13-13-23a13 13 0 0 1 26 0c0 10-13 23-13 23z"/><circle cx="24" cy="19" r="5"/></svg><p class="k">Where</p><p class="v sm2">MARJCC Scheck<br>Family Plaza</p><p class="sm">18900 NE 25th Ave, Miami</p></div>
     <div class="fact"><svg viewBox="0 0 48 48"><path d="M6 14h36v7a4 4 0 0 0 0 8v7H6v-7a4 4 0 0 0 0-8z"/><path d="M30 14v22" stroke-dasharray="3 4"/></svg><p class="k">Tickets</p><p class="v">$45</p><p class="sm">$320 · table of 8</p></div>
   </div>

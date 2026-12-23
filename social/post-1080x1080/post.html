@@ -47,7 +47,7 @@ body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.
 
 /* details grid */
 .facts{position:absolute;left:80px;right:80px;top:562px;display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:center}
-.fact{padding:12px 12px 13px;border-radius:20px;background:rgba(34,6,13,.66);box-shadow:0 0 0 1.5px rgba(201,154,59,.75) inset}
+.fact{padding:12px 12px 13px;border-radius:20px;background:rgba(34,6,13,.66);box-shadow:0 0 0 1.5px rgba(201,154,59,.75) inset;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .fact svg{width:28px;height:28px;stroke:var(--gold2);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .fact .k{margin-top:6px;font:600 16px/1 "Reem Kufi";letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
 .fact .v{margin-top:7px;font:400 33px/1 Rakkas;color:var(--gold3);white-space:nowrap}
@@ -76,7 +76,7 @@ body::before{content:"";position:absolute;inset:0;background:url(assets/zellige.
 
 <div class="facts">
   <div class="fact"><svg viewBox="0 0 48 48"><path d="M8 12h32v28H8zM8 20h32M16 6v8M32 6v8"/></svg><p class="k">Date</p><p class="v">Thursday, Feb 18</p><p class="sm">2027</p></div>
-  <div class="fact"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><p class="k">Time</p><p class="v">6:00 PM</p><p class="sm">Bring your apron!</p></div>
+  <div class="fact"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><p class="k">Time</p><p class="v">6:00 PM</p></div>
   <div class="fact"><svg viewBox="0 0 48 48"><path d="M6 14h36v7a4 4 0 0 0 0 8v7H6v-7a4 4 0 0 0 0-8z"/><path d="M30 14v22" stroke-dasharray="3 4"/></svg><p class="k">Cost</p><p class="v">$45 Per Person</p><p class="sm">$320 Table of 8</p></div>
   <div class="fact"><svg viewBox="0 0 48 48"><path d="M24 42s-13-13-13-23a13 13 0 0 1 26 0c0 10-13 23-13 23z"/><circle cx="24" cy="19" r="5"/></svg><p class="k">Location</p><p class="v">Scheck Family Plaza</p><p class="sm">MARJCC · 18900 NE 25th Ave</p></div>
 </div>
