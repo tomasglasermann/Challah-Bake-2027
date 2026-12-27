@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Influencer invitation card</title>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@500;600;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Frank+Ruhl+Libre:wght@500&display=block" rel="stylesheet">
+<style>
+@page{size:5.25in 7.25in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--vel:#5E1427;--vel2:#47101E;--vel3:#22060D;--gold:#C99A3B;--gold2:#E2BE6E;--gold3:#F1CF7E;--hi:#FBEBB5;--cream:#F8E7BD;--sand:#F1E6D0;
+  --goldText:linear-gradient(180deg,#FFF3CC 8%,#F1CF7E 42%,#C99A3B 76%,#9A6B22);
+  --foil:linear-gradient(100deg,#8E6220 0%,#C99A3B 14%,#F1CF7E 32%,#FFF3CC 48%,#F1CF7E 62%,#C99A3B 82%,#8E6220 100%)}
+html,body{width:5.25in;height:7.25in;background:var(--vel2)}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact;position:relative;overflow:hidden;font-family:Roboto,sans-serif;color:var(--cream)}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 42%,#721a31 0,var(--vel) 45%,var(--vel2) 78%,#2a0812 100%)}
+.bg::before{content:"";position:absolute;inset:0;background:url(../../email/src/zellige.svg) center/.55in auto;opacity:.16;-webkit-mask:radial-gradient(ellipse 62% 56% at 50% 48%,transparent 55%,#000 100%);mask:radial-gradient(ellipse 62% 56% at 50% 48%,transparent 55%,#000 100%)}
+/* trim frame: double gold rule 0.3in inside the page edge (0.175in inside trim) */
+.frame{position:absolute;inset:.3in;border:1.2pt solid rgba(201,154,59,.85);box-shadow:inset 0 0 0 3pt rgba(34,6,13,.35),inset 0 0 0 3.6pt rgba(201,154,59,.45)}
+.frame i{position:absolute;width:7pt;height:7pt;background:var(--gold3);transform:rotate(45deg);box-shadow:0 0 0 2pt var(--vel2),0 0 0 2.8pt var(--gold)}
+.frame i:nth-child(1){left:-4.2pt;top:-4.2pt}.frame i:nth-child(2){right:-4.2pt;top:-4.2pt}.frame i:nth-child(3){left:-4.2pt;bottom:-4.2pt}.frame i:nth-child(4){right:-4.2pt;bottom:-4.2pt}
+.threads{position:absolute;inset:0;width:5.25in;height:7.25in}
+.lant{position:absolute;top:0;width:.34in}
+.lant::before{content:"";position:absolute;left:50%;top:0;height:.36in;border-left:.7pt dashed var(--gold);transform:translateX(-50%)}
+.lant img{position:relative;display:block;width:100%;margin-top:.33in;filter:drop-shadow(0 0 7pt rgba(241,207,126,.75))}
+.l1{left:.62in}.l2{right:.62in}
+.brand{position:absolute;left:0;right:0;top:.56in;display:flex;justify-content:center;align-items:center;gap:6pt;color:#fff}
+.brand img{height:.2in;display:block}
+.brand span{font:700 9pt/1 Roboto;border-left:.8pt solid currentColor;padding-left:6pt;letter-spacing:.02em}
+.kick{position:absolute;left:0;right:0;top:.9in;text-align:center;font:600 7pt/1 "Reem Kufi";letter-spacing:.32em;text-transform:uppercase;color:var(--gold2)}
+/* name ribbon */
+.ribbon{position:absolute;left:-.1in;right:-.1in;top:1.14in;height:.86in;background:var(--foil);box-shadow:0 3pt 10pt rgba(0,0,0,.35)}
+.ribbon::before,.ribbon::after{content:"";position:absolute;left:0;right:0;height:1.2pt;background:var(--vel2);opacity:.55}
+.ribbon::before{top:4pt}.ribbon::after{bottom:4pt}
+.ribbon .z{position:absolute;inset:0;background:url(../../email/src/zellige.svg) center/.42in auto;opacity:.13;mix-blend-mode:multiply}
+.name{position:absolute;left:.4in;right:.4in;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font:400 40pt/1 Rakkas;color:var(--vel3);letter-spacing:.06em;white-space:nowrap}
+.theme{position:absolute;left:0;right:0;top:2.13in;display:flex;justify-content:center;align-items:center;gap:7pt;font:600 10pt/1 "Reem Kufi";color:var(--gold3)}
+.theme b{width:.42in;height:.8pt;background:var(--gold);position:relative}
+.theme b::after{content:"";position:absolute;top:50%;width:4.5pt;height:4.5pt;background:var(--gold);transform:translateY(-50%) rotate(45deg)}
+.theme b:first-child::after{right:-2pt}.theme b:last-child::after{left:-2pt}
+.theme .he{font:500 10pt/1 "Frank Ruhl Libre";color:var(--gold2)}
+/* letter */
+.letter{position:absolute;left:.62in;right:.62in;top:2.42in;text-align:center;font:400 8.3pt/1.48 Roboto;color:var(--cream)}
+.letter p+p{margin-top:6.5pt}
+.letter b{color:var(--gold3);font-weight:700}
+/* promo code ticket */
+.code{position:relative;margin:9pt auto 0;width:2.7in;padding:6pt 10pt 7pt;border:1pt dashed var(--gold2);border-radius:6pt;background:rgba(34,6,13,.45)}
+.code small{display:block;font:600 6pt/1 "Reem Kufi";letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.code strong{display:block;margin-top:4pt;font:400 21pt/1 Rakkas;letter-spacing:.08em;background:var(--goldText);-webkit-background-clip:text;background-clip:text;color:transparent}
+.code em{display:block;margin-top:3pt;font:italic 400 6.8pt/1.2 Roboto;color:var(--sand)}
+.sign{margin-top:8pt;font:400 8.3pt/1.4 Roboto}
+.sign .nm{display:block;margin-top:2pt;font:400 14pt/1.1 Rakkas;color:var(--gold3)}
+.sign .ro{display:block;font:500 7pt/1.3 "Reem Kufi";letter-spacing:.1em;text-transform:uppercase;color:var(--gold2)}
+/* footer */
+.foot{position:absolute;left:0;right:0;bottom:.5in;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:6pt;padding:5pt 13pt 4pt;border-radius:99pt;background:var(--vel3);box-shadow:0 0 0 .9pt var(--gold) inset,0 0 0 3pt var(--vel2),0 0 0 3.8pt rgba(201,154,59,.55);font:400 10pt/1 Rakkas;color:var(--gold3);white-space:nowrap}
+.pill i{width:3.5pt;height:3.5pt;background:var(--gold);transform:rotate(45deg)}
+.links{margin-top:7pt;font:500 6.8pt/1.5 "Reem Kufi";letter-spacing:.06em;color:var(--sand)}
+.links b{color:var(--gold2);font-weight:600}
+.tbd{background:rgba(180,83,42,.55);outline:1pt dashed #FFB27A;border-radius:2pt;padding:0 2pt}
+</style></head><body>
+<div class="bg"></div>
+<svg class="threads" viewBox="0 0 525 725" preserveAspectRatio="none" aria-hidden="true">
+  <defs><linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E6220" stop-opacity="0"/><stop offset=".25" stop-color="#E2BE6E"/><stop offset=".55" stop-color="#FBEBB5"/><stop offset=".8" stop-color="#C99A3B"/><stop offset="1" stop-color="#8E6220" stop-opacity="0"/></linearGradient></defs>
+  <g fill="none" stroke="url(#gt)" stroke-linecap="round" opacity=".7">
+    <path d="M-10 702 C 50 684, 95 716, 150 700 S 230 686, 262 712" stroke-width="1.3"/>
+    <path d="M535 702 C 475 684, 430 716, 375 700 S 295 686, 263 712" stroke-width="1.3"/>
+    <path d="M-10 22 C 50 40, 95 8, 150 24 S 230 38, 262 12" stroke-width="1.1" opacity=".8"/>
+    <path d="M535 22 C 475 40, 430 8, 375 24 S 295 38, 263 12" stroke-width="1.1" opacity=".8"/>
+  </g>
+  <g fill="none" stroke="#C99A3B" stroke-width="1" opacity=".55">
+    <path d="M495 605 a70 70 0 0 1 -70 70"/><path d="M495 590 a85 85 0 0 1 -85 85"/><path d="M495 575 a100 100 0 0 1 -100 100"/>
+  </g>
+</svg>
+<div class="frame"><i></i><i></i><i></i><i></i></div>
+<div class="lant l1"><img src="../../email/src/lantern.svg" alt=""></div><div class="lant l2"><img src="../../email/src/lantern.svg" alt=""></div>
+<div class="brand"><img src="../../email/src/marjcc-logo-white.png" alt="MARJCC"><span>HEBRAICA</span></div>
+<p class="kick">A personal invitation</p>
+<div class="ribbon"><div class="z"></div><div class="name" id="name">NAME</div></div>
+<p class="theme"><b></b>Golden Threads <span class="he" dir="rtl">חוטי זהב</span><b></b></p>
+
+<div class="letter">
+  <p>I&rsquo;m so excited to personally invite you to be our guest at the <b>9th Annual Hebraica Challah Bake</b> at the <b>MARJCC Scheck Family Plaza</b> on <b>Thursday, February 18, 2027, at 6:00 PM</b>.</p>
+  <p>What began as a small gathering of just 50 women has grown into an evening that brings together <b>more than 600 women</b> from our community. This year&rsquo;s theme, <b>&ldquo;Golden Threads,&rdquo;</b> celebrates everything that connects us: mothers and daughters, old traditions and new friendships, all braided together into something golden.</p>
+  <p>We&rsquo;re so grateful to have you as part of our community and hope to see you there.</p>
+  <div class="code"><small>Exclusive code for your followers</small><strong id="code">CODE</strong><em>so they can save their seat at <span id="site">challah-bake.vercel.app</span></em></div>
+  <p class="sign">Let&rsquo;s braid our golden threads together.<br>Warmly,<span class="nm" id="chair">Chairwoman name</span><span class="ro">Chairwoman, Challah Bake</span></p>
+</div>
+
+<div class="foot">
+  <span class="pill">Thu<i></i>Feb 18, 2027<i></i>6:00 pm</span>
+  <p class="links"><b id="url">challah-bake.vercel.app</b> &nbsp;&middot;&nbsp; @marjcc_hebraica <span id="handle"></span></p>
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+const set = (id, v, tbd) => { const el = document.getElementById(id); if (v) el.textContent = v; else if (tbd) el.classList.add('tbd'); };
+set('name', (q.get('name') || '').toUpperCase(), true);
+set('code', (q.get('code') || '').toUpperCase(), true);
+set('chair', q.get('chair'), true);
+if (q.get('site')) { document.getElementById('site').textContent = q.get('site'); document.getElementById('url').textContent = q.get('site'); }
+if (q.get('handle')) document.getElementById('handle').textContent = '· ' + q.get('handle');
+// shrink long names to fit the ribbon
+const n = document.getElementById('name'); let fs = 40;
+while (n.scrollWidth > n.clientWidth && fs > 18) { fs -= 1; n.style.fontSize = fs + 'pt'; }
+</script>
+</body></html>
