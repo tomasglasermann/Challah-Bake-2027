@@ -11,5 +11,6 @@ const dir = __dirname;
   const pages = await p.$$('.page');
   await pages[0].screenshot({ path: path.join(dir, 'preview-front.png') });
   await pages[1].screenshot({ path: path.join(dir, 'preview-back.png') });
+  await pages[2].screenshot({ path: path.join(dir, 'preview-window-mask.png') });
   await b.close();
 })();
